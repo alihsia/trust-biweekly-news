@@ -61,7 +61,7 @@ def render(issue: dict) -> str:
         rows.append(f'''<tr><td style="padding:22px 32px 6px;font-family:{FONT};font-size:16px;font-weight:bold;color:#1E2A36;">本期重點</td></tr>''')
         for s, it in hl:
             fill, text = COLORS[s["key"]]
-            rows.append(f'''<tr><td style="padding:8px 32px;">
+            rows.append(f'''<tr><td style="padding:6px 32px;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     <td style="border-left:4px solid {fill};padding:2px 0 2px 14px;font-family:{FONT};">
       <div style="font-size:12px;font-weight:bold;color:{text};">{e(s["title"])}</div>
@@ -76,10 +76,13 @@ def render(issue: dict) -> str:
         fill, text = COLORS[s["key"]]
         its = s.get("items", [])
         lines = "".join(
-            f'''<div style="padding:3px 0;"><a href="{e(link(iid, it["id"]))}" style="font-size:14px;line-height:1.55;color:#1E2A36;text-decoration:none;">{e(it["title"])}</a></div>'''
+            f'''<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:2px 0;"><tr>
+<td valign="top" width="12" style="width:12px;font-family:{FONT};font-size:14px;line-height:1.55;color:{text};">•</td>
+<td valign="top" style="font-family:{FONT};"><a href="{e(link(iid, it["id"]))}" style="font-size:14px;line-height:1.55;color:#1E2A36;text-decoration:none;">{e(it["title"])}</a></td>
+</tr></table>'''
             for it in its
         ) or '<div style="padding:3px 0;font-size:14px;color:#7A8794;">本期無重要動態</div>'
-        rows.append(f'''<tr><td style="padding:10px 32px 4px;">
+        rows.append(f'''<tr><td style="padding:8px 32px 2px;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     <td style="border-left:4px solid {fill};padding:0 0 0 14px;font-family:{FONT};">
       <div style="font-size:14px;font-weight:bold;color:{text};padding-bottom:2px;">{e(s["title"])}</div>
@@ -91,7 +94,7 @@ def render(issue: dict) -> str:
     note = e(issue.get("note", ""))
     return f'''<!DOCTYPE html>
 <html lang="zh-Hant" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>信託與資產傳承雙週報 第 {e(issue.get("issue_no"))} 期</title></head>
+<title>信託暨資產傳承雙週報 第 {e(issue.get("issue_no"))} 期</title></head>
 <body style="margin:0;padding:0;background:#EDF0F3;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EDF0F3" style="background:#EDF0F3;">
 <tr><td align="center" style="padding:24px 12px;">
@@ -103,7 +106,7 @@ def render(issue: dict) -> str:
 <v:textbox inset="32px,22px,32px,18px">
 <![endif]-->
 <div style="padding:22px 32px;font-family:{FONT};">
-  <p style="margin:0;font-family:{FONT};font-size:21px;line-height:30px;font-weight:bold;color:#FFFFFF;mso-line-height-rule:exactly;">信託與資產傳承雙週報</p>
+  <p style="margin:0;font-family:{FONT};font-size:21px;line-height:30px;font-weight:bold;color:#FFFFFF;mso-line-height-rule:exactly;">信託暨資產傳承雙週報</p>
   <p style="margin:4px 0 0;font-family:{FONT};font-size:13px;line-height:20px;color:#CDC4E8;mso-line-height-rule:exactly;">第 {e(issue.get("issue_no"))} 期｜{e(issue.get("period"))}{"｜" + note if note else ""}</p>
 </div>
 <!--[if gte mso 9]>
@@ -151,7 +154,7 @@ def write_feed(ids: list[str]) -> None:
             continue
         pub = dt.datetime.fromisoformat(iid).replace(hour=8, tzinfo=TZ) + dt.timedelta(days=1)
         items.append(f'''  <item>
-    <title>{e(f"信託與資產傳承雙週報 第 {issue.get('issue_no')} 期（{issue.get('period')}）")}</title>
+    <title>{e(f"信託暨資產傳承雙週報 第 {issue.get('issue_no')} 期（{issue.get('period')}）")}</title>
     <link>{e(link(iid))}</link>
     <guid isPermaLink="false">trust-biweekly-{iid}</guid>
     <pubDate>{format_datetime(pub)}</pubDate>
@@ -159,9 +162,9 @@ def write_feed(ids: list[str]) -> None:
   </item>''')
     xml = f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-  <title>信託與資產傳承雙週報</title>
+  <title>信託暨資產傳承雙週報</title>
   <link>{e(SITE)}</link>
-  <description>每兩週自動彙整的信託與資產傳承新聞</description>
+  <description>每兩週自動彙整的信託暨資產傳承新聞</description>
   <language>zh-tw</language>
 {chr(10).join(items)}
 </channel></rss>
