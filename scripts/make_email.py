@@ -2,6 +2,7 @@
 
 Outlook 桌面版（Word 引擎）不支援現代 CSS，所以全部用表格排版、行內樣式；
 刊頭漸層另外用 Outlook 專用的 VML 畫，按鈕的內距放在儲存格上，Outlook 才會顯示成完整的按鈕。
+VML 區塊內 Outlook 不繼承外層字型、也忽略 div 的內距，所以每行文字都要各自寫字型，內距改由 v:textbox 的 inset 提供。
 寬 640px、高度控制在 A4 以內：本期重點附一句簡介，四個主題只列標題。
 
 用法：
@@ -99,11 +100,11 @@ def render(issue: dict) -> str:
 <!--[if gte mso 9]>
 <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:640px;height:96px;">
 <v:fill type="gradient" color="#4B3384" color2="#221641" angle="90" />
-<v:textbox inset="0,0,0,0">
+<v:textbox inset="32px,22px,32px,18px">
 <![endif]-->
 <div style="padding:22px 32px;font-family:{FONT};">
-  <div style="font-size:21px;font-weight:bold;color:#FFFFFF;">信託與資產傳承雙週報</div>
-  <div style="font-size:13px;color:#CDC4E8;padding-top:4px;">第 {e(issue.get("issue_no"))} 期｜{e(issue.get("period"))}{"｜" + note if note else ""}</div>
+  <p style="margin:0;font-family:{FONT};font-size:21px;line-height:30px;font-weight:bold;color:#FFFFFF;mso-line-height-rule:exactly;">信託與資產傳承雙週報</p>
+  <p style="margin:4px 0 0;font-family:{FONT};font-size:13px;line-height:20px;color:#CDC4E8;mso-line-height-rule:exactly;">第 {e(issue.get("issue_no"))} 期｜{e(issue.get("period"))}{"｜" + note if note else ""}</p>
 </div>
 <!--[if gte mso 9]>
 </v:textbox>
