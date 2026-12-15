@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import difflib
 import json
 import os
 import sys
@@ -19,7 +20,8 @@ import requests
 import trafilatura
 
 from common import (ROOT, UA, collect_keyword_items, item_date, load_archive,
-                    load_text, load_yaml, merge_into, now, save_archive, write_alert)
+                    load_text, load_yaml, merge_into, norm_title, now, save_archive,
+                    write_alert)
 
 S = load_yaml("settings.yml")
 SECTIONS = S["sections"]
@@ -197,18 +199,29 @@ def fetch_fulltext(url: str) -> str:
         return ""
 
 
-def write_item(it: dict, section_title: str) -> dict:
+def write_item(it: dict, section_title: str, published: list[str]) -> dict:
     examples = load_text("style_examples.json")
     system = load_text("prompt_write.md").replace("{{STYLE_EXAMPLES}}", examples)
     body = it.get("fulltext") or ""
     if len(body) < S.get("fulltext_min_chars", 300):
         body = f"（無法取得全文，以下僅為片段）{it.get('snippet', '')}"
     user = (f"主題：{section_title}\n標題：{it['title']}\n來源：{it['source']}\n"
-            f"日期：{item_date(it).isoformat()}\n內文：\n{body}")
+            f"日期：{item_date(it).isoformat()}\n"
+            f"本期已收錄（判斷是否重複用）：{'；'.join(published) if published else '（尚無）'}\n"
+            f"內文：\n{body}")
     return gemini(S["models"]["write"], system, user, WRITE_SCHEMA, temperature=0.3)
 
 
 # ── 主流程 ──────────────────────────────────────────────
+def same_event(a: str, b: str, ratio: float = 0.6) -> bool:
+    """兩段（已正規化的）事件描述或標題是否指同一件事。"""
+    if not a or not b:
+        return False
+    if a in b or b in a:
+        return True
+    return difflib.SequenceMatcher(None, a, b).ratio() >= ratio
+
+
 def pick_candidates(pool: list[dict], verdicts: dict, threshold: int) -> dict[str, list[dict]]:
     """依主題分組，同一事件只留分數最高的一則。"""
     by_sec: dict[str, list[dict]] = defaultdict(list)
@@ -221,12 +234,13 @@ def pick_candidates(pool: list[dict], verdicts: dict, threshold: int) -> dict[st
     for sec, items in by_sec.items():
         items.sort(key=lambda i: (verdicts[i["id"]]["score"], i.get("rule_score", 0),
                                   len(i.get("also", []))), reverse=True)
-        seen, uniq = set(), []
+        seen: list[str] = []
+        uniq = []
         for i in items:
-            ev = verdicts[i["id"]]["event"].strip()
-            if ev in seen:
+            ev = norm_title(verdicts[i["id"]]["event"])
+            if any(same_event(ev, e) for e in seen):
                 continue
-            seen.add(ev)
+            seen.append(ev)
             uniq.append(i)
         out[sec] = uniq
     return out
@@ -299,18 +313,23 @@ def build(start: dt.date, end: dt.date) -> None:
 
     # 讀全文、撰寫
     sections_out, highlight_pool, total = [], [], 0
+    published_titles: list[str] = []      # 跨主題共用，避免同一事件出現兩次
+    published_norm: list[str] = []
     for sec_cfg in SECTIONS:
         key, title, prefix = sec_cfg["key"], sec_cfg["title"], sec_cfg["prefix"]
         written = []
         for it in cands.get(key, [])[: S.get("shortlist_per_section", 6)]:
             if len(written) >= S["max_per_section"]:
                 break
+            if any(same_event(norm_title(it["title"]), p, 0.7) for p in published_norm):
+                print(f"  與已收錄標題相近，略過：{it['title'][:40]}")
+                continue
             real = resolve_url(it["url"])
             it["resolved_url"] = real
             it["fulltext"] = fetch_fulltext(real)
             if ai_ok:
                 try:
-                    w = write_item(it, title)
+                    w = write_item(it, title, published_titles)
                 except RuntimeError as e:
                     alerts.append(f"- 撰寫失敗（{it['title'][:30]}）：{e}")
                     continue
@@ -328,6 +347,8 @@ def build(start: dt.date, end: dt.date) -> None:
                 "innovation": w["innovation"], "impact": w["impact"],
             }
             written.append(entry)
+            published_titles.append(entry["title"])
+            published_norm += [norm_title(it["title"]), norm_title(entry["title"])]
             score = verdicts.get(it["id"], {}).get("score", 0)
             if ai_ok and score >= S.get("highlight_min_score", 8):
                 highlight_pool.append((score, entry["id"]))
