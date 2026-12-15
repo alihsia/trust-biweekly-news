@@ -72,6 +72,8 @@ def main() -> None:
     for label, n in stats.items():
         zero[label] = 0 if n else zero.get(label, 0) + 1
     zero = {k: v for k, v in zero.items() if k in stats}
+    low = h_cfg.get("min_items_per_run", 1)
+    health["low_runs"] = health.get("low_runs", 0) + 1 if added < low else 0
     health.update({"last_run": now().isoformat(timespec="seconds"), "last_added": added,
                    "last_fetched": len(items), "zero_runs": zero})
     HEALTH.write_text(json.dumps(health, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -80,8 +82,9 @@ def main() -> None:
     failed = [k for k, v in stats.items() if v is None]
     if stats and len(failed) > len(stats) / 2:
         alerts.append(f"- 超過一半的來源抓取失敗（{len(failed)}/{len(stats)}），可能被 Google 暫時限流或網路異常。")
-    if added < h_cfg.get("min_items_per_run", 5):
-        alerts.append(f"- 本次只新增 {added} 筆新聞（門檻 {h_cfg.get('min_items_per_run', 5)}）。")
+    # 假日、深夜新聞本來就少，單次偏少不提醒；連續好幾次都偏少才提醒
+    if health["low_runs"] == h_cfg.get("low_runs_alert", 4):
+        alerts.append(f"- 連續 {health['low_runs']} 次收集，每次新增都少於 {low} 筆，來源可能失效。")
     limit = h_cfg.get("zero_runs_alert", 6)
     dead = [k for k, v in zero.items() if v >= limit and not k.startswith("gnews:")]
     if dead:
