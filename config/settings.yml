@@ -6,7 +6,7 @@ max_per_section: 2         # 每個主題最多收錄幾則
 max_highlights: 3          # 本期重點上限（index.html 也會再擋一次）
 highlight_min_score: 8     # 分數達到這個值才可能列入本期重點
 keep_issues: 4             # 網站只保留最近幾期，更早的會自動刪除
-archive_retention_days: 120
+archive_retention_days: 45   # 只需要涵蓋兩期（約 28 天）＋緩衝，太長會讓 repo 越來越大
 
 # ── 候選新聞不足時的保底機制 ──────────────────────────
 score_threshold: 7         # 正常情況下的收錄門檻（0–10）
@@ -31,5 +31,6 @@ sections:
   - {key: global,   title: 國際財富傳承,       prefix: g}
 
 health:
-  min_items_per_run: 5     # 單次收集新增少於這個數 → 開 Issue 提醒
+  min_items_per_run: 1     # 單次收集新增少於這個數，算一次「偏少」
+  low_runs_alert: 4        # 連續幾次「偏少」（約 2 天）→ 開 Issue 提醒
   zero_runs_alert: 6       # 某來源連續幾次（約 3 天）抓到 0 則或失敗 → 開 Issue 提醒
