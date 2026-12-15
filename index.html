@@ -8,122 +8,144 @@
 <title>信託與資產傳承雙週報</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --paper: #F5F6F3;
+    --ink: #1E2A36;
+    --muted: #5D6B79;
+    --page: #EDF0F3;
     --surface: #FFFFFF;
-    --ink: #1D2622;
-    --muted: #5E6B65;
-    --green: #173B33;
-    --green-soft: #E3E9E4;
-    --brass: #A57F35;
-    --rule: #D5DCD7;
-    --serif: "Noto Serif TC", "PMingLiU", "Songti TC", serif;
-    --sans: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+    --line: #D5DBE1;
+    --soft: #F5F7F9;
+    /* 四個主題各有固定顏色，目錄、重點、卡片都用同一色，方便一眼對應 */
+    --products: #2F6B57;
+    --tax: #9A5B13;
+    --policy: #2F4F8F;
+    --global: #7B3D68;
+    --radius-card: 10px;
+    --radius-chip: 4px;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--sans);
-    font-size: 16px;
-    line-height: 1.8;
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 400 15px/1.75 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    font-variant-numeric: tabular-nums;
   }
-  a { color: var(--green); }
-  a:focus-visible, button:focus-visible {
-    outline: 2px solid var(--brass);
-    outline-offset: 3px;
-  }
-  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid #4C8DD6; outline-offset: 2px; border-radius: 3px; }
 
-  /* 刊頭 */
-  .masthead { background: var(--green); color: #fff; padding: 44px 0 0; }
-  .masthead h1 {
-    font-family: var(--serif);
-    font-size: clamp(30px, 6vw, 44px);
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    line-height: 1.3;
-    margin: 0;
+  /* ── 刊頭 ─────────────────────────────── */
+  .masthead { background: var(--ink); color: #fff; position: sticky; top: 0; z-index: 10; }
+  .masthead .wrap {
+    display: flex; align-items: center; gap: 28px; min-height: 68px; flex-wrap: wrap;
   }
-  .masthead .rule { width: 72px; height: 3px; background: var(--brass); margin: 18px 0 14px; }
-  .masthead .meta { color: #C9D6D0; font-size: 15px; margin: 0; }
-  .masthead .note { color: #9FB3AA; font-size: 13px; margin: 4px 0 0; }
-
-  /* 期別切換 */
-  .issues { display: flex; gap: 4px; margin-top: 32px; overflow-x: auto; }
+  .brand { display: flex; align-items: baseline; gap: 16px; }
+  .brand h1 { margin: 0; font-size: 21px; font-weight: 900; letter-spacing: .04em; }
+  .brand .meta { font-size: 14px; color: #B9C4CF; }
+  .issues { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
   .issues button {
-    font: inherit;
-    font-size: 14px;
-    background: transparent;
-    color: #C9D6D0;
-    border: 0;
-    border-bottom: 3px solid transparent;
-    padding: 10px 16px 12px;
-    cursor: pointer;
-    white-space: nowrap;
+    font: inherit; font-size: 13px; color: #CBD4DD; background: transparent;
+    border: 1px solid #3A4A5A; border-radius: 999px; padding: 4px 14px; cursor: pointer;
   }
-  .issues button:hover { color: #fff; }
-  .issues button[aria-selected="true"] { color: #fff; border-bottom-color: var(--brass); font-weight: 700; }
+  .issues button:hover { border-color: #8A9AAA; color: #fff; }
+  .issues button[aria-selected="true"] { background: #fff; color: var(--ink); border-color: #fff; font-weight: 700; }
 
-  /* 主題目錄 */
-  .toc { background: var(--surface); border-bottom: 1px solid var(--rule); }
-  .toc .wrap { display: flex; gap: 20px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; font-size: 14px; }
-  .toc a { color: var(--muted); text-decoration: none; }
-  .toc a:hover { color: var(--green); text-decoration: underline; }
-  .toc .count { color: var(--brass); margin-left: 4px; }
+  .wrap { max-width: 1360px; margin: 0 auto; padding: 0 32px; }
 
-  main { padding: 40px 0 24px; }
-  h2 {
-    font-family: var(--serif);
-    font-size: 24px;
-    letter-spacing: 0.04em;
-    margin: 56px 0 8px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid var(--green);
+  /* ── 版面：左側欄＋主內容 ─────────────────── */
+  .layout { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 36px; padding: 32px 0 56px; }
+  .side { position: sticky; top: 100px; align-self: start; display: grid; gap: 18px; }
+  .panel { background: var(--surface); border-radius: var(--radius-card); padding: 20px 20px 18px; }
+  .panel h2 { margin: 0 0 12px; font-size: 15px; font-weight: 700; }
+  .note { font-size: 13px; color: var(--muted); margin: 0; }
+
+  .hl { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .hl a { display: block; text-decoration: none; padding-left: 12px; border-left: 3px solid var(--c); }
+  .hl .sec { display: block; font-size: 12px; color: var(--c); font-weight: 700; }
+  .hl .t { display: block; font-size: 14px; line-height: 1.6; }
+  .hl a:hover .t { text-decoration: underline; }
+
+  .toc { display: grid; gap: 2px; }
+  .toc a {
+    display: flex; align-items: center; gap: 10px; text-decoration: none;
+    padding: 7px 8px; border-radius: 6px; font-size: 14px;
   }
-  h2:first-child { margin-top: 0; }
+  .toc a:hover { background: var(--soft); }
+  .toc .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c); flex: none; }
+  .toc .count { margin-left: auto; font-size: 13px; color: var(--muted); }
 
-  /* 本期重點 */
-  .highlights { list-style: none; margin: 0; padding: 0; }
-  .highlights li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
-  .highlights .sec { display: block; font-size: 13px; color: var(--brass); font-weight: 500; }
-  .highlights a { font-weight: 500; text-decoration: none; }
-  .highlights a:hover { text-decoration: underline; }
+  .disclaimer { font-size: 12px; line-height: 1.7; color: var(--muted); padding: 0 4px; }
 
-  /* 新聞 */
-  article { padding: 28px 0 32px; border-bottom: 1px solid var(--rule); scroll-margin-top: 16px; }
-  article:last-child { border-bottom: 0; }
-  .byline { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
-  .tag { background: var(--green-soft); color: var(--green); padding: 1px 8px; border-radius: 2px; font-weight: 500; }
-  article h3 { font-family: var(--serif); font-size: 21px; line-height: 1.5; margin: 10px 0 8px; }
-  .lede { margin: 0 0 18px; padding-left: 14px; border-left: 3px solid var(--brass); color: var(--ink); font-weight: 500; }
-  .triad { margin: 0; }
-  .triad div { display: grid; grid-template-columns: 5.5em 1fr; gap: 12px; padding: 10px 0; }
-  .triad div + div { border-top: 1px dashed var(--rule); }
-  .triad dt { font-weight: 700; color: var(--green); font-size: 15px; }
-  .triad dd { margin: 0; white-space: pre-line; }  /* JSON 內的 \n 顯示為換行 */
-  .src { display: inline-block; margin-top: 12px; font-size: 14px; }
+  /* ── 主題區塊 ─────────────────────────── */
+  .section + .section { margin-top: 40px; }
+  .section-head { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; }
+  .section-head .bar { width: 6px; height: 26px; border-radius: 3px; background: var(--c); }
+  .section-head h2 { margin: 0; font-size: 22px; font-weight: 900; }
+  .section-head .count { font-size: 14px; color: var(--muted); }
 
-  .empty { color: var(--muted); padding: 20px 0; margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+  .empty {
+    background: var(--surface); border-radius: var(--radius-card); padding: 22px 24px;
+    color: var(--muted); margin: 0;
+  }
 
-  /* 參考來源 */
-  .refs { font-size: 14px; padding-left: 20px; margin: 12px 0 0; }
-  .refs li { margin-bottom: 6px; }
-  .refs span { color: var(--muted); }
+  /* ── 新聞卡片 ─────────────────────────── */
+  .card {
+    background: var(--surface); border-radius: var(--radius-card); border-top: 4px solid var(--c);
+    padding: 22px 24px 20px; display: flex; flex-direction: column;
+  }
+  .byline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 13px; color: var(--muted); }
+  .tag {
+    font-size: 12px; font-weight: 500; color: var(--c);
+    background: color-mix(in srgb, var(--c) 10%, #fff); border-radius: var(--radius-chip); padding: 1px 8px;
+  }
+  .byline .date { margin-left: auto; }
+  .card h3 { margin: 12px 0 8px; font-size: 19px; line-height: 1.5; font-weight: 700; }
+  .lede { margin: 0 0 16px; color: #3B4957; }
 
-  footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; padding: 20px 0 48px; }
-  .error { background: #fff; border-left: 4px solid #9B2C2C; padding: 16px 20px; }
-  .error .detail { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--muted); word-break: break-all; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); }
+  .tabs button {
+    font: inherit; font-size: 14px; font-weight: 500; color: var(--muted);
+    background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px;
+    padding: 6px 12px; cursor: pointer;
+  }
+  .tabs button:hover { color: var(--ink); }
+  .tabs button[aria-selected="true"] { color: var(--c); border-bottom-color: var(--c); font-weight: 700; }
+  .pane { white-space: pre-line; font-size: 14.5px; line-height: 1.85; padding-top: 12px; }
+  .pane[hidden] { display: none; }
 
-  @media (max-width: 560px) {
-    .wrap { padding: 0 18px; }
-    .triad div { grid-template-columns: 1fr; gap: 2px; }
-    article h3 { font-size: 19px; }
+  .src {
+    align-self: flex-start; margin-top: 16px; font-size: 13px; font-weight: 500; color: var(--c);
+    text-decoration: none; border: 1px solid color-mix(in srgb, var(--c) 35%, #fff);
+    border-radius: 999px; padding: 4px 14px;
+  }
+  .src:hover { background: color-mix(in srgb, var(--c) 8%, #fff); }
+
+  /* ── 參考來源 ─────────────────────────── */
+  details.refs { margin-top: 40px; background: var(--surface); border-radius: var(--radius-card); padding: 16px 24px; }
+  details.refs summary { cursor: pointer; font-weight: 700; }
+  details.refs ol { margin: 12px 0 4px; padding-left: 22px; font-size: 14px; }
+  details.refs li { margin: 6px 0; }
+  details.refs span { color: var(--muted); }
+
+  .error { background: #FFF4F2; border-left: 4px solid #B5412E; padding: 18px 22px; border-radius: 6px; }
+  .error .detail { font-size: 13px; color: var(--muted); word-break: break-all; }
+
+  /* ── 窄螢幕 ───────────────────────────── */
+  @media (max-width: 1100px) {
+    .grid { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 860px) {
+    .wrap { padding: 0 16px; }
+    .masthead { position: static; }
+    .masthead .wrap { padding-top: 12px; padding-bottom: 12px; gap: 10px; }
+    .brand { flex-direction: column; gap: 0; }
+    .issues { margin-left: 0; }
+    .layout { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 16px; }
+    .side { position: static; }
+    html { scroll-padding-top: 12px; }
   }
 </style>
 </head>
@@ -131,30 +153,23 @@
 
 <header class="masthead">
   <div class="wrap">
-    <h1>信託與資產傳承雙週報</h1>
-    <div class="rule"></div>
-    <p class="meta" id="meta">載入中…</p>
-    <p class="note" id="note"></p>
-    <nav class="issues" id="issues" role="tablist" aria-label="選擇期別"></nav>
+    <div class="brand">
+      <h1>信託與資產傳承雙週報</h1>
+      <span class="meta" id="meta"></span>
+    </div>
+    <nav class="issues" id="issues" role="tablist" aria-label="切換期別"></nav>
   </div>
 </header>
 
-<nav class="toc" aria-label="本期主題"><div class="wrap" id="toc"></div></nav>
-
-<main><div class="wrap" id="content"></div></main>
-
-<footer>
-  <div class="wrap">
-    本報由 AI 每兩週自動彙整公開新聞（每期涵蓋兩週，週一至隔週週日），僅供內部研究參考，不構成投資、法律或信託規劃建議；原新聞著作權屬各媒體所有，引用前請點選原文連結覆核；網站僅保留最近 4 期內容。
-  </div>
-</footer>
+<div class="wrap layout">
+  <aside class="side" id="side" aria-label="本期導覽"></aside>
+  <main id="content"></main>
+</div>
 
 <script>
   const MAX_ISSUES = 4;
   const MAX_HIGHLIGHTS = 3;   // 本期重點上限，超出的自動不顯示
-  const CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"];
-  const cn = n => CN_NUM[n] || (n + 1);
-  const TRIAD = [["① 事件", "event"], ["② 創新", "innovation"], ["③ 影響", "impact"]];
+  const TRIAD = [["事件", "event"], ["創新", "innovation"], ["影響", "impact"]];
   // 主題固定顯示順序；期別檔案沒寫到的主題會自動補上並顯示「本期無重要動態」
   const SECTION_ORDER = [
     ["products", "信託產品與服務動態"],
@@ -162,24 +177,30 @@
     ["policy",   "國內政策與監理"],
     ["global",   "國際財富傳承"]
   ];
+  const DISCLAIMER = "本報由 AI 每兩週自動彙整公開新聞（每期涵蓋兩週，週一至隔週週日），僅供內部研究參考，不構成投資、法律或信託規劃建議；原新聞著作權屬各媒體所有，引用前請點選原文連結覆核；網站僅保留最近 4 期內容。";
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const colorOf = key => SECTION_ORDER.some(([k]) => k === key) ? `var(--${key})` : "var(--muted)";
   // 分隔符號接受 – — - ~ ～，前後空白可有可無；缺 period 時回傳空字串
   const short = p => !p ? "" : String(p).split(/\s*[–—\-~～]\s*/)
     .map(x => x.trim().split("/").slice(1).map(Number).filter(n => !isNaN(n)).join("/"))
     .filter(Boolean).join("–");
+  const short2 = id => { const [, m, d] = id.split("-"); return `${+m}/${+d}`; };
 
   let ids = [];          // 期別 id，新到舊
   const cache = {};      // id -> 已載入的期別內容
+  const errors = {};     // id -> 實際失敗原因（路徑 + HTTP 狀態或 JSON 錯誤）
+
+  const side = document.getElementById("side");
+  const content = document.getElementById("content");
 
   const fail = msg => {
     document.getElementById("meta").textContent = "";
-    document.getElementById("content").innerHTML =
-      `<div class="error"><strong>週報內容沒有載入。</strong><br>${msg}</div>`;
+    side.innerHTML = "";
+    content.innerHTML = `<div class="error"><strong>雙週報內容沒有載入。</strong><br>${msg}</div>`;
   };
-
-  const errors = {};   // id -> 實際失敗原因（路徑 + HTTP 狀態或 JSON 錯誤）
+  const detail = id => errors[id] ? `<br><br><span class="detail">${esc(errors[id])}</span>` : "";
 
   const grab = p => fetch(p, { cache: "no-store" })
     .then(r => { if (!r.ok) throw new Error(`${p} → HTTP ${r.status}`); return r.json(); });
@@ -202,23 +223,18 @@
       const want = new URLSearchParams(location.search).get("issue");
       const first = ids.includes(want) ? want : ids[0];
       return Promise.all(ids.map(id => loadIssue(id).catch(() => null)))
-        .then(() => cache[first]
-          ? render(cache[first], first)
-          : Promise.reject(new Error(first)));
+        .then(() => cache[first] ? render(cache[first], first) : Promise.reject(new Error(first)));
     })
-    .catch(e => e.message === "empty"
-      ? (document.getElementById("meta").textContent = "",
-         document.getElementById("content").innerHTML =
-           `<p class="empty">第一期尚未產出，系統會在週一自動發布。</p>`)
-      : fail(e.message === "manifest"
-      ? `找不到 issue-list.json，或本頁不是透過 GitHub Pages 網址開啟。直接雙擊 index.html 時瀏覽器會阻擋讀取檔案。`
-      : `期別檔案讀取失敗（${esc(e.message)}）。請確認 issue-list.json 裡的期別 id 與檔名一致，且 JSON 格式完整。${detail(e.message)}`));
-
-  function detail(id) {
-    return errors[id] ? `<br><br><span class="detail">${esc(errors[id])}</span>` : "";
-  }
-
-  const short2 = id => { const [, m, d] = id.split("-"); return `${+m}/${+d}`; };
+    .catch(e => {
+      if (e.message === "empty") {
+        side.innerHTML = `<p class="disclaimer">${esc(DISCLAIMER)}</p>`;
+        content.innerHTML = `<p class="empty">第一期尚未產出，系統會在週一自動發布。</p>`;
+        return;
+      }
+      fail(e.message === "manifest"
+        ? "找不到 issue-list.json，或本頁不是透過 GitHub Pages 網址開啟。直接雙擊 index.html 時瀏覽器會阻擋讀取檔案。"
+        : `期別檔案讀取失敗（${esc(e.message)}）。請確認 issue-list.json 裡的期別 id 與檔名一致，且 JSON 格式完整。${detail(e.message)}`);
+    });
 
   function render(issue, listId) {
     if (listId) issue.id = listId;            // 一律以 issue-list.json 的 id 為準
@@ -230,16 +246,17 @@
         return s ? tidy({ ...s, title }) : { key, title, items: [] };
       })
       .concat(given.filter(s => !SECTION_ORDER.some(([k]) => k === s.key)).map(tidy));
-    // 刊頭與期別
+
+    // 刊頭與期別切換
     document.getElementById("meta").textContent =
-      `第 ${issue.issue_no ?? "?"} 期｜收錄 ${issue.period || issue.id}`;
-    document.getElementById("note").textContent = issue.note || "";
-    document.getElementById("issues").innerHTML = ids.map(id => {
+      `第 ${issue.issue_no ?? "?"} 期｜${issue.period || issue.id}`;
+    const issuesNav = document.getElementById("issues");
+    issuesNav.innerHTML = ids.map(id => {
       const c = cache[id];
-      const label = c ? `第 ${c.issue_no ?? "?"} 期 · ${short(c.period) || short2(id)}` : short2(id);
-      return `<button role="tab" aria-selected="${id === issue.id}" data-id="${esc(id)}">${label}</button>`;
+      const label = c ? `第 ${c.issue_no ?? "?"} 期 ${short(c.period) || short2(id)}` : short2(id);
+      return `<button role="tab" aria-selected="${id === issue.id}" data-id="${esc(id)}">${esc(label)}</button>`;
     }).join("");
-    document.querySelectorAll("#issues button").forEach(b =>
+    issuesNav.querySelectorAll("button").forEach(b =>
       b.addEventListener("click", () => {
         const id = b.dataset.id;
         loadIssue(id).then(next => {
@@ -250,48 +267,77 @@
       }));
 
     const aid = id => `${issue.id}-${id}`;
-    const all = issue.sections.flatMap(s => s.items.map(it => ({ ...it, section: s.title })));
+    const all = issue.sections.flatMap(s => s.items.map(it => ({ ...it, section: s.title, key: s.key })));
 
-    // 主題目錄
-    document.getElementById("toc").innerHTML = issue.sections.map((s, n) =>
-      `<a href="#${issue.id}-${s.key}">${cn(n)}、${esc(s.title)}<span class="count">${s.items.length}</span></a>`).join("");
-
-    // 本期重點
-    // 本期重點不依 highlights 陣列的先後，一律照主題順序、同主題內照該主題的排列
+    // 本期重點：不依 highlights 陣列的先後，一律照主題順序、同主題內照該主題的排列
     const hl = (issue.highlights || []).map(k => all.find(it => it.id === k))
       .filter(Boolean).sort((a, b) => all.indexOf(a) - all.indexOf(b))
       .slice(0, MAX_HIGHLIGHTS);
-    let html = hl.length
-      ? `<h2>本期重點</h2><ul class="highlights">` + hl.map(it =>
-          `<li><span class="sec">${esc(it.section)}</span>
-             <a href="#${aid(it.id)}">${esc(it.title)}</a></li>`).join("") + `</ul>`
-      : "";
 
-    // 四大主題
-    issue.sections.forEach((s, n) => {
-      html += `<h2 id="${issue.id}-${s.key}">${cn(n)}、${esc(s.title)}</h2>`;
-      if (!s.items.length) { html += `<p class="empty">本期無重要動態。</p>`; return; }
-      s.items.forEach(it => {
-        html += `<article id="${aid(it.id)}">
+    side.innerHTML =
+      (hl.length ? `<section class="panel"><h2>本期重點</h2><ul class="hl">` + hl.map(it =>
+        `<li><a href="#${aid(it.id)}" style="--c:${colorOf(it.key)}">
+           <span class="sec">${esc(it.section)}</span><span class="t">${esc(it.title)}</span></a></li>`
+      ).join("") + `</ul></section>` : "") +
+      `<nav class="panel" aria-label="主題"><h2>主題</h2><div class="toc">` + issue.sections.map(s =>
+        `<a href="#${issue.id}-${s.key}" style="--c:${colorOf(s.key)}">
+           <span class="dot"></span>${esc(s.title)}<span class="count">${s.items.length} 則</span></a>`
+      ).join("") + `</div>${issue.note ? `<p class="note" style="margin-top:12px">${esc(issue.note)}</p>` : ""}</nav>` +
+      `<p class="disclaimer">${esc(DISCLAIMER)}</p>`;
+
+    // 四大主題，每個主題兩則並排
+    let html = "";
+    issue.sections.forEach(s => {
+      html += `<section class="section" id="${issue.id}-${s.key}" style="--c:${colorOf(s.key)}">
+        <div class="section-head"><span class="bar"></span><h2>${esc(s.title)}</h2>
+          <span class="count">${s.items.length} 則</span></div>`;
+      if (!s.items.length) { html += `<p class="empty">本期無重要動態。</p></section>`; return; }
+      html += `<div class="grid">` + s.items.map(it => {
+        const panes = TRIAD.filter(([, k]) => it[k]);
+        return `<article class="card" id="${aid(it.id)}">
           <div class="byline">${(it.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}
-            ${it.date ? `<span>${esc(String(it.date).replace(/-/g, "/"))}</span>` : ""}
-            ${it.source ? `<span>${esc(it.source)}</span>` : ""}</div>
+            ${it.date ? `<span class="date">${esc(String(it.date).replace(/-/g, "/"))}</span>` : ""}</div>
           <h3>${esc(it.title)}</h3>
           ${it.summary ? `<p class="lede">${esc(it.summary)}</p>` : ""}
-          <dl class="triad">${TRIAD.filter(([, key]) => it[key]).map(([label, key]) =>
-            `<div><dt>${label}</dt><dd>${esc(it[key])}</dd></div>`).join("")}</dl>
-          ${it.url ? `<a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">閱讀原文${it.source ? `（${esc(it.source)}）` : ""}</a>` : ""}
+          ${panes.length ? `<div class="tabs" role="tablist" aria-label="${esc(it.title)}">` + panes.map(([label, k], n) =>
+            `<button role="tab" id="${aid(it.id)}-t-${k}" aria-controls="${aid(it.id)}-p-${k}"
+               aria-selected="${n === 0}" tabindex="${n === 0 ? 0 : -1}">${label}</button>`).join("") + `</div>` +
+            panes.map(([, k], n) =>
+            `<div class="pane" role="tabpanel" id="${aid(it.id)}-p-${k}" aria-labelledby="${aid(it.id)}-t-${k}"
+               ${n === 0 ? "" : "hidden"}>${esc(it[k])}</div>`).join("") : ""}
+          ${it.url ? `<a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">閱讀原文${it.source ? `｜${esc(it.source)}` : ""}</a>` : ""}
         </article>`;
-      });
+      }).join("") + `</div></section>`;
     });
 
-    // 參考來源
+    // 參考來源（預設收合）
     const refs = all.filter(it => it.url);
-    if (refs.length) html += `<h2>參考來源</h2><ol class="refs">` + refs.map(it =>
+    if (refs.length) html += `<details class="refs"><summary>參考來源（${refs.length}）</summary><ol>` + refs.map(it =>
       `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-         <span>（${esc(it.source || "")}${it.date ? "，" + esc(it.date) : ""}）</span></li>`).join("") + `</ol>`;
+         <span>（${esc(it.source || "")}${it.date ? "，" + esc(it.date) : ""}）</span></li>`).join("") + `</ol></details>`;
 
-    document.getElementById("content").innerHTML = html;
+    content.innerHTML = html;
+  }
+
+  // 卡片內「事件／創新／影響」切換（點擊與左右方向鍵）
+  content.addEventListener("click", e => {
+    const tab = e.target.closest('.tabs [role="tab"]');
+    if (tab) selectTab(tab);
+  });
+  content.addEventListener("keydown", e => {
+    const tab = e.target.closest('.tabs [role="tab"]');
+    if (!tab || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+    const list = [...tab.parentElement.children];
+    const next = list[(list.indexOf(tab) + (e.key === "ArrowRight" ? 1 : list.length - 1)) % list.length];
+    selectTab(next); next.focus();
+  });
+  function selectTab(tab) {
+    tab.parentElement.querySelectorAll('[role="tab"]').forEach(t => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
   }
 </script>
 </body>
