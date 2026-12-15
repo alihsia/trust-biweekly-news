@@ -10,7 +10,7 @@ archive_retention_days: 120
 
 # ── 候選新聞不足時的保底機制 ──────────────────────────
 score_threshold: 7         # 正常情況下的收錄門檻（0–10）
-score_floor: 5             # 候選不足時，門檻最低可以降到這裡，不會更低
+score_floor: 4             # 候選不足時，門檻最低可以降到這裡，不會更低
 min_candidates_per_section: 4   # 某主題達標候選少於這個數，就觸發「期間補抓」
 shortlist_per_section: 6   # 每個主題送去讀全文、撰寫的候選上限
 

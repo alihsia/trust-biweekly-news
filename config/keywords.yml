@@ -69,6 +69,26 @@ sections:
       - {q: dementia trust financial planning, w: 2}
       - {q: trust company launches, w: 2}
 
+# ── 外圍關鍵字（備用）────────────────────────────────
+# 和信託不是直接相關，平常不搜，只在某主題候選不足、啟動「期間補抓」時才加進去搜。
+# 收進來的新聞一樣要經過 AI 初篩，與信託、財產管理或稅務無關的會被排除。
+backup:
+  products:
+    zh:
+      - {q: 長照, w: 1}
+      - {q: 退休規劃, w: 1}
+  tax:
+    zh:
+      - {q: 退休規劃 稅, w: 1}
+  policy:
+    zh:
+      - {q: 長照, w: 1}
+      - {q: 退休規劃 政策, w: 1}
+  global:
+    en:
+      - {q: long-term care planning, w: 1}
+      - {q: retirement planning, w: 1}
+
 # 標題或摘要出現這些字就直接排除（依你之前定的範圍：小眾題目不收）
 negative:
   - 殯葬信託
