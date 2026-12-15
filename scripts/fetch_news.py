@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 
 from common import (HEALTH, collect_keyword_items, contains_all, fetch_feed, is_negative,
                     item_date, load_archive, load_yaml, make_item, merge_into, now,
@@ -50,7 +51,19 @@ def main() -> None:
     cutoff = now().date() - dt.timedelta(days=settings.get("archive_retention_days", 120))
     archive = [a for a in archive if item_date(a) >= cutoff]
     save_archive(archive)
-    print(f"抓到 {len(items)} 筆，去重後新增 {added} 筆，封存檔共 {len(archive)} 筆")
+    print(f"抓到 {len(items)} 筆，去重後新增 {added} 筆，封存檔共 {len(archive)} 筆", flush=True)
+
+    # 4.5) 有 API key 就順便初篩近期新聞，分攤到每天做，雙週分析時就不用一次篩幾百筆
+    screen_note = ""
+    if os.environ.get("GEMINI_API_KEY"):
+        from analyze_news import screen
+        recent_cut = now().date() - dt.timedelta(days=settings.get("period_days", 14) + 2)
+        recent = [a for a in archive if item_date(a) >= recent_cut]
+        try:
+            screen(recent, {})
+        except RuntimeError as e:
+            screen_note = f"- 每日初篩失敗（雙週分析時會補做）：{e}"
+        save_archive(archive)
 
     # 5) 健康檢查
     h_cfg = settings.get("health", {})
@@ -76,6 +89,8 @@ def main() -> None:
     gn = [k for k in zero if k.startswith("gnews:")]
     if gn and all(zero[k] >= limit for k in gn):
         alerts.append("- 所有 Google News 搜尋連續多次沒有資料，主力來源可能失效。")
+    if screen_note:
+        alerts.append(screen_note)
     if alerts:
         write_alert([f"### 每日收集 {now():%Y-%m-%d %H:%M}"] + alerts)
 

@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import difflib
+import hashlib
 import json
 import os
 import sys
@@ -29,6 +30,8 @@ SEC_KEYS = [s["key"] for s in SECTIONS]
 LIST_FILE = ROOT / "issue-list.json"
 ISSUE_DIR = ROOT / "issues"
 RUN_DIR = ROOT / "data" / "runs"
+# 初篩標準的版本：prompt_screen.md 一改，舊的初篩結果就自動作廢、重新判斷
+PV = hashlib.sha1(load_text("prompt_screen.md").encode("utf-8")).hexdigest()[:8]
 
 
 # ── 期別 ────────────────────────────────────────────────
@@ -79,7 +82,8 @@ def next_issue_no(end: dt.date) -> int:
 _last_call = [0.0]
 
 
-def gemini(model: str, system: str, user: str, schema: dict, temperature: float = 0.2) -> dict:
+def gemini(model: str, system: str, user: str, schema: dict, temperature: float = 0.2,
+           fast: bool = False) -> dict:
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("沒有設定 GEMINI_API_KEY")
@@ -93,6 +97,8 @@ def gemini(model: str, system: str, user: str, schema: dict, temperature: float 
         "generationConfig": {"temperature": temperature, "responseMimeType": "application/json",
                              "responseSchema": schema},
     }
+    if fast:  # 初篩不需要長考，關掉 thinking 會快很多；模型不支援就自動拿掉重試
+        body["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 0}
     err = ""
     for attempt in range(6):
         _last_call[0] = time.time()
@@ -112,6 +118,9 @@ def gemini(model: str, system: str, user: str, schema: dict, temperature: float 
                 time.sleep(10)
                 continue
         err = f"HTTP {r.status_code}: {r.text[:300]}"
+        if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in body["generationConfig"]:
+            body["generationConfig"].pop("thinkingConfig")
+            continue
         if r.status_code in (429, 500, 502, 503, 504):
             time.sleep(min(30 * 2 ** attempt, 300))
             continue
@@ -152,8 +161,14 @@ WRITE_SCHEMA = {
 }
 
 
+def cached_verdicts(items: list[dict]) -> dict:
+    """封存檔裡已用同一版標準初篩過的結果。"""
+    return {i["id"]: i["verdict"] for i in items if (i.get("verdict") or {}).get("pv") == PV}
+
+
 def screen(items: list[dict], verdicts: dict) -> None:
-    """初篩打分，結果寫進 verdicts[id]。"""
+    """初篩打分，結果寫進 verdicts[id]，也存回每筆新聞的 verdict 欄位。"""
+    verdicts.update({k: v for k, v in cached_verdicts(items).items() if k not in verdicts})
     todo = [i for i in items if i["id"] not in verdicts]
     system = load_text("prompt_screen.md")
     size = S.get("screen_batch_size", 40)
@@ -165,11 +180,14 @@ def screen(items: list[dict], verdicts: dict) -> None:
             lines.append(json.dumps({"id": it["id"], "title": it["title"], "source": it["source"],
                                      "date": item_date(it).isoformat(), "snippet": it.get("snippet", ""),
                                      "keyword_section_hint": hint}, ensure_ascii=False))
-        res = gemini(S["models"]["screen"], system, "\n".join(lines), SCREEN_SCHEMA, temperature=0.1)
+        res = gemini(S["models"]["screen"], system, "\n".join(lines), SCREEN_SCHEMA,
+                     temperature=0.1, fast=True)
+        by_id = {b["id"]: b for b in batch}
         for v in res.get("items", []):
-            if v.get("id") in {b["id"] for b in batch}:
+            if v.get("id") in by_id:
                 verdicts[v["id"]] = v
-        print(f"  初篩 {min(n + size, len(todo))}/{len(todo)}")
+                by_id[v["id"]]["verdict"] = {**v, "pv": PV}   # 存回封存檔，之後不用重篩
+        print(f"  初篩 {min(n + size, len(todo))}/{len(todo)}（另有 {len(items) - len(todo)} 筆已篩過）")
 
 
 # ── 全文 ────────────────────────────────────────────────
