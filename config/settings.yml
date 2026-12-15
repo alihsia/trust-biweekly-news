@@ -1,6 +1,7 @@
 # 信託與資產傳承雙週報｜管線參數
 # 改這裡就能調整行為，不用動程式。
 
+site_url: https://alihsia.github.io/trust-biweekly-news/   # 網站網址（概覽信的連結用）
 period_days: 14            # 每期涵蓋天數（週一到隔週週日）
 max_per_section: 2         # 每個主題最多收錄幾則
 max_highlights: 3          # 本期重點上限（index.html 也會再擋一次）
