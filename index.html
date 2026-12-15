@@ -82,6 +82,8 @@
   .toc .count { margin-left: auto; font-size: 13px; color: var(--muted); }
 
   .disclaimer { font-size: 12px; line-height: 1.7; color: var(--muted); padding: 0 4px; }
+  .contact .ask { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+  .contact .who { font-size: 14px; line-height: 1.7; font-weight: 700; }
 
   /* ── 主題區塊 ─────────────────────────── */
   .section + .section { margin-top: 40px; }
@@ -313,6 +315,10 @@
         `<a href="#${issue.id}-${s.key}" style="${colorOf(s.key)}">
            <span class="dot"></span>${esc(s.title)}</a>`
       ).join("") + `</div>${issue.note ? `<p class="note" style="margin-top:12px">${esc(issue.note)}</p>` : ""}</nav>` +
+      `<section class="panel contact">
+         <p class="ask">如對雙週報有任何建議，歡迎聯繫</p>
+         <h2>聯絡窗口</h2>
+         <div class="who">信託處 信託業務部<br>夏柏雅（南京大樓#5350）</div></section>` +
       `<p class="disclaimer">${esc(DISCLAIMER)}</p>`;
 
     // 四大主題，每個主題兩則並排
