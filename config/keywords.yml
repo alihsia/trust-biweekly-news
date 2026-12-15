@@ -1,0 +1,97 @@
+# 關鍵字設定：每個關鍵字都會變成一條 Google News RSS 搜尋。
+# w = 權重（1–3），影響規則初評分數；想多收某類新聞就加關鍵字，想少收就刪。
+# zh = 台灣繁中新聞，en = 英文國際新聞。
+
+sections:
+  products:
+    zh:
+      - {q: 安養信託, w: 3}
+      - {q: 家族信託, w: 3}
+      - {q: 保險金信託, w: 3}
+      - {q: 員工福利信託, w: 3}
+      - {q: 員工持股信託, w: 3}
+      - {q: 有價證券信託, w: 3}
+      - {q: 股票信託, w: 2}
+      - {q: 遺囑信託, w: 3}
+      - {q: 不動產信託, w: 2}
+      - {q: 子女保障信託, w: 2}
+      - {q: 退休 信託 銀行, w: 2}
+      - {q: 失智 信託, w: 2}
+      - {q: 信託 新商品, w: 2}
+      - {q: 信託業務 銀行, w: 2}
+      - {q: 信託 數位, w: 1}
+    en: []
+
+  tax:
+    zh:
+      - {q: 遺產稅, w: 3}
+      - {q: 贈與稅, w: 3}
+      - {q: 遺贈稅法, w: 3}
+      - {q: 信託 課稅, w: 3}
+      - {q: 信託 所得稅, w: 2}
+      - {q: 財政部 遺產, w: 2}
+      - {q: 最低稅負制, w: 2}
+      - {q: 個人CFC, w: 2}
+      - {q: 房地合一稅 繼承, w: 2}
+      - {q: 海外所得 申報, w: 1}
+    en: []
+
+  policy:
+    zh:
+      - {q: 信託2.0, w: 3}
+      - {q: 金管會 信託, w: 3}
+      - {q: 信託業法, w: 3}
+      - {q: 信託公會, w: 3}
+      - {q: 全齡金融, w: 2}
+      - {q: 高齡金融 金管會, w: 2}
+      - {q: 意定監護, w: 2}
+      - {q: 輔助宣告 監護宣告, w: 2}
+      - {q: 家族辦公室 金管會, w: 2}
+      - {q: 亞洲資產管理中心, w: 2}
+      - {q: 繼承 民法 修正, w: 2}
+      - {q: 特留分, w: 2}
+      - {q: 公益信託, w: 1}
+    en: []
+
+  global:
+    zh:
+      - {q: 家族辦公室 新加坡, w: 2}
+      - {q: 家族辦公室 香港, w: 2}
+      - {q: 日本 信託 高齡, w: 2}
+      - {q: 財富傳承 海外, w: 2}
+    en:
+      - {q: estate planning trust, w: 3}
+      - {q: "trusts and estates", w: 3}
+      - {q: estate tax exemption, w: 3}
+      - {q: inheritance tax, w: 2}
+      - {q: great wealth transfer, w: 2}
+      - {q: family office trust, w: 2}
+      - {q: dementia trust financial planning, w: 2}
+      - {q: trust company launches, w: 2}
+
+# 標題或摘要出現這些字就直接排除（依你之前定的範圍：小眾題目不收）
+negative:
+  - 殯葬信託
+  - 生前契約
+  - 禮儀服務
+  - 基金淨值
+  - ETF 配息
+  - 信託基金 績效
+  - crypto
+  - bitcoin
+
+# 給「一般 RSS 來源」用的過濾：標題或摘要至少要有其中一個字才收
+# （Google News 搜尋本來就是關鍵字結果，不需要這層過濾）
+generic_filter:
+  - 信託
+  - 遺產
+  - 贈與
+  - 繼承
+  - 傳承
+  - 家族辦公室
+  - 監護
+  - 高齡金融
+  - trust
+  - estate
+  - inheritance
+  - family office

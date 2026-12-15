@@ -1,0 +1,52 @@
+# 額外來源（全部選填）。不填也能運作：Google News 關鍵字搜尋就是主力來源。
+
+# Google Alerts：建立快訊時「傳送到」選 RSS 動態消息，把網址貼在下面
+google_alerts: []
+#  - https://www.google.com/alerts/feeds/XXXXXXXX/YYYYYYYY
+
+# 其他 RSS（官方、媒體、國外專業網站）。會先用 keywords.yml 的 generic_filter 過濾
+rss_feeds: []
+#  - {name: 某媒體財經版, url: https://example.com/rss.xml, tier: 1}
+
+# 來源等級：影響規則初評分數（tier1 +2 分、tier2 +1 分）。比對方式是「來源名稱包含這段文字」
+source_tiers:
+  tier1:
+    - 中央社
+    - 經濟日報
+    - 工商時報
+    - 聯合新聞網
+    - 自由財經
+    - 鉅亨
+    - 財訊
+    - 今周刊
+    - 商業周刊
+    - Smart自學網
+    - 金管會
+    - 財政部
+    - Reuters
+    - Bloomberg
+    - Financial Times
+    - Wall Street Journal
+    - WealthManagement
+    - Financial Planning
+    - InvestmentNews
+    - ThinkAdvisor
+    - Barron
+    - CNBC
+    - Forbes
+    - STEP
+  tier2:
+    - Yahoo
+    - ETtoday
+    - 中時
+    - TVBS
+    - 三立
+    - 民視
+    - 華視
+    - 鏡週刊
+    - 風傳媒
+    - 信傳媒
+    - 數位時代
+    - 匯流新聞網
+    - PR Newswire
+    - Business Wire

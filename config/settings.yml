@@ -1,0 +1,35 @@
+# 信託與資產傳承雙週報｜管線參數
+# 改這裡就能調整行為，不用動程式。
+
+period_days: 14            # 每期涵蓋天數（週一到隔週週日）
+max_per_section: 2         # 每個主題最多收錄幾則
+max_highlights: 3          # 本期重點上限（index.html 也會再擋一次）
+highlight_min_score: 8     # 分數達到這個值才可能列入本期重點
+keep_issues: 4             # 網站只保留最近幾期，更早的會自動刪除
+archive_retention_days: 120
+
+# ── 候選新聞不足時的保底機制 ──────────────────────────
+score_threshold: 7         # 正常情況下的收錄門檻（0–10）
+score_floor: 5             # 候選不足時，門檻最低可以降到這裡，不會更低
+min_candidates_per_section: 4   # 某主題達標候選少於這個數，就觸發「期間補抓」
+shortlist_per_section: 6   # 每個主題送去讀全文、撰寫的候選上限
+
+# ── Gemini ──────────────────────────────────────────
+# 用 -latest 別名，Google 換版時不用改；若想固定版本，改成像 gemini-2.5-flash 這種名稱。
+models:
+  screen: gemini-flash-lite-latest   # 初篩打分（量大，用便宜快速的）
+  write: gemini-flash-latest         # 撰寫 ①事件 ②創新 ③影響
+screen_batch_size: 40
+seconds_between_calls: 6   # 免費額度每分鐘次數有限，每次呼叫間隔幾秒
+fulltext_max_chars: 9000
+fulltext_min_chars: 300    # 全文少於這個字數，視為抓不到全文
+
+sections:
+  - {key: products, title: 信託產品與服務動態, prefix: s}
+  - {key: tax,      title: 稅務相關法規,       prefix: t}
+  - {key: policy,   title: 國內政策與監理,     prefix: p}
+  - {key: global,   title: 國際財富傳承,       prefix: g}
+
+health:
+  min_items_per_run: 5     # 單次收集新增少於這個數 → 開 Issue 提醒
+  zero_runs_alert: 6       # 某來源連續幾次（約 3 天）抓到 0 則或失敗 → 開 Issue 提醒
