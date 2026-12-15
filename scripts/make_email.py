@@ -182,15 +182,12 @@ def build(ids: list[str]) -> None:
         issue = load_issue(iid)
         if issue:
             (EMAIL_DIR / f"{iid}.html").write_text(render(issue), encoding="utf-8")
-    # 清掉已不在網站上的舊期概覽
-    for p in EMAIL_DIR.glob("????-??-??.html"):
-        if p.stem not in listed:
-            p.unlink()
+    # 舊期概覽一律保留，不刪除
     if listed:
         latest = load_issue(listed[-1])
         if latest:
             (EMAIL_DIR / "latest.html").write_text(render(latest), encoding="utf-8")
-    write_feed(listed)
+    write_feed(listed[-S.get("keep_issues", 4):])  # RSS 只放最新幾期
 
 
 if __name__ == "__main__":

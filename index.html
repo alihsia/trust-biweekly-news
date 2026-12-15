@@ -65,6 +65,8 @@
   .panel { background: var(--surface); border-radius: var(--radius-card); padding: 20px 20px 18px; }
   .panel h2 { margin: 0 0 12px; font-size: 15px; font-weight: 700; }
   .note { font-size: 13px; color: var(--muted); margin: 0; }
+  .older { margin: 0 0 16px; padding: 10px 14px; border-radius: 8px; background: #F1EEF8; color: #33235F; font-size: 14px; }
+  .older a { color: #33235F; font-weight: 700; margin-left: 8px; }
 
   .hl { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
   .hl a { display: block; text-decoration: none; padding-left: 12px; border-left: 4px solid var(--c); }
@@ -209,7 +211,7 @@
     ["policy",   "國內政策與監理"],
     ["global",   "國際財富傳承"]
   ];
-  const DISCLAIMER = "本週報由AI每雙週自動彙整公開新聞（每期涵蓋兩週，週一至隔週週日），僅供內部研究參考，不構成任何投資、法律或信託規劃建議；原新聞著作權屬各媒體所有，引用前請點選原文連結覆核確認；網站僅保留最近 4 期內容。";
+  const DISCLAIMER = "本週報由AI每雙週自動彙整公開新聞（每期涵蓋兩週，週一至隔週週日），僅供內部研究參考，不構成任何投資、法律或信託規劃建議；原新聞著作權屬各媒體所有，引用前請點選原文連結覆核確認；網站選單列出最近 4 期，更早的期別仍可由當期信件連結開啟。";
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -221,7 +223,8 @@
     .filter(Boolean).join("–");
   const short2 = id => { const [, m, d] = id.split("-"); return `${+m}/${+d}`; };
 
-  let ids = [];          // 期別 id，新到舊
+  let ids = [];          // 選單上的期別 id（最新幾期），新到舊
+  let allIds = [];       // 所有保留的期別 id，新到舊
   const cache = {};      // id -> 已載入的期別內容
   const errors = {};     // id -> 實際失敗原因（路徑 + HTTP 狀態或 JSON 錯誤）
 
@@ -251,11 +254,14 @@
   fetch("issue-list.json", { cache: "no-store" })
     .then(r => { if (!r.ok) throw new Error("manifest"); return r.json(); })
     .then(m => {
-      ids = (m.issues || []).slice().sort().reverse().slice(0, MAX_ISSUES);
+      allIds = (m.issues || []).slice().sort().reverse();
+      ids = allIds.slice(0, MAX_ISSUES);
       if (!ids.length) throw new Error("empty");
       const want = new URLSearchParams(location.search).get("issue");
-      const first = ids.includes(want) ? want : ids[0];
+      // 選單只列最新幾期，但舊期網址（寄出的信件連結）仍可直接開啟
+      const first = allIds.includes(want) ? want : ids[0];
       return Promise.all(ids.map(id => loadIssue(id).catch(() => null)))
+        .then(() => loadIssue(first).catch(() => null))
         .then(() => cache[first] ? render(cache[first], first) : Promise.reject(new Error(first)));
     })
     .catch(e => {
@@ -323,7 +329,8 @@
       `<p class="disclaimer">${esc(DISCLAIMER)}</p>`;
 
     // 四大主題，每個主題兩則並排
-    let html = "";
+    let html = ids.includes(issue.id) ? "" :
+      `<p class="older">這是較早的期別，網站選單只列最新 ${MAX_ISSUES} 期。<a href="?issue=${esc(ids[0])}">看最新一期</a></p>`;
     issue.sections.forEach(s => {
       html += `<section class="section" id="${issue.id}-${s.key}" style="${colorOf(s.key)}">
         <div class="section-head"><span class="bar"></span><h2>${esc(s.title)}</h2>

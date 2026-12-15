@@ -420,13 +420,8 @@ def publish(issue: dict) -> None:
     ISSUE_DIR.mkdir(exist_ok=True)
     (ISSUE_DIR / f"{issue['id']}.json").write_text(json.dumps(issue, ensure_ascii=False, indent=2), encoding="utf-8")
     ids = sorted(set(read_issue_ids()) | {issue["id"]})
-    keep = ids[-S.get("keep_issues", 4):]
-    for old in set(ids) - set(keep):
-        p = issue_path(old)
-        while p:
-            p.unlink()
-            p = issue_path(old)
-    LIST_FILE.write_text(json.dumps({"issues": keep}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # 舊期一律保留，寄出的信件連結才不會失效；網站選單只列最新幾期（index.html 處理）
+    LIST_FILE.write_text(json.dumps({"issues": ids}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     # 同步產生寄信用的一頁概覽與 RSS
     import make_email
     make_email.build([issue["id"]])
