@@ -19,7 +19,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -30,7 +30,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: 收集新聞
+      - name: 收集新聞並初篩
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/fetch_news.py
 
       - name: 存檔
