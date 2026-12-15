@@ -428,6 +428,9 @@ def publish(issue: dict) -> None:
             p.unlink()
             p = issue_path(old)
     LIST_FILE.write_text(json.dumps({"issues": keep}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # 同步產生寄信用的一頁概覽與 RSS
+    import make_email
+    make_email.build([issue["id"]])
 
 
 def main() -> None:
