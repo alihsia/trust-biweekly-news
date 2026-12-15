@@ -85,7 +85,7 @@
   .section-head h2 { margin: 0; font-size: 22px; font-weight: 900; }
   .section-head .count { font-size: 14px; color: var(--muted); }
 
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
   .empty {
     background: var(--surface); border-radius: var(--radius-card); padding: 22px 24px;
     color: var(--muted); margin: 0;
@@ -113,11 +113,13 @@
   }
   .tabs button:hover { color: var(--ink); }
   .tabs button[aria-selected="true"] { color: var(--c); border-bottom-color: var(--c); font-weight: 700; }
-  .pane { white-space: pre-line; font-size: 14.5px; line-height: 1.85; padding-top: 12px; }
-  .pane[hidden] { display: none; }
+  /* 三段內容疊在同一格，高度取最長的一段，切換時卡片不會忽長忽短 */
+  .panes { display: grid; margin-bottom: 16px; }
+  .pane { grid-area: 1 / 1; white-space: pre-line; font-size: 14.5px; line-height: 1.85; padding-top: 12px; }
+  .pane[hidden] { display: block; visibility: hidden; }
 
   .src {
-    align-self: flex-start; margin-top: 16px; font-size: 13px; font-weight: 500; color: var(--c);
+    align-self: flex-start; margin-top: auto; font-size: 13px; font-weight: 500; color: var(--c);
     text-decoration: none; border: 1px solid color-mix(in srgb, var(--c) 35%, #fff);
     border-radius: 999px; padding: 4px 14px;
   }
@@ -302,9 +304,9 @@
           ${panes.length ? `<div class="tabs" role="tablist" aria-label="${esc(it.title)}">` + panes.map(([label, k], n) =>
             `<button role="tab" id="${aid(it.id)}-t-${k}" aria-controls="${aid(it.id)}-p-${k}"
                aria-selected="${n === 0}" tabindex="${n === 0 ? 0 : -1}">${label}</button>`).join("") + `</div>` +
-            panes.map(([, k], n) =>
+            `<div class="panes">` + panes.map(([, k], n) =>
             `<div class="pane" role="tabpanel" id="${aid(it.id)}-p-${k}" aria-labelledby="${aid(it.id)}-t-${k}"
-               ${n === 0 ? "" : "hidden"}>${esc(it[k])}</div>`).join("") : ""}
+               ${n === 0 ? "" : "hidden"}>${esc(it[k])}</div>`).join("") + `</div>` : ""}
           ${it.url ? `<a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">閱讀原文${it.source ? `｜${esc(it.source)}` : ""}</a>` : ""}
         </article>`;
       }).join("") + `</div></section>`;
