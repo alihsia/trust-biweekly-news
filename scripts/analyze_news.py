@@ -284,6 +284,10 @@ def backfill(sec: str, start: dt.date, end: dt.date, archive: list[dict], tiers:
     kw_cfg = load_yaml("keywords.yml")
     suffix = f"after:{(start - dt.timedelta(days=1)).isoformat()} before:{(end + dt.timedelta(days=1)).isoformat()}"
     items, _ = collect_keyword_items(kw_cfg, tiers, sections=[sec], query_suffix=suffix, pause=1.5)
+    # 再加上外圍關鍵字（長照、退休規劃等），只有補抓時才用
+    backup = {"sections": kw_cfg.get("backup") or {}, "negative": kw_cfg.get("negative", [])}
+    extra, _ = collect_keyword_items(backup, tiers, sections=[sec], query_suffix=suffix, pause=1.5)
+    items += extra
     items = [i for i in items if start <= item_date(i) <= end]
     added = merge_into(archive, items, tiers)
     print(f"  補抓 {sec}：搜到 {len(items)} 筆，新增 {added} 筆")
