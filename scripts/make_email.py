@@ -119,13 +119,13 @@ def render(issue: dict) -> str:
   <!--[if mso]>
   <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{e(link(iid))}" style="height:44px;v-text-anchor:middle;width:360px;" arcsize="14%" stroke="f" fillcolor="#33235F">
     <w:anchorlock/>
-    <center style="color:#FFFFFF;font-family:{FONT};font-size:15px;font-weight:bold;">閱讀完整雙週報（事件・創新・影響）</center>
+    <center style="color:#FFFFFF;font-family:{FONT};font-size:15px;font-weight:bold;">閱讀完整雙週報告</center>
   </v:roundrect>
   <![endif]-->
   <!--[if !mso]><!-- -->
   <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
     <td bgcolor="#33235F" align="center" style="background:#33235F;border-radius:6px;padding:12px 30px;mso-padding-alt:12px 30px;">
-      <a href="{e(link(iid))}" style="display:inline-block;font-family:{FONT};font-size:15px;font-weight:bold;line-height:20px;color:#FFFFFF;text-decoration:none;">閱讀完整雙週報（事件・創新・影響）</a>
+      <a href="{e(link(iid))}" style="display:inline-block;font-family:{FONT};font-size:15px;font-weight:bold;line-height:20px;color:#FFFFFF;text-decoration:none;">閱讀完整雙週報告</a>
     </td></tr></table>
   <!--<![endif]-->
 </td></tr>
