@@ -85,7 +85,8 @@
   .section-head h2 { margin: 0; font-size: 22px; font-weight: 900; }
   .section-head .count { font-size: 14px; color: var(--muted); }
 
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+  /* 同一排的卡片用 subgrid 共用列高：標題、簡介、分頁籤、內容、原文連結各自對齊 */
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; row-gap: 0; }
   .empty {
     background: var(--surface); border-radius: var(--radius-card); padding: 22px 24px;
     color: var(--muted); margin: 0;
@@ -94,7 +95,8 @@
   /* ── 新聞卡片 ─────────────────────────── */
   .card {
     background: var(--surface); border-radius: var(--radius-card); border-top: 4px solid var(--c);
-    padding: 22px 24px 20px; display: flex; flex-direction: column;
+    padding: 22px 24px 20px;
+    display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0;
   }
   .byline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 13px; color: var(--muted); }
   .tag {
@@ -102,8 +104,13 @@
     background: color-mix(in srgb, var(--c) 10%, #fff); border-radius: var(--radius-chip); padding: 1px 8px;
   }
   .byline .date { margin-left: auto; }
-  .card h3 { margin: 12px 0 8px; font-size: 19px; line-height: 1.5; font-weight: 700; }
-  .lede { margin: 0 0 16px; color: #3B4957; }
+  .card h3 { margin: 12px 0 8px; font-size: 19px; line-height: 1.5; font-weight: 700; align-self: start; }
+  /* 簡介固定三行：不足補空白，超過以「…」收尾（滑鼠移上去可看全文） */
+  .lede {
+    margin: 0 0 16px; color: #3B4957;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3;
+    overflow: hidden; min-height: calc(3 * 1.75em); align-self: start;
+  }
 
   .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); }
   .tabs button {
@@ -119,7 +126,7 @@
   .pane[hidden] { display: block; visibility: hidden; }
 
   .src {
-    align-self: flex-start; margin-top: auto; font-size: 13px; font-weight: 500; color: var(--c);
+    align-self: end; justify-self: start; margin-top: auto; font-size: 13px; font-weight: 500; color: var(--c);
     text-decoration: none; border: 1px solid color-mix(in srgb, var(--c) 35%, #fff);
     border-radius: 999px; padding: 4px 14px;
   }
@@ -137,7 +144,8 @@
 
   /* ── 窄螢幕 ───────────────────────────── */
   @media (max-width: 1100px) {
-    .grid { grid-template-columns: minmax(0, 1fr); }
+    .grid { grid-template-columns: minmax(0, 1fr); row-gap: 20px; }
+    .card { display: flex; flex-direction: column; }
   }
   @media (max-width: 860px) {
     .wrap { padding: 0 16px; }
@@ -300,14 +308,14 @@
           <div class="byline">${(it.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}
             ${it.date ? `<span class="date">${esc(String(it.date).replace(/-/g, "/"))}</span>` : ""}</div>
           <h3>${esc(it.title)}</h3>
-          ${it.summary ? `<p class="lede">${esc(it.summary)}</p>` : ""}
+          <p class="lede" title="${esc(it.summary || "")}">${esc(it.summary || "")}</p>
           ${panes.length ? `<div class="tabs" role="tablist" aria-label="${esc(it.title)}">` + panes.map(([label, k], n) =>
             `<button role="tab" id="${aid(it.id)}-t-${k}" aria-controls="${aid(it.id)}-p-${k}"
                aria-selected="${n === 0}" tabindex="${n === 0 ? 0 : -1}">${label}</button>`).join("") + `</div>` +
             `<div class="panes">` + panes.map(([, k], n) =>
             `<div class="pane" role="tabpanel" id="${aid(it.id)}-p-${k}" aria-labelledby="${aid(it.id)}-t-${k}"
-               ${n === 0 ? "" : "hidden"}>${esc(it[k])}</div>`).join("") + `</div>` : ""}
-          ${it.url ? `<a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">閱讀原文${it.source ? `｜${esc(it.source)}` : ""}</a>` : ""}
+               ${n === 0 ? "" : "hidden"}>${esc(it[k])}</div>`).join("") + `</div>` : `<div></div><div></div>`}
+          ${it.url ? `<a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">閱讀原文${it.source ? `｜${esc(it.source)}` : ""}</a>` : `<span></span>`}
         </article>`;
       }).join("") + `</div></section>`;
     });
