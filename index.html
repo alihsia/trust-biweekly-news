@@ -347,6 +347,10 @@
          <span>（${esc(it.source || "")}${it.date ? "，" + esc(it.date) : ""}）</span></li>`).join("") + `</ol></details>`;
 
     content.innerHTML = html;
+
+    // 從概覽信點進來時，網址帶 #期別-新聞編號，直接捲到那一則
+    const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) requestAnimationFrame(() => target.scrollIntoView());
   }
 
   // 卡片內「事件／創新／影響」切換（點擊與左右方向鍵）
