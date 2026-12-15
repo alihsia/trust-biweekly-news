@@ -311,7 +311,7 @@
       ).join("") + `</ul></section>` : "") +
       `<nav class="panel" aria-label="主題"><h2>主題</h2><div class="toc">` + issue.sections.map(s =>
         `<a href="#${issue.id}-${s.key}" style="${colorOf(s.key)}">
-           <span class="dot"></span>${esc(s.title)}<span class="count">${s.items.length} 則</span></a>`
+           <span class="dot"></span>${esc(s.title)}</a>`
       ).join("") + `</div>${issue.note ? `<p class="note" style="margin-top:12px">${esc(issue.note)}</p>` : ""}</nav>` +
       `<p class="disclaimer">${esc(DISCLAIMER)}</p>`;
 
@@ -320,7 +320,7 @@
     issue.sections.forEach(s => {
       html += `<section class="section" id="${issue.id}-${s.key}" style="${colorOf(s.key)}">
         <div class="section-head"><span class="bar"></span><h2>${esc(s.title)}</h2>
-          <span class="count">${s.items.length} 則</span></div>`;
+          </div>`;
       if (!s.items.length) { html += `<p class="empty">本期無重要動態。</p></section>`; return; }
       html += `<div class="grid${s.items.length === 1 ? " single" : ""}">` + s.items.map(it => {
         const panes = TRIAD.filter(([, k]) => it[k]);
@@ -342,7 +342,7 @@
 
     // 參考來源（預設收合）
     const refs = all.filter(it => it.url);
-    if (refs.length) html += `<details class="refs"><summary>參考來源（${refs.length}）</summary><ol>` + refs.map(it =>
+    if (refs.length) html += `<details class="refs"><summary>參考來源</summary><ol>` + refs.map(it =>
       `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
          <span>（${esc(it.source || "")}${it.date ? "，" + esc(it.date) : ""}）</span></li>`).join("") + `</ol></details>`;
 
