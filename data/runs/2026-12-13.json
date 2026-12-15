@@ -1,0 +1,4203 @@
+{
+  "period": [
+    "2026-11-30",
+    "2026-12-13"
+  ],
+  "pool": 93,
+  "sections": {
+    "products": {
+      "initial_qualified": 2,
+      "backfilled": true,
+      "threshold_used": 7,
+      "final_qualified": 20,
+      "published": [
+        "日本鬆綁不動產投資信託規範，放寬資料中心機電設備認定並調高資本返還上限至100%",
+        "信託公會攜手聯卡中心向24家醫療與信託機構推廣「信託Pay」，推動信託帳戶即時支付照護費用"
+      ]
+    },
+    "tax": {
+      "initial_qualified": 3,
+      "backfilled": true,
+      "threshold_used": 7,
+      "final_qualified": 53,
+      "published": [
+        "財政部公告116年度遺產稅免稅額調高至1492萬元、贈與稅調高至273萬元",
+        "中區國稅局提醒受託人依限辦理信託所得申報，未調查前補報且所得六萬元以下免罰"
+      ]
+    },
+    "policy": {
+      "initial_qualified": 11,
+      "backfilled": false,
+      "threshold_used": 7,
+      "final_qualified": 11,
+      "published": [
+        "跨部會研商百年信託課稅原則，預計以他益信託限期百年課一次贈與稅",
+        "金管會銀行局表示連續受益人百年信託之配套措施與課稅原則預計年底出爐"
+      ]
+    },
+    "global": {
+      "initial_qualified": 37,
+      "backfilled": false,
+      "threshold_used": 7,
+      "final_qualified": 37,
+      "published": [
+        "輝達執行長黃仁勳結合LLC與GRAT信託架構，移轉260億美元股票估省80億美元遺產稅",
+        "黃仁勳結合LLC與贈與人保留年金信託轉移260億美元股票，外媒估省下80億美元遺產稅"
+      ]
+    }
+  },
+  "verdicts": {
+    "ff9119f1a451": {
+      "id": "ff9119f1a451",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "壽險業負責人會議",
+      "reason": "與信託業務無直接關聯"
+    },
+    "f76dbb452444": {
+      "id": "f76dbb452444",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "安大略省遺產訴訟時效",
+      "reason": "純屬海外法律訴訟時效個案，與信託或資產傳承無直接重大關聯"
+    },
+    "783267f95cb9": {
+      "id": "783267f95cb9",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "照服員心路歷程",
+      "reason": "純社會人物報導"
+    },
+    "a7b5edab64dc": {
+      "id": "a7b5edab64dc",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "海外資產傳承與遺產稅解析",
+      "reason": "探討海外遺產稅、資產凍結及防範離婚分產等財富傳承實務議題"
+    },
+    "505d936c05b3": {
+      "id": "505d936c05b3",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "南韓財產稅與繼承稅佔比居冠",
+      "reason": "國際稅務比較數據，有助了解南韓繼承稅與財產稅負擔情況"
+    },
+    "1a9bf5b952d7": {
+      "id": "1a9bf5b952d7",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "南韓財產稅與繼承稅佔比居冠",
+      "reason": "與505d936c05b3同事件之英文報導，探討南韓繼承稅與財產稅情況"
+    },
+    "2df1feefd989": {
+      "id": "2df1feefd989",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "南韓財產稅與繼承稅佔比居冠",
+      "reason": "與前述相同之國際稅務統計新聞"
+    },
+    "27175b2dba06": {
+      "id": "27175b2dba06",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "香港家辦稅收優惠擴圍",
+      "reason": "偏向股市與券商利多分析，與信託或財富傳承直接關聯較低"
+    },
+    "2c336387c9f4": {
+      "id": "2c336387c9f4",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "印度家族法繼承與分割",
+      "reason": "屬於印度特定家族法與無遺囑繼承個案"
+    },
+    "cdde05cf191f": {
+      "id": "cdde05cf191f",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "南韓財產稅與繼承稅佔比居冠",
+      "reason": "與前述相同之南韓繼承稅與財產稅統計新聞"
+    },
+    "2d12290d274d": {
+      "id": "2d12290d274d",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "男星美國尋盲盒",
+      "reason": "娛樂八卦新聞"
+    },
+    "2795a1de0cea": {
+      "id": "2795a1de0cea",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "上市公司勞資新聞",
+      "reason": "純勞資與產業新聞"
+    },
+    "63095eb3cb42": {
+      "id": "63095eb3cb42",
+      "relevant": true,
+      "section": "policy",
+      "score": 8,
+      "event": "推廣意定監護契約",
+      "reason": "探討意定監護與高齡善終規劃，符合信託與高齡金融推廣範疇"
+    },
+    "92328956107c": {
+      "id": "92328956107c",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "藥廠新品上市",
+      "reason": "生技醫療產業新聞"
+    },
+    "664ff4c07010": {
+      "id": "664ff4c07010",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "瑜伽與心臟復健研究",
+      "reason": "醫療健康衛教新聞"
+    },
+    "49613340a2d8": {
+      "id": "49613340a2d8",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "地方市集活動",
+      "reason": "地方生活新聞"
+    },
+    "2bfbaf2474fe": {
+      "id": "2bfbaf2474fe",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "藝人動態",
+      "reason": "娛樂八卦新聞"
+    },
+    "52e3d541fd7f": {
+      "id": "52e3d541fd7f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "香港豪門爭產事件",
+      "reason": "純社會豪門爭產八卦新聞"
+    },
+    "070b7b336abe": {
+      "id": "070b7b336abe",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "名人遺囑分配遺產",
+      "reason": "個人遺產分配花絮，缺乏制度參考價值"
+    },
+    "038f0965d80e": {
+      "id": "038f0965d80e",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "藝人糾紛新聞",
+      "reason": "純社會娛樂新聞"
+    },
+    "fe2af3f67592": {
+      "id": "fe2af3f67592",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "基金或標的淨值表現",
+      "reason": "金融商品淨值與績效報導"
+    },
+    "abcc4232c202": {
+      "id": "abcc4232c202",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "地方訃聞",
+      "reason": "純訃聞公告"
+    },
+    "d3154ce08fc2": {
+      "id": "d3154ce08fc2",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "北方信託市場展望",
+      "reason": "機構對中東資本市場的宏觀展望，非信託本業服務動態"
+    },
+    "c244e301e748": {
+      "id": "c244e301e748",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "英國稅務稽查房屋估值",
+      "reason": "英國稅務局針對房屋估值之行政稽查"
+    },
+    "b6bfb1e0f4c8": {
+      "id": "b6bfb1e0f4c8",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "英國BBC稅爭議",
+      "reason": "英國政治與媒體政策評論"
+    },
+    "181f404f0f69": {
+      "id": "181f404f0f69",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "台灣金聯平價宅方案",
+      "reason": "房市住宅政策，非信託業務範疇"
+    },
+    "70368443789a": {
+      "id": "70368443789a",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "運動員獲頒獎項",
+      "reason": "體育活動新聞"
+    },
+    "fb88dbec9957": {
+      "id": "fb88dbec9957",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "南韓財產稅與繼承稅佔比居冠",
+      "reason": "與505d936c05b3同事件之南韓繼承稅與財產稅報導"
+    },
+    "57263e17d5e9": {
+      "id": "57263e17d5e9",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "名人資產保護與傳承規劃",
+      "reason": "探討巨額資產保護與傳承規劃方式"
+    },
+    "e4479f408cc4": {
+      "id": "e4479f408cc4",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "英國遺產稅與家族資產分配",
+      "reason": "探討稅制變動對家族遺產平等分配之影響"
+    },
+    "e401fd243f19": {
+      "id": "e401fd243f19",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "超商咖啡優惠",
+      "reason": "商業行銷與促銷活動"
+    },
+    "53909a242c47": {
+      "id": "53909a242c47",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "泛公股金融整併",
+      "reason": "金融機構合併議題，未直接聚焦信託業務"
+    },
+    "66f38cb5ec6f": {
+      "id": "66f38cb5ec6f",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "年末財務檢視清單",
+      "reason": "一般個人理財檢視指南"
+    },
+    "e3bb890c0150": {
+      "id": "e3bb890c0150",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "美國各州財產稅排名",
+      "reason": "純地方稅務排名統計"
+    },
+    "f0635e68b551": {
+      "id": "f0635e68b551",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "南韓財產稅與繼承稅佔比居冠",
+      "reason": "與前述相同之南韓繼承與財產稅國際比較新聞"
+    },
+    "88b489c5763b": {
+      "id": "88b489c5763b",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "體育賽事獎項頒發",
+      "reason": "體育活動新聞"
+    },
+    "e19b2d6fe806": {
+      "id": "e19b2d6fe806",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "體育賽事獎項頒發",
+      "reason": "體育活動新聞"
+    },
+    "8f3e962ab0b1": {
+      "id": "8f3e962ab0b1",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "銀行營運獲利創新高",
+      "reason": "單一銀行整體財報表現，非信託專屬業務動態"
+    },
+    "8323dc254f6f": {
+      "id": "8323dc254f6f",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "知識產權信託與IP證券化應用",
+      "reason": "探討知識產權信託（IP Trust）在助力IP出海與證券化的應用，具信託業務參考價值"
+    },
+    "a4b689ba550c": {
+      "id": "a4b689ba550c",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "體育賽事獎項頒發",
+      "reason": "體育活動新聞"
+    },
+    "6ddc97b32a73": {
+      "id": "6ddc97b32a73",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "超高淨值家族財富傳承",
+      "reason": "報導超高淨值家族年輕化與子女傳承規劃趨勢，具國際財富管理參考價值。"
+    },
+    "edffdebea851": {
+      "id": "edffdebea851",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "富裕家族直接投資趨勢",
+      "reason": "探討富裕家族與家族辦公室繞過私募股權直接進行交易的市場趨勢。"
+    },
+    "c8fccd8fbc3c": {
+      "id": "c8fccd8fbc3c",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "高雄醫院周邊房價分析",
+      "reason": "純房地產與區域房市分析，與信託業務無直接關聯。"
+    },
+    "aa1335914968": {
+      "id": "aa1335914968",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "家庭生活趣聞",
+      "reason": "純生活八卦新聞。"
+    },
+    "325c5a819a41": {
+      "id": "325c5a819a41",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "桃園航空城計畫",
+      "reason": "都市計畫與建設新聞，與信託無關。"
+    },
+    "56d0fcc5c1bf": {
+      "id": "56d0fcc5c1bf",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "企業ESG與公益活動",
+      "reason": "企業社會責任與生態保育活動，非信託相關政策。"
+    },
+    "29ef54226ded": {
+      "id": "29ef54226ded",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "遺產分配爭議社會新聞",
+      "reason": "純屬社會家庭爭產八卦，無法律制度新見解。"
+    },
+    "7ba15eef7e19": {
+      "id": "7ba15eef7e19",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "社會住宅包租代管爭議",
+      "reason": "社會住宅租賃爭議，與信託業務無關。"
+    },
+    "a16091ea1ff8": {
+      "id": "a16091ea1ff8",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "企業加薪與福利調整",
+      "reason": "一般企業薪酬福利新聞，非員工福利信託業務推動。"
+    },
+    "eafa5ab5057f": {
+      "id": "eafa5ab5057f",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "納斯達克成分股調整",
+      "reason": "指數成分股調整，純股市行情與投資。"
+    },
+    "54c4b14dc758": {
+      "id": "54c4b14dc758",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "海外企業IPO上市",
+      "reason": "企業首次公開募股，純股市與IPO動態。"
+    },
+    "c9eaa164adfc": {
+      "id": "c9eaa164adfc",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "企業股票財富創造排名",
+      "reason": "股票投資與財富增長排行，非財富傳承規劃。"
+    },
+    "be34d8905fc1": {
+      "id": "be34d8905fc1",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "海外企業IPO上市",
+      "reason": "企業首次公開募股，純股市與IPO動態。"
+    },
+    "cb07a99350c9": {
+      "id": "cb07a99350c9",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "香港房價與租金指數",
+      "reason": "純房地產市場行情與價格走勢。"
+    },
+    "a5c9ceb31073": {
+      "id": "a5c9ceb31073",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "英國遺產稅漏洞探討",
+      "reason": "探討遺產稅相關法規漏洞與稅務規劃，具國際借鏡價值。"
+    },
+    "5f157492f37e": {
+      "id": "5f157492f37e",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "遺囑分配爭議八卦",
+      "reason": "純屬家庭遺產分配之八卦社會新聞。"
+    },
+    "83684c199161": {
+      "id": "83684c199161",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "人物逝世哀悼",
+      "reason": "人物生平與社會公益報導，非信託或稅務專業。"
+    },
+    "7015a5fbfde7": {
+      "id": "7015a5fbfde7",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "企業愛國表態",
+      "reason": "企業形象新聞，與信託或稅務無關。"
+    },
+    "5aab34113c57": {
+      "id": "5aab34113c57",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "北方信託拓展海灣資本市場",
+      "reason": "國際大型信託與資產管理機構的區域擴張策略。"
+    },
+    "8f495d490071": {
+      "id": "8f495d490071",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "商圈空置率與消費分析",
+      "reason": "商業房地產與零售市場分析。"
+    },
+    "e3e7309b569e": {
+      "id": "e3e7309b569e",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "南韓不動產相關稅負檢討",
+      "reason": "分析國家財產稅與交易稅對資產流動性的影響，具稅務政策參考價值。"
+    },
+    "e31456d8f8dc": {
+      "id": "e31456d8f8dc",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "美國地方議會法案推動",
+      "reason": "資料中心開發法案，與信託無關。"
+    },
+    "dd674b3daa11": {
+      "id": "dd674b3daa11",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "體育獎學金頒獎",
+      "reason": "體育贊助與獎學金頒發，非信託政策。"
+    },
+    "814290e4308e": {
+      "id": "814290e4308e",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "日本鬆綁不動產投資信託規範",
+      "reason": "日本REITs法規鬆綁以對應資料中心投資熱潮，具同業參考價值。"
+    },
+    "b004d8bf44c1": {
+      "id": "b004d8bf44c1",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "董事內部人股票增持",
+      "reason": "高階主管內部股票交易，純股市行情。"
+    },
+    "9e57b470a022": {
+      "id": "9e57b470a022",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "年終資產與遺產規劃建議",
+      "reason": "專業遺產規畫律師針對年底前提出的資產傳承與稅務規劃建議。"
+    },
+    "6e8d13006e49": {
+      "id": "6e8d13006e49",
+      "relevant": true,
+      "section": "global",
+      "score": 6,
+      "event": "退休人士所得稅免稅項目",
+      "reason": "探討退休所得稅務規定，對資產規劃具參考性。"
+    },
+    "cd980e826110": {
+      "id": "cd980e826110",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "棒球賽事與信用卡優惠",
+      "reason": "行銷活動與售票優惠，非信託業務。"
+    },
+    "4f573228deb3": {
+      "id": "4f573228deb3",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "畜牧廢棄物處理中心擴建",
+      "reason": "環保與綠能基礎建設新聞。"
+    },
+    "f87b3e707554": {
+      "id": "f87b3e707554",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "ETF商品推薦",
+      "reason": "基金與ETF績效及標的推薦，依規定排除。"
+    },
+    "1cccdb039a5b": {
+      "id": "1cccdb039a5b",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "美國勞動法規到期",
+      "reason": "勞動權益與疫情相關法規到期，非財富傳承範疇。"
+    },
+    "5160af23e718": {
+      "id": "5160af23e718",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "藝術展覽活動",
+      "reason": "藝文展覽宣傳新聞。"
+    },
+    "e7ee4c690cf9": {
+      "id": "e7ee4c690cf9",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "公共藝術裝置活動",
+      "reason": "地方觀光與活動新聞。"
+    },
+    "942aa7271eca": {
+      "id": "942aa7271eca",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "退休金制度重大變革",
+      "reason": "探討即將到來的退休金制度調整及其對個人理財的影響。"
+    },
+    "8ca4ccad0895": {
+      "id": "8ca4ccad0895",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "私校招生獎學金",
+      "reason": "教育招生與行銷新聞。"
+    },
+    "45136a4488f2": {
+      "id": "45136a4488f2",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "彈性支出帳戶(FSA)使用提醒",
+      "reason": "員工福利消費支出的稅前帳戶使用提示，與信託無直接關係。"
+    },
+    "6cc290d7ddfe": {
+      "id": "6cc290d7ddfe",
+      "relevant": true,
+      "section": "policy",
+      "score": 10,
+      "event": "立法院修正刪除兄弟姊妹特留分",
+      "reason": "民法繼承編修正刪除兄弟姊妹特留分，對遺囑規劃與繼承實務具有決定性影響。"
+    },
+    "2cfb75600917": {
+      "id": "2cfb75600917",
+      "relevant": true,
+      "section": "policy",
+      "score": 10,
+      "event": "立法院修正刪除兄弟姊妹特留分",
+      "reason": "報導立院刪除手足特留分並提醒立遺囑重要性，直接影響繼承與信託規劃。"
+    },
+    "e873987c7572": {
+      "id": "e873987c7572",
+      "relevant": false,
+      "section": "policy",
+      "score": 4,
+      "event": "公平待客與永續治理專欄",
+      "reason": "總體金融業公平待客與永續治理理念，偏向通則未能聚焦信託業務。"
+    },
+    "0216c22fee6c": {
+      "id": "0216c22fee6c",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "個人發跡故事",
+      "reason": "個人人物專訪與傳記故事，非財富傳承制度報導。"
+    },
+    "417b7e193b27": {
+      "id": "417b7e193b27",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "貝爾法斯特和平計畫",
+      "reason": "與信託與資產傳承無關"
+    },
+    "1b2eda4b5b21": {
+      "id": "1b2eda4b5b21",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "廟宇語言服務",
+      "reason": "純社會地方新聞"
+    },
+    "d171288fa9f3": {
+      "id": "d171288fa9f3",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "食品公司行銷策略",
+      "reason": "與信託與資產傳承無關"
+    },
+    "c444f576ca4c": {
+      "id": "c444f576ca4c",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "中小企業趨勢預測",
+      "reason": "內容過於空泛且與資產傳承無直接關聯"
+    },
+    "3a1e459cf49f": {
+      "id": "3a1e459cf49f",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "印度政治土地爭議",
+      "reason": "與信託業務無關"
+    },
+    "e85f058a4f47": {
+      "id": "e85f058a4f47",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "國泰世華公平待客",
+      "reason": "屬於一般公司治理與公平待客範疇，非信託專屬政策"
+    },
+    "f54b17d58311": {
+      "id": "f54b17d58311",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "牙膏廣告挨罰",
+      "reason": "純社會消費新聞"
+    },
+    "c04a8f592dba": {
+      "id": "c04a8f592dba",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "英國民眾欠費警訊",
+      "reason": "總體經濟與消費金融風險，非信託業務範疇"
+    },
+    "339c348b7597": {
+      "id": "339c348b7597",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "美國黃金IRA繼承與信託規範",
+      "reason": "探討退休帳戶（IRA）與黃金信託的繼承規範及時限限制，具國際資產傳承參考價值"
+    },
+    "ee7c1f455fe7": {
+      "id": "ee7c1f455fe7",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "餐飲銷售稅務科技",
+      "reason": "屬於一般營業稅與餐飲業科技範疇"
+    },
+    "ec468cfe6228": {
+      "id": "ec468cfe6228",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "台中AI推演能源危機",
+      "reason": "與信託業務無關"
+    },
+    "000eeea96313": {
+      "id": "000eeea96313",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "董事出售公司股票",
+      "reason": "一般美股內部人交易，無涉信託業務"
+    },
+    "53b659b2055d": {
+      "id": "53b659b2055d",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "美國遺產分配訴訟",
+      "reason": "探討美國遺產規劃與家族爭產實務案例，具資產傳承參考價值"
+    },
+    "f53f3f472b83": {
+      "id": "f53f3f472b83",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "同業得獎",
+      "reason": "屬於同業得獎新聞，依規定排除。"
+    },
+    "a114d276146a": {
+      "id": "a114d276146a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "同業得獎",
+      "reason": "屬於同業得獎新聞，依規定排除。"
+    },
+    "a46cff808cb8": {
+      "id": "a46cff808cb8",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "同業得獎",
+      "reason": "屬於同業得獎新聞，依規定排除。"
+    },
+    "f42eeb71ceee": {
+      "id": "f42eeb71ceee",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "失智後財產管理",
+      "reason": "探討高齡失智者的資產管理與信託需求，具一般參考價值。"
+    },
+    "1ae683b92e57": {
+      "id": "1ae683b92e57",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "家族辦公室跨域整合",
+      "reason": "探討超高齡社會下家族辦公室與家族傳承之商業創新。"
+    },
+    "70c56ccfa3f6": {
+      "id": "70c56ccfa3f6",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "信託費用與收益試算",
+      "reason": "分析資產管理信託費用的長期試算與銀行收益關係。"
+    },
+    "05c648845087": {
+      "id": "05c648845087",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "失智帳戶凍結解法",
+      "reason": "探討長輩失智後帳戶被凍結的實務困境與信託等解法。"
+    },
+    "88d2569a6f61": {
+      "id": "88d2569a6f61",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "信託公會家族信託培訓",
+      "reason": "信託公會舉辦家族信託課程，反映跨國資產管理與傳承規劃趨勢。"
+    },
+    "33b61a13c770": {
+      "id": "33b61a13c770",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "同業得獎",
+      "reason": "屬於同業得獎新聞，依規定排除。"
+    },
+    "7120870c11a2": {
+      "id": "7120870c11a2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "親屬間借名登記爭議",
+      "reason": "純屬親屬間財產代管與借名登記爭議，無涉信託法規核心。"
+    },
+    "baaadc60ec32": {
+      "id": "baaadc60ec32",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "信託Pay上線應用",
+      "reason": "信託公會推動信託Pay串聯醫療長照支付，為重要信託業務創新。"
+    },
+    "18cdd4fbcf71": {
+      "id": "18cdd4fbcf71",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "信託Pay上線應用",
+      "reason": "信託公會攜手聯卡中心擴大信託Pay應用場域，具重要同業動態價值。"
+    },
+    "0b8ceb1a33ae": {
+      "id": "0b8ceb1a33ae",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "信託公會家族信託培訓",
+      "reason": "報導信託公會開設家族信託課程，推廣傳承規劃。"
+    },
+    "c607747dd2c9": {
+      "id": "c607747dd2c9",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "信託公會家族信託培訓",
+      "reason": "信託公會深化家族信託服務並邀專家研討跨國傳承。"
+    },
+    "8d096352fc13": {
+      "id": "8d096352fc13",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行舉辦理財講座",
+      "reason": "屬於銀行的行銷宣導講座活動，實質內容有限。"
+    },
+    "c68f428ccbae": {
+      "id": "c68f428ccbae",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "TISA與全齡金融推動",
+      "reason": "集保探討以TISA落實全齡金融，具參考價值。"
+    },
+    "718d74c999f4": {
+      "id": "718d74c999f4",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行舉辦理財講座",
+      "reason": "屬於銀行舉辦之一般講座活動新聞。"
+    },
+    "5d41d9e647a2": {
+      "id": "5d41d9e647a2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "金控營運展望",
+      "reason": "屬於金控整體營運與獲利展望，非信託專屬新聞。"
+    },
+    "2038c53b5bad": {
+      "id": "2038c53b5bad",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "行員專訪與經營理念",
+      "reason": "高階主管專訪與企業形象經營分享，無具體業務推動細節。"
+    },
+    "b5644cdc6a53": {
+      "id": "b5644cdc6a53",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "退休理財心態探討",
+      "reason": "屬於一般退休理財與心理建設專欄文章。"
+    },
+    "46b8e0a10fee": {
+      "id": "46b8e0a10fee",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "監護宣告法律解析",
+      "reason": "偏向家事法律常識與監護宣告解析，非信託本業直接相關。"
+    },
+    "1c31b69592b2": {
+      "id": "1c31b69592b2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "資產傳承與親子理財專訪",
+      "reason": "屬於專家訪談性質的理財教養專欄，內容偏泛。"
+    },
+    "3dab4e48acf1": {
+      "id": "3dab4e48acf1",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "單身頂客族信託規劃",
+      "reason": "探討無子女單身族利用信託處理不動產與身後安排的趨勢。"
+    },
+    "20be1a028015": {
+      "id": "20be1a028015",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "保險業跨業健康管理",
+      "reason": "主軸為保險業健康管理應用，與信託業務關聯較遠。"
+    },
+    "56de98bfaf2e": {
+      "id": "56de98bfaf2e",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "不動產信託維護考驗",
+      "reason": "探討不動產信託長期管理與相關稅費維護的實務考驗。"
+    },
+    "466417a90289": {
+      "id": "466417a90289",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "親屬財產爭產糾紛",
+      "reason": "純屬社會遺產爭產與借名登記爭議報導，不予收錄。"
+    },
+    "5bec807f065d": {
+      "id": "5bec807f065d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行永續發展得獎",
+      "reason": "國家永續發展獎得獎新聞，非信託業務專屬動態。"
+    },
+    "e9c7837bbf57": {
+      "id": "e9c7837bbf57",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "長壽風險與全齡金融論壇",
+      "reason": "集保董事長探討長壽風險與全齡金融守護趨勢。"
+    },
+    "b8db27b68ddf": {
+      "id": "b8db27b68ddf",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "財務與健康壽命管理",
+      "reason": "探討超高齡社會下同時管理財務與健康壽命的必要性。"
+    },
+    "787d310bb4df": {
+      "id": "787d310bb4df",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行發行月曆",
+      "reason": "屬於銀行行銷與公關活動新聞。"
+    },
+    "23f845b04be2": {
+      "id": "23f845b04be2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "無後人生社會報導",
+      "reason": "屬於社會專題報導，偏向照護與社福議題。"
+    },
+    "5e278ee87fb1": {
+      "id": "5e278ee87fb1",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行舉辦理財講座",
+      "reason": "行庫舉辦退休理財講座之宣導性質新聞。"
+    },
+    "640343232630": {
+      "id": "640343232630",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "無子長者照顧社福報導",
+      "reason": "屬於社會公益與照顧機構報導，無涉信託本業機制。"
+    },
+    "719941b65ea4": {
+      "id": "719941b65ea4",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "保險業創新發展",
+      "reason": "著重於保險業跨業保險創新，非信託主題。"
+    },
+    "dee5201c80ef": {
+      "id": "dee5201c80ef",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行永續發展得獎",
+      "reason": "國家永續發展獎得獎新聞，非信託業務專屬動態。"
+    },
+    "462572dfb70d": {
+      "id": "462572dfb70d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "投資理財複利宣導",
+      "reason": "純粹為投資理財觀念宣導，無涉信託產品。"
+    },
+    "c0c21e321fd5": {
+      "id": "c0c21e321fd5",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "家族財富傳承論壇",
+      "reason": "舉辦家族財富傳承論壇，探討海外資產與傳承議題。"
+    },
+    "b1bdaac02abd": {
+      "id": "b1bdaac02abd",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "家族爭產訴訟新聞",
+      "reason": "屬於社會知名家族爭產與訴訟八卦，無實質稅務法規見解。"
+    },
+    "409268f459da": {
+      "id": "409268f459da",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "生前贈與房產遺產稅釋疑",
+      "reason": "律師解析生前贈與不動產相關遺產稅規定與新制影響，具稅務參考價值。"
+    },
+    "7dadcb8c3218": {
+      "id": "7dadcb8c3218",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "金融論壇活動預告",
+      "reason": "屬於論壇活動預告性質新聞，內容尚待發生。"
+    },
+    "ea2f703c884e": {
+      "id": "ea2f703c884e",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "臺銀獲國家永續發展獎",
+      "reason": "同業得獎新聞，與信託業務無直接關聯。"
+    },
+    "76fd546ebf81": {
+      "id": "76fd546ebf81",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "社工盜領院生存款遭起訴",
+      "reason": "純社會新聞，不符合信託專業主題。"
+    },
+    "fb29617874ee": {
+      "id": "fb29617874ee",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "集保結算所人才招募",
+      "reason": "徵才資訊，非信託產品或政策新聞。"
+    },
+    "625698ee18c2": {
+      "id": "625698ee18c2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "影集艾蜜莉在巴黎最終季",
+      "reason": "娛樂八卦影劇新聞。"
+    },
+    "15e7ad41317b": {
+      "id": "15e7ad41317b",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "BLACKPINK原聲帶",
+      "reason": "娛樂新聞。"
+    },
+    "29814e0cf8c5": {
+      "id": "29814e0cf8c5",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "45歲人生規劃指南",
+      "reason": "一般生活與理財通則，非信託專業內容。"
+    },
+    "d29787ac6008": {
+      "id": "d29787ac6008",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "陸劇寶珠播放量破2億",
+      "reason": "娛樂新聞。"
+    },
+    "1f35d9669bc3": {
+      "id": "1f35d9669bc3",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "歌手新曲發表",
+      "reason": "娛樂新聞。"
+    },
+    "0eb281f18c83": {
+      "id": "0eb281f18c83",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "星座已讀不回話題",
+      "reason": "社群娛樂新聞。"
+    },
+    "57a9cd49bad1": {
+      "id": "57a9cd49bad1",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "巴菲特資產處置與家族信託",
+      "reason": "探討富豪身後資產處置與家族信託安排，具國際借鏡價值。"
+    },
+    "bc85b061caa4": {
+      "id": "bc85b061caa4",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "信託公會舉辦家族信託課程",
+      "reason": "信託公會推廣家族信託教育訓練，反映同業市場動態。"
+    },
+    "2a8f40db348a": {
+      "id": "2a8f40db348a",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "黃仁勳避稅與資產布局",
+      "reason": "報導黃仁勳利用美國稅務工具進行資產傳承與避稅，具國際財富傳承參考性。"
+    },
+    "f28a5d7b9bd5": {
+      "id": "f28a5d7b9bd5",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "香港家族遺產爭奪戰",
+      "reason": "純屬爭產八卦報導，未涉及制度新見解。"
+    },
+    "2a40670273e8": {
+      "id": "2a40670273e8",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "信託財產未申報免罰條件",
+      "reason": "涉及信託申報與稅務實務規定，對從業人員具直接參考價值。"
+    },
+    "dc652f1fe96b": {
+      "id": "dc652f1fe96b",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "企業永續與家族傳承研討",
+      "reason": "探討大傳承潮與家族企業接班，屬產業趨勢一般報導。"
+    },
+    "8bde939d5ef0": {
+      "id": "8bde939d5ef0",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "湖人家族出售球隊股權",
+      "reason": "體育商業新聞，非財富傳承信託重點。"
+    },
+    "cf1ade22e2b2": {
+      "id": "cf1ade22e2b2",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "百年信託家族財富與社會責任研討會",
+      "reason": "探討家族財富與信託制度整合，符合信託業務發展趨勢。"
+    },
+    "d99e06df04d7": {
+      "id": "d99e06df04d7",
+      "relevant": true,
+      "section": "policy",
+      "score": 10,
+      "event": "百年信託配套年底出爐",
+      "reason": "金管會官員揭露「百年信託」政策配套及受惠對象，屬重大政策監理進展。"
+    },
+    "9445167ce9df": {
+      "id": "9445167ce9df",
+      "relevant": true,
+      "section": "policy",
+      "score": 10,
+      "event": "百年信託課稅原則年底上路",
+      "reason": "深入報導百年信託課稅原則即將上路，對信託與稅務規劃影響重大。"
+    },
+    "a9398c831c04": {
+      "id": "a9398c831c04",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "信託財產未申報免罰條件",
+      "reason": "報導漏報信託財產的補救與有條件免罰規定，屬重要稅務實務釋疑。"
+    },
+    "30a2d2d479b2": {
+      "id": "30a2d2d479b2",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "湖人家族出售球隊股權",
+      "reason": "體育商業新聞。"
+    },
+    "cdbf8fab27b7": {
+      "id": "cdbf8fab27b7",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "黃仁勳避稅與資產布局",
+      "reason": "分析利用有限責任公司(LLC)進行資產規劃與避稅，具國際傳承參考價值。"
+    },
+    "38ead027d36e": {
+      "id": "38ead027d36e",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "鷹君創辦人辭世與爭產案",
+      "reason": "屬於家族爭產社會新聞八卦。"
+    },
+    "32966a1b9c6c": {
+      "id": "32966a1b9c6c",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "湖人家族出售球隊股權",
+      "reason": "體育商業新聞。"
+    },
+    "8205ba448ed5": {
+      "id": "8205ba448ed5",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "貝佐斯財團入股利物浦",
+      "reason": "體育商業新聞。"
+    },
+    "cedb74db0333": {
+      "id": "cedb74db0333",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "貝佐斯財團入股利物浦",
+      "reason": "體育商業新聞。"
+    },
+    "69cbd5f4de51": {
+      "id": "69cbd5f4de51",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "黃仁勳富豪排行與身家變化",
+      "reason": "純股市行情與財富排名追蹤。"
+    },
+    "5ef3ac1d809f": {
+      "id": "5ef3ac1d809f",
+      "relevant": true,
+      "section": "global",
+      "score": 6,
+      "event": "財富戰略與家族傳承機構合作",
+      "reason": "獨立理財顧問與家族傳承機構之市場合作動態。"
+    },
+    "f6bd92a9cded": {
+      "id": "f6bd92a9cded",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "娃哈哈經營權爭議",
+      "reason": "企業經營權八卦新聞。"
+    },
+    "5837fbbbac6b": {
+      "id": "5837fbbbac6b",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "麥可傑克森遺產信司與信託進展",
+      "reason": "知名名人鉅額遺產信託審理案例，具國際傳承參考性。"
+    },
+    "808f87a3aa6a": {
+      "id": "808f87a3aa6a",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "霸王茶姬CEO卸任",
+      "reason": "企業高層異動新聞。"
+    },
+    "607bc7ec21be": {
+      "id": "607bc7ec21be",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "費雷羅拆分控股公司",
+      "reason": "體育相關控股重組新聞。"
+    },
+    "65fd74525e3e": {
+      "id": "65fd74525e3e",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "鷹君創辦人辭世與爭產案",
+      "reason": "屬於家族爭產社會新聞八卦。"
+    },
+    "61d919db9053": {
+      "id": "61d919db9053",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "黃仁勳赴國會聽證",
+      "reason": "政治與科技監理新聞。"
+    },
+    "1209ef49ddac": {
+      "id": "1209ef49ddac",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "知識產權信託成商業藍海",
+      "reason": "探討知識產權信託在香港的發展與商業應用，具同業前瞻參考價值。"
+    },
+    "4267fe13de90": {
+      "id": "4267fe13de90",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "美國政界人士動態",
+      "reason": "政治人物選舉新聞。"
+    },
+    "e19963387f11": {
+      "id": "e19963387f11",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "利物浦投資獲監管批准",
+      "reason": "體育商業新聞。"
+    },
+    "c80e5fffd7ae": {
+      "id": "c80e5fffd7ae",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "鷹君創辦人辭世",
+      "reason": "家族訃聞與爭產背景相關，非信託專業分析。"
+    },
+    "687795101158": {
+      "id": "687795101158",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "鷹君創辦人辭世與爭產案",
+      "reason": "屬於家族爭產社會新聞八卦。"
+    },
+    "1e8da0053b39": {
+      "id": "1e8da0053b39",
+      "relevant": false,
+      "section": "global",
+      "score": 0,
+      "event": "鷹君創辦人辭世",
+      "reason": "企業訃聞新聞。"
+    },
+    "739333d1c2b2": {
+      "id": "739333d1c2b2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "家族爭產訴訟案",
+      "reason": "純屬家族爭產訴訟八卦，與信託業務無直接關係。"
+    },
+    "c221397147ea": {
+      "id": "c221397147ea",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "家族爭產訴訟案",
+      "reason": "純屬家族爭產訴訟八卦，與信託業務無直接關係。"
+    },
+    "c34a49fe389b": {
+      "id": "c34a49fe389b",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "家族爭產訴訟案",
+      "reason": "純屬家族爭產訴訟八卦，與信託業務無直接關係。"
+    },
+    "66656ff54ff7": {
+      "id": "66656ff54ff7",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "家族爭產訴訟案",
+      "reason": "純屬家族爭產訴訟八卦，與信託業務無直接關係。"
+    },
+    "7e8cfca28816": {
+      "id": "7e8cfca28816",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "企業投資海外油砂",
+      "reason": "企業海外投資與資產佈局，與信託本業無關。"
+    },
+    "c6c129c6215b": {
+      "id": "c6c129c6215b",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "保險金信託實務案例",
+      "reason": "透過保險金信託妥善照顧身障家屬的實務案例，具參考價值。"
+    },
+    "b8d3769d133e": {
+      "id": "b8d3769d133e",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "出版節稅與保險專書",
+      "reason": "雜誌出版品廣告宣傳，非實質法規或業務變動。"
+    },
+    "a2ebce1382fb": {
+      "id": "a2ebce1382fb",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "不動產價金信託案例",
+      "reason": "探討不動產價金信託與履約保證在防範詐騙上的防線。"
+    },
+    "5e748b8f64f5": {
+      "id": "5e748b8f64f5",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "高齡化時代信託保障",
+      "reason": "探討高齡化時代下的信託與保險保障規劃。"
+    },
+    "2db4856cb5db": {
+      "id": "2db4856cb5db",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "全齡金融與信託直付研討",
+      "reason": "金融前瞻論壇探討全齡金融願景與信託直付等實務發展。"
+    },
+    "b8618b730d3b": {
+      "id": "b8618b730d3b",
+      "relevant": true,
+      "section": "policy",
+      "score": 8,
+      "event": "跨界合作推動高齡金融",
+      "reason": "探討金管會與衛福部跨界合作推動信託與醫療結合。"
+    },
+    "13109b6319a8": {
+      "id": "13109b6319a8",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "推動員工持股信託",
+      "reason": "合庫銀行與企業合作推動員工持股信託之同業動態。"
+    },
+    "e00fb597e0e3": {
+      "id": "e00fb597e0e3",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "推動員工福利信託",
+      "reason": "餐飲業推動福儲信託（員工福利信託）留才案例。"
+    },
+    "f1019d577ff9": {
+      "id": "f1019d577ff9",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "推動員工福利信託",
+      "reason": "餐飲業推動福儲信託（員工福利信託）留才案例。"
+    },
+    "313e05e906b7": {
+      "id": "313e05e906b7",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "合庫金法說會筆記",
+      "reason": "金控整體法說會紀要，未聚焦於信託業務細節。"
+    },
+    "758ccc7bf3f2": {
+      "id": "758ccc7bf3f2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "企業員工福利與留才",
+      "reason": "一般企業人力資源與福利報導，未提及員工持股信託。"
+    },
+    "0633d1fe6835": {
+      "id": "0633d1fe6835",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "企業獲幸福企業獎",
+      "reason": "企業得獎與ESG活動，無涉信託業務。"
+    },
+    "2cc412992d83": {
+      "id": "2cc412992d83",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "歐元區通膨與央行利率",
+      "reason": "總體經濟與央行利率走勢，與信託無直接關係。"
+    },
+    "5fbc9fd67b81": {
+      "id": "5fbc9fd67b81",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "企業聯合招募人才",
+      "reason": "純徵才新聞。"
+    },
+    "c864021837ef": {
+      "id": "c864021837ef",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "證交所推動員工獎酬信託",
+      "reason": "證交所協助企業善用員工獎酬與持股信託留才。"
+    },
+    "d337c82aa3b0": {
+      "id": "d337c82aa3b0",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "證交所推動員工獎酬信託",
+      "reason": "證交所協助企業善用員工獎酬與持股信託留才。"
+    },
+    "5a286c6ce148": {
+      "id": "5a286c6ce148",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "IT人才獎項與薪資福利",
+      "reason": "職場與薪資福利評選，非信託專業新聞。"
+    },
+    "11b9226f509e": {
+      "id": "11b9226f509e",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "證交所推動員工獎酬信託",
+      "reason": "證交所協助企業善用員工獎酬與持股信託留才。"
+    },
+    "e4f375048a4c": {
+      "id": "e4f375048a4c",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "醫療科技展活動報導",
+      "reason": "生醫新創與醫療科技展相關報導，非信託範疇。"
+    },
+    "e929df18df03": {
+      "id": "e929df18df03",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "推動員工福利信託",
+      "reason": "企業推動福儲信託留才之產業動態。"
+    },
+    "bb1a1f0e5a16": {
+      "id": "bb1a1f0e5a16",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "金融科技公司獲獎",
+      "reason": "金融科技業者得獎新聞，與信託業務無直接關聯。"
+    },
+    "705b7075b9ab": {
+      "id": "705b7075b9ab",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "合庫金法說會獲利創新高",
+      "reason": "金控整體獲利表現，未特別著墨信託業務。"
+    },
+    "eaf23b93c21c": {
+      "id": "eaf23b93c21c",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "券商獲幸福企業獎",
+      "reason": "企業得獎新聞，無涉信託業務。"
+    },
+    "4fdbe04df76a": {
+      "id": "4fdbe04df76a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "企業擴大招募人才",
+      "reason": "純徵才新聞。"
+    },
+    "3c3593f4846d": {
+      "id": "3c3593f4846d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "企業擴大招募人才",
+      "reason": "純徵才新聞。"
+    },
+    "5576e3bbbe64": {
+      "id": "5576e3bbbe64",
+      "relevant": true,
+      "section": "policy",
+      "score": 9,
+      "event": "外籍員工持股信託新制上路",
+      "reason": "外籍員工持股信託新制即將上路，攸關企業跨境獎酬安排與法規遵循。"
+    },
+    "88e3da9b26b0": {
+      "id": "88e3da9b26b0",
+      "relevant": true,
+      "section": "policy",
+      "score": 9,
+      "event": "外籍員工持股信託新制上路",
+      "reason": "證交所推動外籍持股信託留才政策與相關前瞻報告。"
+    },
+    "de30e97e24f6": {
+      "id": "de30e97e24f6",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "信託公會深化家族信託服務",
+      "reason": "信託公會針對龐大民間資金深化家族信託服務之發展趨勢。"
+    },
+    "91c24cdd47f8": {
+      "id": "91c24cdd47f8",
+      "relevant": true,
+      "section": "policy",
+      "score": 9,
+      "event": "金管會推動百年信託與配套",
+      "reason": "金管會針對普惠金融與百年信託規劃三大族群配套措施。"
+    },
+    "8bd3a69f3cbf": {
+      "id": "8bd3a69f3cbf",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "中國大陸覆議新制上路",
+      "reason": "探討中國大陸行政覆議制度變革，與台灣信託及稅務規劃關聯較遠。"
+    },
+    "683fb4a9c19a": {
+      "id": "683fb4a9c19a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "台日半導體合作升級",
+      "reason": "半導體產業供應鏈合作報導，非信託業務範疇。"
+    },
+    "a52ca593c58f": {
+      "id": "a52ca593c58f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行信用卡公益回饋",
+      "reason": "信用卡公益活動，與信託業務無關。"
+    },
+    "659d608f8ee4": {
+      "id": "659d608f8ee4",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "醫療產業早篩技術商機",
+      "reason": "生技醫療產業發展趨勢，與信託業務無關。"
+    },
+    "83d5d62dc70b": {
+      "id": "83d5d62dc70b",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "券商獲幸福企業獎",
+      "reason": "企業得獎新聞，無涉信託業務。"
+    },
+    "4a9af053e16a": {
+      "id": "4a9af053e16a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "證交所舉辦北美醫療論壇",
+      "reason": "證交所舉辦海外招商論壇，非信託本業報導。"
+    },
+    "a83f44c5c597": {
+      "id": "a83f44c5c597",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "外籍散戶台股投資痛點",
+      "reason": "與信託業務無關"
+    },
+    "8757d8b84533": {
+      "id": "8757d8b84533",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "華航聯合招募專業人才",
+      "reason": "與信託業務無關"
+    },
+    "49ca74462af7": {
+      "id": "49ca74462af7",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "合庫金法說會",
+      "reason": "非信託專屬新聞"
+    },
+    "96c279f148ea": {
+      "id": "96c279f148ea",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "華航聯合招募專業人才",
+      "reason": "與信託業務無關"
+    },
+    "8c0f220a3fae": {
+      "id": "8c0f220a3fae",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "基米引進分選平台",
+      "reason": "與信託業務無關"
+    },
+    "9b868fc0d03d": {
+      "id": "9b868fc0d03d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "加權指數與勞退基金討論",
+      "reason": "與信託業務無關"
+    },
+    "040dd5e57847": {
+      "id": "040dd5e57847",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "台股觀望量縮與台積電除息",
+      "reason": "與信託業務無關"
+    },
+    "019aac854787": {
+      "id": "019aac854787",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中華精測法說會",
+      "reason": "與信託業務無關"
+    },
+    "380264fca42c": {
+      "id": "380264fca42c",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "華航徵才新世代機隊",
+      "reason": "與信託業務無關"
+    },
+    "4786bc1ddaae": {
+      "id": "4786bc1ddaae",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "台中東光路打通工程",
+      "reason": "與信託業務無關"
+    },
+    "7e335a7516b5": {
+      "id": "7e335a7516b5",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "高雄大遠百週年慶回饋",
+      "reason": "與信託業務無關"
+    },
+    "a3226b624b05": {
+      "id": "a3226b624b05",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "我要出唱片台灣試唱",
+      "reason": "與信託業務無關"
+    },
+    "cbcdaa46d5af": {
+      "id": "cbcdaa46d5af",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "隆基綠能股東質押解除",
+      "reason": "與信託業務無關"
+    },
+    "70bb3a51bde8": {
+      "id": "70bb3a51bde8",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "青鳥智控股份回購",
+      "reason": "與信託業務無關"
+    },
+    "4e45e4c7f646": {
+      "id": "4e45e4c7f646",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "華航迎新機隊徵才",
+      "reason": "與信託業務無關"
+    },
+    "b25a13addc4f": {
+      "id": "b25a13addc4f",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "玉山銀行協助顧客傳承規劃",
+      "reason": "報導同業在資產傳承與信託服務的推廣動作"
+    },
+    "09dd26f53531": {
+      "id": "09dd26f53531",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信銀授信資產轉讓",
+      "reason": "屬於一般授信資產轉讓，非信託核心業務"
+    },
+    "b1a6ccc236da": {
+      "id": "b1a6ccc236da",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "慕康生醫法說會",
+      "reason": "與信託業務無關"
+    },
+    "d45dd4581f97": {
+      "id": "d45dd4581f97",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "黃仁勳設立信託規劃繼承",
+      "reason": "國際知名富豪利用信託進行資產傳承與節稅的實務案例"
+    },
+    "3adf164a5aea": {
+      "id": "3adf164a5aea",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "美國禁止內線交易法案",
+      "reason": "與信託規劃無直接關聯"
+    },
+    "03bdb66ecb90": {
+      "id": "03bdb66ecb90",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "巴菲特遺產交付慈善信託",
+      "reason": "國際指標性人物利用慈善信託規劃龐大資產傳承"
+    },
+    "c89c78e5e735": {
+      "id": "c89c78e5e735",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "ETF下市與清算流程",
+      "reason": "屬於ETF基金運作，與信託業務無關"
+    },
+    "613f4569e46a": {
+      "id": "613f4569e46a",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "黃仁勳設立信託規劃繼承",
+      "reason": "探討國際富豪利用信託與避稅工具的趨勢"
+    },
+    "3b81e1a8f33a": {
+      "id": "3b81e1a8f33a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "阿什福德信託股票期權",
+      "reason": "名稱帶有信託但實為一般上市股票與期權交易"
+    },
+    "7d6f77d50594": {
+      "id": "7d6f77d50594",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "黃仁勳設立信託規劃繼承",
+      "reason": "報導黃仁勳運用信託與LLC進行資產傳承與避稅"
+    },
+    "1ba4e7479698": {
+      "id": "1ba4e7479698",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "ETF配息與淨值表現",
+      "reason": "基金配息新聞，一律排除"
+    },
+    "bba981688e18": {
+      "id": "bba981688e18",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "美政黨打擊富豪信託漏洞",
+      "reason": "美國擬針對富豪常用之信託與稅收漏洞進行打擊，屬重要國際動態"
+    },
+    "7879cb56e47a": {
+      "id": "7879cb56e47a",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "黃仁勳設立信託規劃繼承",
+      "reason": "報導富豪透過信託架構規劃遺產稅的國際案例"
+    },
+    "58b6da925b50": {
+      "id": "58b6da925b50",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信日經高股息ETF基本資料",
+      "reason": "基金基本資料，一律排除"
+    },
+    "e31f77d32ef5": {
+      "id": "e31f77d32ef5",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "首航融資信託公司簡介",
+      "reason": "海外特定公司介紹，非信託業務趨勢"
+    },
+    "c2ff2e86d2e2": {
+      "id": "c2ff2e86d2e2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "主動中信台灣收益ETF策略",
+      "reason": "基金產品介紹，一律排除"
+    },
+    "aea6a7ff4432": {
+      "id": "aea6a7ff4432",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信日本商社ETF基本資料",
+      "reason": "基金基本資料，一律排除"
+    },
+    "87e2d2118cfd": {
+      "id": "87e2d2118cfd",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信小資高價30ETF基本資料",
+      "reason": "基金基本資料，一律排除"
+    },
+    "7fd5cbde9940": {
+      "id": "7fd5cbde9940",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "黃仁勳設立信託規劃繼承",
+      "reason": "解析黃仁勳利用信託進行遺產稅規劃的作法"
+    },
+    "ede73ea8ddf2": {
+      "id": "ede73ea8ddf2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信上櫃ESG 30 ETF基本資料",
+      "reason": "基金基本資料，一律排除"
+    },
+    "246234918a64": {
+      "id": "246234918a64",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "波音股票投資分析",
+      "reason": "與信託業務無關"
+    },
+    "da37d99fbef3": {
+      "id": "da37d99fbef3",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "ETF除息與填息表現",
+      "reason": "基金績效與配息新聞，一律排除"
+    },
+    "9d566f05ccd6": {
+      "id": "9d566f05ccd6",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "美政黨打擊富豪信託漏洞",
+      "reason": "美國稅改擬限縮富豪信託工具，影響國際大型企業與資產配置"
+    },
+    "912bb8c41251": {
+      "id": "912bb8c41251",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "戴維森信託調整評級",
+      "reason": "機構名稱包含信託但實為投資機構評級報告"
+    },
+    "af9ba7b42729": {
+      "id": "af9ba7b42729",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "巴菲特遺產交付慈善信託",
+      "reason": "報導巴菲特透過信託與家族治理傳承財富的國際案例"
+    },
+    "97eb36d543a9": {
+      "id": "97eb36d543a9",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "黃仁勳股權轉移規劃",
+      "reason": "報導探討高資產人士利用公司架構進行資產傳承與避稅規劃，具參考價值。"
+    },
+    "82b700e9e912": {
+      "id": "82b700e9e912",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "基金與ETF掛牌",
+      "reason": "屬於一般基金與ETF掛牌上市新聞，與信託本業無關。"
+    },
+    "fef90b42db97": {
+      "id": "fef90b42db97",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "基金修訂信託契約",
+      "reason": "標題雖有信託契約，但實為投信基金公開說明書修訂，非信託業務範疇。"
+    },
+    "ff5c46562768": {
+      "id": "ff5c46562768",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "黃仁勳股權轉移規劃",
+      "reason": "探討巨額資產持有者的財富傳承與稅務規劃手法。"
+    },
+    "8a7e24569c03": {
+      "id": "8a7e24569c03",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "基金與ETF掛牌",
+      "reason": "屬於一般 ETF 掛牌上市，排除。"
+    },
+    "3c9167636f98": {
+      "id": "3c9167636f98",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "高管股票出售",
+      "reason": "屬單一公司高管股票交易新聞，排除。"
+    },
+    "d18c2f342ac5": {
+      "id": "d18c2f342ac5",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "高息股盤點",
+      "reason": "屬股市行情與存股盤點，排除。"
+    },
+    "f06ed5eb3d7a": {
+      "id": "f06ed5eb3d7a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "個股行情",
+      "reason": "純個股股價表現，排除。"
+    },
+    "72678ef5a56f": {
+      "id": "72678ef5a56f",
+      "relevant": true,
+      "section": "policy",
+      "score": 8,
+      "event": "百年信託課稅原則",
+      "reason": "詳細解析百年信託的課稅原則與實務限制，對信託從業人員很有幫助。"
+    },
+    "93a881d986ec": {
+      "id": "93a881d986ec",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "百年信託傳承限制",
+      "reason": "探討百年信託在財產管理與受益人安排上的法律限制。"
+    },
+    "4b1472f05030": {
+      "id": "4b1472f05030",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "退休準備理財建議",
+      "reason": "偏向一般大眾理財教育，與信託業務無直接關聯。"
+    },
+    "c32d533266fb": {
+      "id": "c32d533266fb",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "社團活動",
+      "reason": "社團聯歡活動，排除。"
+    },
+    "0c4e466da0cc": {
+      "id": "0c4e466da0cc",
+      "relevant": true,
+      "section": "policy",
+      "score": 8,
+      "event": "百年信託課稅原則",
+      "reason": "報導百年信託相關課稅規定，有助同業掌握政策動向。"
+    },
+    "f56d774c741a": {
+      "id": "f56d774c741a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "聖誕活動資訊",
+      "reason": "純藝文與休閒活動資訊，排除。"
+    },
+    "96bb93e53262": {
+      "id": "96bb93e53262",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "人瑞離世",
+      "reason": "社會新聞，排除。"
+    },
+    "3173e8645a5f": {
+      "id": "3173e8645a5f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "短劇內鬨新聞",
+      "reason": "娛樂八卦新聞，排除。"
+    },
+    "649d67cee6d1": {
+      "id": "649d67cee6d1",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "退休理財建議",
+      "reason": "一般理財法則介紹，與信託無直接關聯。"
+    },
+    "30e14b64dd9d": {
+      "id": "30e14b64dd9d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "不動產信託EPS預估",
+      "reason": "美股 REITs 個股財測，非信託本業業務新聞。"
+    },
+    "06fd9089e1b1": {
+      "id": "06fd9089e1b1",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "全球不動產ETF介紹",
+      "reason": "REITs ETF 商品介紹，排除。"
+    },
+    "893f5406f1ad": {
+      "id": "893f5406f1ad",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "生前贈與房產探討",
+      "reason": "屬房產法律風險提醒，未涉及信託架構。"
+    },
+    "8917f5edf364": {
+      "id": "8917f5edf364",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "韓國金融集團高層人事",
+      "reason": "國外金融機構人事異動，非信託業務焦點。"
+    },
+    "dc6a97e94e88": {
+      "id": "dc6a97e94e88",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "商業不動產REITs發行",
+      "reason": "企業發行 REITs 新聞，偏向地產融資與證券化。"
+    },
+    "c618d0b5d505": {
+      "id": "c618d0b5d505",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "日本不動產證券化案例",
+      "reason": "大型信託銀行參與不動產證券化發行，具同業參考價值。"
+    },
+    "3ba3789e22a7": {
+      "id": "3ba3789e22a7",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "全球房產ETF介紹",
+      "reason": "REITs ETF 商品介紹，排除。"
+    },
+    "2bbdbaae2304": {
+      "id": "2bbdbaae2304",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "巴西不動產基金波動",
+      "reason": "海外基金市場波動新聞，排除。"
+    },
+    "d993f0f97600": {
+      "id": "d993f0f97600",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "退休金投資限制解禁",
+      "reason": "美國退休金政策調整，與台灣信託業務關聯較遠。"
+    },
+    "8669d558040a": {
+      "id": "8669d558040a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "加拿大央行升息與商辦",
+      "reason": "總體經濟與商辦市場動態，排除。"
+    },
+    "ba6c30ed0659": {
+      "id": "ba6c30ed0659",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "美股REITs行情",
+      "reason": "個股行情分析，排除。"
+    },
+    "018e959f0bd4": {
+      "id": "018e959f0bd4",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "景點開放",
+      "reason": "旅遊景點新聞，排除。"
+    },
+    "9523f5810395": {
+      "id": "9523f5810395",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "國際衝突新聞",
+      "reason": "國際突發事件，排除。"
+    },
+    "d70387a529de": {
+      "id": "d70387a529de",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "藝文跨界合作",
+      "reason": "藝文娛樂新聞，排除。"
+    },
+    "8ad8df22834a": {
+      "id": "8ad8df22834a",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "社工盜領存款事件",
+      "reason": "純社會刑事案件，排除。"
+    },
+    "06f696f66bae": {
+      "id": "06f696f66bae",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "商辦資產調整",
+      "reason": "海外企業資產配置，排除。"
+    },
+    "83b209ee2174": {
+      "id": "83b209ee2174",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "履約擔保機制檢討",
+      "reason": "探討信託履約擔保機制的不足與海外借鏡，對不動產信託有參考價值。"
+    },
+    "afa6cd831ebd": {
+      "id": "afa6cd831ebd",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "韓上市REITs爭議",
+      "reason": "海外REITs市場個案爭議，排除。"
+    },
+    "84481799867d": {
+      "id": "84481799867d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "市政建設宣導",
+      "reason": "地方政務宣導，排除。"
+    },
+    "cdea671ffc0d": {
+      "id": "cdea671ffc0d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "美國零售地產動態",
+      "reason": "海外房地產市場趨勢，排除。"
+    },
+    "f634c381c0e7": {
+      "id": "f634c381c0e7",
+      "relevant": true,
+      "section": "global",
+      "score": 6,
+      "event": "日本不動產信託受益權交易",
+      "reason": "日本不動產信託受益權取得公告，屬海外信託實務動態。"
+    },
+    "99031e52eb48": {
+      "id": "99031e52eb48",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "日本物流地產收購",
+      "reason": "企業海外併購與地產投資新聞，排除。"
+    },
+    "1311b65778a0": {
+      "id": "1311b65778a0",
+      "relevant": true,
+      "section": "policy",
+      "score": 9,
+      "event": "百年信託配套政策出爐",
+      "reason": "金管會針對百年信託推出政策配套並點名需求族群，對信託業務發展具直接重大影響。"
+    },
+    "87431c987e2d": {
+      "id": "87431c987e2d",
+      "relevant": true,
+      "section": "products",
+      "score": 7,
+      "event": "友善銀行的安養信託與退休金規劃探討",
+      "reason": "探討高齡友善與退休金信託相關議題，具參考價值。"
+    },
+    "559760593892": {
+      "id": "559760593892",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "韓國網路銀行推出退休年金定存",
+      "reason": "報導海外數位金融與退休金商品結合之發展。"
+    },
+    "9f22f47011f2": {
+      "id": "9f22f47011f2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信金舉辦戶外滑冰場活動",
+      "reason": "屬於行銷活動與信託業務無關。"
+    },
+    "b63b4bce8a02": {
+      "id": "b63b4bce8a02",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "群益證券定期定額推廣",
+      "reason": "屬於一般證券投資理財宣傳。"
+    },
+    "c9520f0adb13": {
+      "id": "c9520f0adb13",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "軍警消加給與退休金政治爭議",
+      "reason": "屬於政治新聞與信託法規無直接關聯。"
+    },
+    "35b60665fa92": {
+      "id": "35b60665fa92",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "王道銀行高層專訪",
+      "reason": "屬於人物專訪與信託業務無直接關係。"
+    },
+    "b030c6dae2b5": {
+      "id": "b030c6dae2b5",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "保險公司大樓啟用",
+      "reason": "屬於企業動態與信託無關。"
+    },
+    "c84a987dc968": {
+      "id": "c84a987dc968",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信銀海外分支機構開幕",
+      "reason": "屬於一般海外據點擴點新聞。"
+    },
+    "258ef3e790b2": {
+      "id": "258ef3e790b2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "信用卡刷卡回饋攻略",
+      "reason": "屬於信用卡行銷資訊。"
+    },
+    "aa86fe135510": {
+      "id": "aa86fe135510",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "日本信託銀行房貸利率規則調整",
+      "reason": "日本大型信託銀行調整房貸利率規則，具國際金融參考性。"
+    },
+    "9a9edcd0a605": {
+      "id": "9a9edcd0a605",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "百貨聯名卡優惠介紹",
+      "reason": "屬於信用卡行銷資訊。"
+    },
+    "ceb57bc01ba6": {
+      "id": "ceb57bc01ba6",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "超商量販信用卡優惠",
+      "reason": "屬於信用卡行銷資訊。"
+    },
+    "24cef0450ccc": {
+      "id": "24cef0450ccc",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "土銀獲信託公會獎項",
+      "reason": "排除同業得獎新聞。"
+    },
+    "eacc41138afb": {
+      "id": "eacc41138afb",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "土銀獲信託公會獎項",
+      "reason": "排除同業得獎新聞。"
+    },
+    "84d57d1455eb": {
+      "id": "84d57d1455eb",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "數位資產託管邁入制度化",
+      "reason": "探討數位資產託管與制度化趨勢，涉及資產託管業務。"
+    },
+    "f4d3bbb5c472": {
+      "id": "f4d3bbb5c472",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "韓國數位資產基本法與金融機構限制",
+      "reason": "國際數位資產監理與金融機構布局動態。"
+    },
+    "4556d823af5c": {
+      "id": "4556d823af5c",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "台中銀公平待客落實",
+      "reason": "偏向一般企業形象宣導。"
+    },
+    "ce3b578f7fe2": {
+      "id": "ce3b578f7fe2",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "土銀獲信託公會獎項",
+      "reason": "排除同業得獎新聞。"
+    },
+    "606403e4c385": {
+      "id": "606403e4c385",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "北富銀推出規劃型金錢信託線上投資",
+      "reason": "同業推出新型態信託數位化服務，具參考價值。"
+    },
+    "c9e9cb41aa9b": {
+      "id": "c9e9cb41aa9b",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "日本金融機構籌組聯盟支援家族企業",
+      "reason": "涉及日本同業支援家族企業與財富傳承的跨機構合作。"
+    },
+    "ac00bfbf9b60": {
+      "id": "ac00bfbf9b60",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "土銀獲信託公會獎項",
+      "reason": "排除同業得獎新聞。"
+    },
+    "0d7c1e1ac1b4": {
+      "id": "0d7c1e1ac1b4",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "土銀獲信託公會獎項",
+      "reason": "排除同業得獎新聞。"
+    },
+    "3ce258816750": {
+      "id": "3ce258816750",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信金併購安泰銀傳聞與細節",
+      "reason": "屬於一般金控併購傳聞與價格討論，非信託業務核心。"
+    },
+    "7356cc9f6b8c": {
+      "id": "7356cc9f6b8c",
+      "relevant": true,
+      "section": "products",
+      "score": 6,
+      "event": "公股銀高資產與亞灣業務手收表現",
+      "reason": "提及高資產客戶與財管業務表現。"
+    },
+    "56b3b1da9f26": {
+      "id": "56b3b1da9f26",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信金法說會與獲利表現",
+      "reason": "屬於金控整體財報與法說會新聞。"
+    },
+    "476bfc02e2ad": {
+      "id": "476bfc02e2ad",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "公股銀財管手收增長",
+      "reason": "偏向整體財富管理手續費營收概況。"
+    },
+    "616b5eba8b63": {
+      "id": "616b5eba8b63",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "跨境電支鬆綁連線TWQR",
+      "reason": "屬於電子支付清算範疇與信託無直接關聯。"
+    },
+    "1a2c0e066b4f": {
+      "id": "1a2c0e066b4f",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "銀行行員收受地政士回扣遭金管會重罰",
+      "reason": "雖涉及銀行違規懲處，但屬房貸業務弊案與信託本業無直接關聯。"
+    },
+    "6fd92b889568": {
+      "id": "6fd92b889568",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "中信銀海外獲利與據點擴展",
+      "reason": "屬於金控海外佈局營運新聞。"
+    },
+    "a73cee63cd30": {
+      "id": "a73cee63cd30",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "施羅德轉型與退場分析",
+      "reason": "屬於資產管理業者動態與信託本業關聯較低。"
+    },
+    "88ff81331490": {
+      "id": "88ff81331490",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "外商券商合資布局日本市場",
+      "reason": "屬於券商合資與投行業務範疇。"
+    },
+    "8dc121cce614": {
+      "id": "8dc121cce614",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "玉山銀刷卡王與海外簽帳額",
+      "reason": "屬於信用卡業務數據報導。"
+    },
+    "af3ca928e56b": {
+      "id": "af3ca928e56b",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "美國合眾銀行維持季度配息",
+      "reason": "屬於海外金融股利發放資訊。"
+    },
+    "6bc15c9313b1": {
+      "id": "6bc15c9313b1",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "銀行行員收受地政士回扣遭金管會重罰",
+      "reason": "屬於房貸業務違規懲處，與信託業務無直接關聯。"
+    },
+    "b311384e28c0": {
+      "id": "b311384e28c0",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "銀行行員收受地政士回扣遭金管會重罰",
+      "reason": "屬於房貸業務違規懲處，與信託業務無直接關聯。"
+    },
+    "a655eb1d76ca": {
+      "id": "a655eb1d76ca",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "網銀盜轉受害名單與防範",
+      "reason": "屬於資安與網路銀行防詐新聞。"
+    },
+    "2d20c02e8793": {
+      "id": "2d20c02e8793",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "外商券商合資布局日本市場",
+      "reason": "屬於證券投行業務範疇。"
+    },
+    "4b0c116c7a25": {
+      "id": "4b0c116c7a25",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "數位帳戶利率比較與推薦",
+      "reason": "屬於數位存款行銷資訊。"
+    },
+    "139af278d78e": {
+      "id": "139af278d78e",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "格林伍德學院信託及租賃",
+      "reason": "名稱含信託但非金融信託業務相關。"
+    },
+    "3586555540c4": {
+      "id": "3586555540c4",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "Kraken母公司獲准籌設國家信託銀行",
+      "reason": "加密貨幣交易所獲准設立信託銀行，具重大監理與國際信託市場指標意義。"
+    },
+    "3849176fe708": {
+      "id": "3849176fe708",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "同業得獎新聞",
+      "reason": "同業得獎新聞非永豐銀行本身，依規定排除。"
+    },
+    "b8c953efe6ab": {
+      "id": "b8c953efe6ab",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "商家優惠活動",
+      "reason": "純消費優惠活動，與信託業務無關。"
+    },
+    "d41c912d15db": {
+      "id": "d41c912d15db",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "海外加密業者獲准設信託公司",
+      "reason": "報導海外加密貨幣相關企業獲準設立信託銀行，屬於國際信託業者動態。"
+    },
+    "810574982b7e": {
+      "id": "810574982b7e",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "券商分戶帳介紹",
+      "reason": "介紹券商分戶帳與銀行資金管理，非核心信託業務動態。"
+    },
+    "c660f78ef328": {
+      "id": "c660f78ef328",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "海外加密業者獲准設信託公司",
+      "reason": "Payward獲得OCC批准設立美國全國性信託銀行，為重要國際信託市場動態。"
+    },
+    "8cac28491ad9": {
+      "id": "8cac28491ad9",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行海外據點開幕",
+      "reason": "銀行海外分行開幕，非信託專屬業務或商品新聞。"
+    },
+    "f0e5856a369d": {
+      "id": "f0e5856a369d",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "信用卡優惠整理",
+      "reason": "信用卡回饋整理，與信託無關。"
+    },
+    "a79f7bb0366f": {
+      "id": "a79f7bb0366f",
+      "relevant": false,
+      "section": "policy",
+      "score": 0,
+      "event": "金管會金融教育推動",
+      "reason": "金管會推動一般金融知識普及，與信託業務監理無直接關聯。"
+    },
+    "329a837169e8": {
+      "id": "329a837169e8",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "地價稅信用卡優惠",
+      "reason": "信用卡繳稅優惠，非信託新聞。"
+    },
+    "daf6f5269154": {
+      "id": "daf6f5269154",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "海外信用卡推薦",
+      "reason": "信用卡消費優惠整理，與信託無關。"
+    },
+    "cf55d7b94f55": {
+      "id": "cf55d7b94f55",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "LINE Pay信用卡優惠",
+      "reason": "行動支付與信用卡優惠，非信託新聞。"
+    },
+    "09deaa9c590f": {
+      "id": "09deaa9c590f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "同業得獎新聞",
+      "reason": "同業得獎新聞，依規定排除。"
+    },
+    "3bb3bc0b9352": {
+      "id": "3bb3bc0b9352",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "人資充電資訊",
+      "reason": "招募與人資管理相關資訊，與信託無關。"
+    },
+    "2fd7594c100f": {
+      "id": "2fd7594c100f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "全聯刷卡攻略",
+      "reason": "通路支付與信用卡優惠，與信託無關。"
+    },
+    "4051d9b2fb5f": {
+      "id": "4051d9b2fb5f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "ETF基金基本資料",
+      "reason": "ETF股票型基金資料，非信託產品新聞。"
+    },
+    "234a4510d12f": {
+      "id": "234a4510d12f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "信託基金排行",
+      "reason": "名稱雖有信託基金但實質為共同基金績效排名，依規定排除。"
+    },
+    "7b989b743134": {
+      "id": "7b989b743134",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "證券數位學院講座",
+      "reason": "券商舉辦的理財講座，非信託業務動態。"
+    },
+    "2faf32c5f5af": {
+      "id": "2faf32c5f5af",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "電子菸健康研究",
+      "reason": "純醫療健康研究短訊，與信託無關。"
+    },
+    "5c86ef7fa121": {
+      "id": "5c86ef7fa121",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "日本旅遊信用卡推薦",
+      "reason": "信用卡海外消費優惠，與信託無關。"
+    },
+    "8abf84030479": {
+      "id": "8abf84030479",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "加密貨幣業者資安聲明",
+      "reason": "虛擬通貨業者技術聲明，非信託業務新聞。"
+    },
+    "5b22069b6bc6": {
+      "id": "5b22069b6bc6",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "銀行舉辦女力競賽",
+      "reason": "銀行舉辦新創競賽活動，非信託業務動態。"
+    },
+    "227518abcd3f": {
+      "id": "227518abcd3f",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "買機票信用卡優惠",
+      "reason": "信用卡旅遊優惠整理，與信託無關。"
+    },
+    "9033af0e2260": {
+      "id": "9033af0e2260",
+      "relevant": false,
+      "section": "products",
+      "score": 0,
+      "event": "全支付優惠活動",
+      "reason": "行動支付綁定與優惠整理，非信託新聞。"
+    },
+    "dfa12972b017": {
+      "id": "dfa12972b017",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "財政部公布調整遺產稅與贈與稅免稅額，直接影響資產傳承規劃與稅負。"
+    },
+    "854eb50c134e": {
+      "id": "854eb50c134e",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "遺產稅繳納新制與實務解析",
+      "reason": "探討繼承不動產繳納遺產稅的相關新制與限制，具實務參考價值。"
+    },
+    "db2f30404e9c": {
+      "id": "db2f30404e9c",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "報導明年度遺贈稅免稅額調升及免繳稅門檻，對高資產客戶規劃具直接影響。"
+    },
+    "f5a0dbe75ca1": {
+      "id": "f5a0dbe75ca1",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "詳細解析新年度遺贈稅課稅級距與繳稅門檻，有助同仁掌握最新稅制。"
+    },
+    "77fbdc7002f1": {
+      "id": "77fbdc7002f1",
+      "relevant": false,
+      "section": "tax",
+      "score": 2,
+      "event": "海外遺產稅個案報導",
+      "reason": "偏向海外個案報導，對國內信託與稅務實務無直接關聯。"
+    },
+    "ee0797843707": {
+      "id": "ee0797843707",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "官方發布明年度遺贈稅免稅額調高數字，屬重要稅務法規變動資訊。"
+    },
+    "9b43ab9b1773": {
+      "id": "9b43ab9b1773",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "專家針對遺贈稅免稅額調高提供資產配置與節稅建議，符合業務推廣方向。"
+    },
+    "f9e791b03bc6": {
+      "id": "f9e791b03bc6",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "工商時報報導明年度遺產與贈與稅免稅額調高資訊，為重要財經稅務動態。"
+    },
+    "7deb0958e620": {
+      "id": "7deb0958e620",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "結合遺贈稅調升與房產傳承的節稅規劃，對信託與財富管理業務具參考性。"
+    },
+    "06e3bf0732c8": {
+      "id": "06e3bf0732c8",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "生前贈與計入遺產稅實務解析",
+      "reason": "透過實際案例解析生前贈與與遺產稅的計算關聯，有助同仁理解稅務實務。"
+    },
+    "c2d573fdf34a": {
+      "id": "c2d573fdf34a",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "名人善用慈善信託規畫遺產",
+      "reason": "以巴菲特運用慈善信託為例，探討國際資產傳承與節稅規劃，具參考價值。"
+    },
+    "12190fa806b9": {
+      "id": "12190fa806b9",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "遺贈稅免稅額調高與2年條款警示",
+      "reason": "提醒父母分產應注意相關法律條款與稅務地雷，具實務參考價值。"
+    },
+    "30757a3afffd": {
+      "id": "30757a3afffd",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "報導明年度遺贈稅免稅額調升，為資產傳承提供重要稅務利多資訊。"
+    },
+    "a9708ca3a123": {
+      "id": "a9708ca3a123",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "提供新舊稅制對照懶人包，完整呈現免稅額變動狀況。"
+    },
+    "1effee1ab2a4": {
+      "id": "1effee1ab2a4",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "未辦繼承登記土地遺產稅申報實務",
+      "reason": "國稅局針對未及過戶土地的遺產稅申報說明，有助掌握稅務稽徵實務。"
+    },
+    "54d506d8e41c": {
+      "id": "54d506d8e41c",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "統整明年度各項免稅額與扣除額變動及專家提醒，對稅務規畫極具參考價值。"
+    },
+    "b965b5213174": {
+      "id": "b965b5213174",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "勞退請領與遺產稅申報規定",
+      "reason": "說明遺屬請領勞退需計入遺產稅申報，有助同仁掌握特定資產之稅務處理。"
+    },
+    "b2c282871325": {
+      "id": "b2c282871325",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "以圖解方式說明新制下不同家庭型態的免稅門檻，利於向客戶說明。"
+    },
+    "b39d5fd5dddf": {
+      "id": "b39d5fd5dddf",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "探討贈與稅免稅額提高後的跨年度節稅操作與注意事項。"
+    },
+    "0b1ee109747f": {
+      "id": "0b1ee109747f",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "遺產稅申報漏列土地補稅裁罰",
+      "reason": "國稅局提醒申報遺產稅時應注意分割爭議土地，避免遭補稅處罰。"
+    },
+    "8efc6c8636eb": {
+      "id": "8efc6c8636eb",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "試算新制下子女結婚等情境的贈與稅免稅額，具實務參考性。"
+    },
+    "c8e1adf44bf3": {
+      "id": "c8e1adf44bf3",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "財政部正式發布明年遺產稅免稅額調高，為官方確切政策消息。"
+    },
+    "019c83e22522": {
+      "id": "019c83e22522",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "詳細試算新制下遺產稅少繳金額，對資產傳承業務推廣很有幫助。"
+    },
+    "9fd94e099359": {
+      "id": "9fd94e099359",
+      "relevant": true,
+      "section": "policy",
+      "score": 8,
+      "event": "遺贈稅新制分期與門檻鬆綁",
+      "reason": "報導遺贈稅分期繳納與相關門檻鬆綁之政策變動，屬重要監理與稽徵動態。"
+    },
+    "eeb657c3d9b6": {
+      "id": "eeb657c3d9b6",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "生前贈與與遺產稅扣抵實務爭議",
+      "reason": "探討生前贈與稅能否以遺產抵繳的實務案例與法規限制，具參考價值。"
+    },
+    "6fc103bcb4d6": {
+      "id": "6fc103bcb4d6",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "報導因物價漲幅達標而調升明年度遺贈稅免稅額之政策。"
+    },
+    "163b8e1cb70b": {
+      "id": "163b8e1cb70b",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "專家解析遺產免稅額調高後的房地產節稅地雷，具實務指導意義。"
+    },
+    "faccc92d34ec": {
+      "id": "faccc92d34ec",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "提醒房產贈與子女可能碰到的稅務地雷，有助信託與稅務業務推廣。"
+    },
+    "06446ef52ef7": {
+      "id": "06446ef52ef7",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "生前送房與繼承房產稅負比較",
+      "reason": "比較生前贈與房產與繼承房產的稅負差異，有助向客戶說明傳承規劃時機。"
+    },
+    "2e77422cc44e": {
+      "id": "2e77422cc44e",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "拋棄繼承與生前特種贈與計入遺產",
+      "reason": "深入解析拋棄繼承情境下生前贈與是否計入遺產稅基的稅法規定。"
+    },
+    "70ec352b7fcc": {
+      "id": "70ec352b7fcc",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "代墊看護費能否扣除遺產稅爭議",
+      "reason": "探討親屬代墊費用於申報遺產稅時的法院判決見解，具法律實務參考性。"
+    },
+    "90f072ad7d42": {
+      "id": "90f072ad7d42",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "影音報導明年度遺贈稅免稅額調升與免繳稅門檻，利於同仁快速掌握。"
+    },
+    "2fdf5b905cdb": {
+      "id": "2fdf5b905cdb",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "提供免稅額調升後的省稅攻略，符合信託與財富管理業務需求。"
+    },
+    "837606bf35c6": {
+      "id": "837606bf35c6",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "生前漏報贈與稅不得自遺產扣除",
+      "reason": "解析生前漏報贈與稅在遺產稅申報上的不得扣除規定，屬實務常見盲點。"
+    },
+    "882313397599": {
+      "id": "882313397599",
+      "relevant": true,
+      "section": "global",
+      "score": 8,
+      "event": "名人利用法人結構規劃海外避稅",
+      "reason": "報導黃仁勳利用LLC架構進行資產配置與節省遺產稅之國際財富規劃實例。"
+    },
+    "d9fdbddb86dc": {
+      "id": "d9fdbddb86dc",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "未辦繼承登記房地遺產申報處理",
+      "reason": "說明未辦繼承登記房地產的遺產申報處理方式，具行政實務參考價值。"
+    },
+    "1ff7113ac1f8": {
+      "id": "1ff7113ac1f8",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "報導新年度遺產與贈與稅免稅額調高及跨年計算方式，屬重要稅務新聞。"
+    },
+    "4e49f944586d": {
+      "id": "4e49f944586d",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "明年遺贈稅免稅額調高",
+      "reason": "報導父母合送子女免稅額調高及遺產免稅額增加之利多訊息。"
+    },
+    "de0bcf8ea02d": {
+      "id": "de0bcf8ea02d",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "父母生前贈與房產與拋棄繼承稅務處理",
+      "reason": "探討生前房產贈與及拋棄繼承在遺產稅上的計算規定，具參考價值。"
+    },
+    "6cdd18c92b70": {
+      "id": "6cdd18c92b70",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "勞退專戶未列財產清單之遺產稅申報",
+      "reason": "說明勞退專戶餘額在遺產稅申報時的正確處理方式，具實務指引作用。"
+    },
+    "32e1755db28b": {
+      "id": "32e1755db28b",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "未辦繼承登記房地漏報遺產稅",
+      "reason": "具體稅務實務案例，提醒繼承人注意漏報風險與罰則。"
+    },
+    "da6eeba0b0c3": {
+      "id": "da6eeba0b0c3",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "官方公告明年度遺贈稅免稅額調整，對資產傳承與稅務規劃有直接影響。"
+    },
+    "a2c0104e4d7b": {
+      "id": "a2c0104e4d7b",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "報導遺產免稅額拉高後的受惠族群與規劃方向，具參考價值。"
+    },
+    "618da42098c1": {
+      "id": "618da42098c1",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "財政部調整明年度免稅額，攸關資產傳承及稅務規劃。"
+    },
+    "c304426eec5a": {
+      "id": "c304426eec5a",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "未辦理過戶財產應列入遺產總額",
+      "reason": "稅務實務解析，釐清未完成繼承過戶之財產報稅義務。"
+    },
+    "0eff9245cd0a": {
+      "id": "0eff9245cd0a",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "遺產分割協議書印花稅規定",
+      "reason": "地方稅務局針對遺產分割協議書印花稅之解釋，屬細節稅務常識。"
+    },
+    "23bc3596d586": {
+      "id": "23bc3596d586",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "連續繼承未過戶之遺產稅計算",
+      "reason": "解析父母相繼過世且土地未過戶之遺產稅申報爭議與法院見解。"
+    },
+    "ce658dd92764": {
+      "id": "ce658dd92764",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "探討遺贈稅免稅額調高後對家庭資產傳承規劃的影響。"
+    },
+    "e61d6208aaa1": {
+      "id": "e61d6208aaa1",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "說明跨年贈與及明年免稅額調高之試算與規劃。"
+    },
+    "b5f3a27b57fa": {
+      "id": "b5f3a27b57fa",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "報導明年遺產與贈與稅免稅額雙雙上修之政策變動。"
+    },
+    "6596493007af": {
+      "id": "6596493007af",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "死亡前2年內贈與列入遺產與扣抵",
+      "reason": "解析生前贈與在遺產稅申報時的扣抵規定與稅務實務。"
+    },
+    "c473d46a7da4": {
+      "id": "c473d46a7da4",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "生前代償貸款未申報贈與遭罰",
+      "reason": "透過具體案例提醒生前資產移轉與債務處理之申報義務。"
+    },
+    "453000891c9e": {
+      "id": "453000891c9e",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "結合新制免稅額探討房產過戶採贈與或繼承的稅負地雷。"
+    },
+    "76d4ba71aa1f": {
+      "id": "76d4ba71aa1f",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "針對購屋資產移轉提供新制下的稅務規劃建議。"
+    },
+    "da2ef2a923b0": {
+      "id": "da2ef2a923b0",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "透過圖解比較新舊年度贈與稅免稅額差異與試算。"
+    },
+    "411fc6cb9776": {
+      "id": "411fc6cb9776",
+      "relevant": false,
+      "section": "tax",
+      "score": 2,
+      "event": "2027年綜所稅免稅額調整",
+      "reason": "主要為綜所稅及基本生活費調整，與財富傳承及信託業務關聯較低。"
+    },
+    "e73851c4ab9a": {
+      "id": "e73851c4ab9a",
+      "relevant": false,
+      "section": "tax",
+      "score": 2,
+      "event": "2027年綜所稅免稅額調整",
+      "reason": "報導焦點為綜合所得稅與基本生活費免稅額，非資產傳承核心法規。"
+    },
+    "7dffcae7b346": {
+      "id": "7dffcae7b346",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "失智母照護費列遺產扣除額勝訴",
+      "reason": "具參考價值的稅法判決，探討照護費用列入遺產扣除額之實務見解。"
+    },
+    "f8023e260ef4": {
+      "id": "f8023e260ef4",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "高額遺產繳稅困境案例",
+      "reason": "藉由大額遺產繼承繳稅困難的案例，凸顯預先資產傳承與流動性規劃的重要性。"
+    },
+    "a1a17e717f25": {
+      "id": "a1a17e717f25",
+      "relevant": false,
+      "section": "tax",
+      "score": 2,
+      "event": "2027年綜所稅免稅額調整",
+      "reason": "探討一般家庭綜所稅免稅門檻，與信託或財產傳承無直接關聯。"
+    },
+    "8e12c11c0bb6": {
+      "id": "8e12c11c0bb6",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "台灣投資人美國遺產稅風險",
+      "reason": "探討跨境投資與美國遺產稅的稅務風險，對高資產客戶具參考價值。"
+    },
+    "9c497fd064e2": {
+      "id": "9c497fd064e2",
+      "relevant": false,
+      "section": "products",
+      "score": 3,
+      "event": "特定ETF與遺產稅議題",
+      "reason": "側重於特定ETF商品的稅務特性討論，偏向投資理財層面。"
+    },
+    "6320db306aab": {
+      "id": "6320db306aab",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "房產傳承贈與買賣繼承稅負比較",
+      "reason": "全面分析房產透過贈與、買賣、繼承轉給子女的稅負差異與避雷。"
+    },
+    "8f6a436944f6": {
+      "id": "8f6a436944f6",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "結合免稅額調高政策，探討房屋傳承的省稅撇步。"
+    },
+    "004ab17b85dc": {
+      "id": "004ab17b85dc",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "遺產分割協議書印花稅規定",
+      "reason": "說明遺產分割協議書課徵印花稅之地方稅務規定。"
+    },
+    "6ecc9a45916d": {
+      "id": "6ecc9a45916d",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "連續繼承未過戶之遺產稅計算",
+      "reason": "解析未辦理過戶之遺產在父母相繼過世時的併入計算方式。"
+    },
+    "ff716cc957f6": {
+      "id": "ff716cc957f6",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "黃仁勳設立有限責任公司配置股份",
+      "reason": "國際知名企業家利用有限責任公司進行資產配置與控股的動態，具參考性。"
+    },
+    "5518df8ddb76": {
+      "id": "5518df8ddb76",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "巴菲特資產傳承與稅務規劃",
+      "reason": "分析國際富豪生前的財富配置與稅務架構，對家族信託及傳承具啟發性。"
+    },
+    "03061e5f607e": {
+      "id": "03061e5f607e",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "提醒房產傳承在免稅額調高下需注意2年內贈與及房地合一稅地雷。"
+    },
+    "cb0bfd79419f": {
+      "id": "cb0bfd79419f",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "透過圖解與試算釐清2027年贈與稅新制的計算方式與常見誤區。"
+    },
+    "29a072b71a85": {
+      "id": "29a072b71a85",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "保單轉讓贈與稅與借款扣除爭議",
+      "reason": "法院針對保單轉讓課徵贈與稅及債務扣除之指標性判決。"
+    },
+    "89bd0555bb1a": {
+      "id": "89bd0555bb1a",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "親屬間資金往來贈與稅差異",
+      "reason": "藉由親屬金援案例說明贈與稅免稅額與扶養義務之適用差異。"
+    },
+    "6247889695bf": {
+      "id": "6247889695bf",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "房產贈與申報與過戶實務",
+      "reason": "提醒不動產贈與即使在免稅額內仍須完成申報才能辦理過戶。"
+    },
+    "9e8e43fb137c": {
+      "id": "9e8e43fb137c",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "跨年贈與合法規劃技巧",
+      "reason": "解析利用跨年安排贈與額度以達節稅效果的實務操作。"
+    },
+    "9d7d01719613": {
+      "id": "9d7d01719613",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "跨年贈與合法規劃技巧",
+      "reason": "介紹跨年期間如何運用贈與額度規劃現金、房產、股票與保單。"
+    },
+    "2c9a828ae83f": {
+      "id": "2c9a828ae83f",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "解析新制下父母對子女贈與額度的極大化與免稅條件。"
+    },
+    "6c47ee744ec9": {
+      "id": "6c47ee744ec9",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "2027年遺贈稅免稅額調高",
+      "reason": "財政部正式公告因物價上漲調升明年度遺贈稅免稅額。"
+    },
+    "37662e2026bc": {
+      "id": "37662e2026bc",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "農地贈與改作停車場遭追稅",
+      "reason": "提醒農地免贈與稅後因未符5年農用列管規定遭追稅的實務案例。"
+    },
+    "682ed4c35e6b": {
+      "id": "682ed4c35e6b",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "房產與股票贈與免稅申報規定",
+      "reason": "提醒民眾贈與股票或房產即使免繳稅，也必須完成申報才能過戶。"
+    },
+    "f9a981bdb99e": {
+      "id": "f9a981bdb99e",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "死亡前2年內贈與列入遺產與扣抵",
+      "reason": "提醒親屬注意被繼承人過世前2年內轉移財產給親屬將被加回遺產課稅。"
+    },
+    "9266793655ee": {
+      "id": "9266793655ee",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "房產贈與申報與過戶實務",
+      "reason": "介紹房產贈與申報與過戶的實務注意事項，對資產規劃有參考價值。"
+    },
+    "cd4eebae063f": {
+      "id": "cd4eebae063f",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "幫還房貸視同贈與地雷",
+      "reason": "探討替家人還房貸被認定為贈與的稅務風險與實務案例。"
+    },
+    "42723ca45a77": {
+      "id": "42723ca45a77",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "未成年買房贈與稅案例",
+      "reason": "說明未成年購置不動產的贈與稅認定與實務操作。"
+    },
+    "af4a6eea2b3e": {
+      "id": "af4a6eea2b3e",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "分年贈與土地稅務提醒",
+      "reason": "解析分年贈與土地時除贈與稅外的其他相關稅費考量。"
+    },
+    "15b6d78d19fd": {
+      "id": "15b6d78d19fd",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "房產贈與小孩稅負比較",
+      "reason": "分析老屋贈與小孩與直接出售轉現金的稅負差異及致命傷。"
+    },
+    "59a890009a3d": {
+      "id": "59a890009a3d",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "房產贈與與出售順序稅負",
+      "reason": "探討先過戶再賣與先賣再給現金的順序對稅金的影響。"
+    },
+    "b36fc235ef7f": {
+      "id": "b36fc235ef7f",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "善用年度贈與免稅額規劃",
+      "reason": "提醒善用年度贈與免稅額進行資產傳承與規劃的時機。"
+    },
+    "33315d6dfc1f": {
+      "id": "33315d6dfc1f",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "長輩日常提款與贈與認定",
+      "reason": "解析親屬間日常金錢往來是否會被國稅局計入贈與的判定標準。"
+    },
+    "d27bc047320a": {
+      "id": "d27bc047320a",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "美國民主黨打擊富豪稅收漏洞",
+      "reason": "報導美國針對富豪青睞的稅收漏洞進行打擊的國際趨勢。"
+    },
+    "2cdf8b6fac4a": {
+      "id": "2cdf8b6fac4a",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "跨年度合法免稅贈與攻略",
+      "reason": "介紹跨年度贈與免稅額度在子女買房頭期款規劃上的實務運用。"
+    },
+    "51f900cb1cf4": {
+      "id": "51f900cb1cf4",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "儲蓄險要保人填錯贈與稅",
+      "reason": "提醒儲蓄險保單規劃中因要保人與受益人設定錯誤產生的贈與稅風險。"
+    },
+    "75b3ffaff3c3": {
+      "id": "75b3ffaff3c3",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "遺贈稅免稅額調升",
+      "reason": "報導遺贈稅免稅額度調升的減稅利多，對高資產客戶傳承規劃有直接影響。"
+    },
+    "bb97991deff8": {
+      "id": "bb97991deff8",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "百年信託配套與課稅原則",
+      "reason": "探討百年信託只課一次稅的制度設計，對信託與資產傳承業務發展至關重要。"
+    },
+    "944093895c7d": {
+      "id": "944093895c7d",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "CFC時代跨境資產傳承佈局",
+      "reason": "深入分析CFC制度下台商跨境財富傳承的挑戰與合規佈局，高度相關。"
+    },
+    "55d77bcb7060": {
+      "id": "55d77bcb7060",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "漏報信託財產有條件免罰",
+      "reason": "報導信託財產漏報的相關免罰條件與規定，對信託實務合規具參考價值。"
+    },
+    "307cd87fdae1": {
+      "id": "307cd87fdae1",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "信託與土地增值稅減徵優惠",
+      "reason": "解析區段徵收抵價地經配偶贈與、信託或分割後再移轉的土地增值稅減徵優惠。"
+    },
+    "51e6a30c9a10": {
+      "id": "51e6a30c9a10",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "移轉台灣及境外資產注意事項",
+      "reason": "從投行角度提醒移轉台境外資產的稅務與合規注意事項。"
+    },
+    "256bffe5a473": {
+      "id": "256bffe5a473",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "百年信託配套年底出爐",
+      "reason": "報導百年信託配套措施即將出爐及受惠族群，對信託業者具重大指標意義。"
+    },
+    "c0714fb8dc79": {
+      "id": "c0714fb8dc79",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "遺贈稅新制房產傳承布局",
+      "reason": "結合遺贈稅新制探討房產傳承的提前布局策略。"
+    },
+    "c379d448cb34": {
+      "id": "c379d448cb34",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "百年信託配套年底出爐",
+      "reason": "金管會點名百年信託配套需求家庭，攸關信託業務未來發展與商品規劃。"
+    },
+    "2973f4e288a0": {
+      "id": "2973f4e288a0",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "TISA稅惠對稅制影響討論",
+      "reason": "針對TISA（台灣個人投資儲蓄帳戶）租稅優惠的社論分析與稅制探討。"
+    },
+    "1264cff54fd2": {
+      "id": "1264cff54fd2",
+      "relevant": true,
+      "section": "products",
+      "score": 8,
+      "event": "百年信託推動資金回流",
+      "reason": "探討產業轉型期對百年信託機制的期盼，有助推升信託資金回流。"
+    },
+    "8585a9e17ae9": {
+      "id": "8585a9e17ae9",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "中國強力追稅與財政缺口",
+      "reason": "純屬中國財政與總體經濟新聞，與台灣信託及資產傳承業務無直接關聯。"
+    },
+    "5484444be182": {
+      "id": "5484444be182",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "苗栗土增稅自用住宅認定",
+      "reason": "地方稅務局一般土地增值稅認定公告，非信託或財富傳承核心議題。"
+    },
+    "d6020f79d998": {
+      "id": "d6020f79d998",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "TISA租稅優惠預告修法",
+      "reason": "金管會預告TISA修法推動租稅優惠，對個人理財與信託相關政策具指標性。"
+    },
+    "32061bf90857": {
+      "id": "32061bf90857",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "ETF商品介紹與配息",
+      "reason": "屬於特定ETF商品與配息資訊，依規則排除。"
+    },
+    "81c8a44f65c2": {
+      "id": "81c8a44f65c2",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "假買賣真過戶產權糾紛",
+      "reason": "屬土地產權偽造與社會訴訟案件，無涉信託專業制度。"
+    },
+    "c15f1287300f": {
+      "id": "c15f1287300f",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "金融三業前十月獲利創新高",
+      "reason": "金融業整體獲利概況，與信託業務無直接對應。"
+    },
+    "667a71786c53": {
+      "id": "667a71786c53",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "八大公股行庫推動生物辨識",
+      "reason": "銀行網銀防詐與資安措施，非信託專題。"
+    },
+    "78934b4b9052": {
+      "id": "78934b4b9052",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "遺囑效力與特留分爭議",
+      "reason": "探討代筆遺囑與繼承人間特留分的法律實務爭議。"
+    },
+    "d10446b02831": {
+      "id": "d10446b02831",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "代筆遺囑與特留分訴訟",
+      "reason": "透過訴訟案例說明遺囑特留分的計算與繼承權益保護。"
+    },
+    "029981543a0d": {
+      "id": "029981543a0d",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "藝人動態報導",
+      "reason": "娛樂新聞，完全無關。"
+    },
+    "714c31ea8328": {
+      "id": "714c31ea8328",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "台股與主動式ETF表現",
+      "reason": "台股ETF行情與表現，依規則排除。"
+    },
+    "5065c65e6877": {
+      "id": "5065c65e6877",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "豪門家規八卦報導",
+      "reason": "名人豪門花邊與八卦，非信託與傳承法規或實務新聞。"
+    },
+    "6e37a5793e6b": {
+      "id": "6e37a5793e6b",
+      "relevant": true,
+      "section": "global",
+      "score": 6,
+      "event": "加拿大稅務局加強海外資產審查",
+      "reason": "報導海外資產申報與稅務審查趨勢，對高資產客戶海外佈局具參考性。"
+    },
+    "a29a08ac8e06": {
+      "id": "a29a08ac8e06",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "離岸信託個稅繳清傳聞釐清",
+      "reason": "報導知名創業家離岸信託個稅處理與官方回應，涉及離岸信託實務。"
+    },
+    "9ebb0784c9b6": {
+      "id": "9ebb0784c9b6",
+      "relevant": true,
+      "section": "global",
+      "score": 6,
+      "event": "將IRA納入信託利弊分析",
+      "reason": "探討個人退休帳戶（IRA）納入信託規劃的優缺點，具國際信託參考價值。"
+    },
+    "79acb4453415": {
+      "id": "79acb4453415",
+      "relevant": true,
+      "section": "tax",
+      "score": 8,
+      "event": "TISA修法預告與免稅提領條件",
+      "reason": "詳細報導TISA修法開戶期限與免稅提領條件，屬重要財稅政策動態。"
+    },
+    "e891a08e1d3e": {
+      "id": "e891a08e1d3e",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "國人信用卡刷卡量統計",
+      "reason": "信用卡消費統計數據，與信託無涉。"
+    },
+    "54ef676a47ef": {
+      "id": "54ef676a47ef",
+      "relevant": true,
+      "section": "global",
+      "score": 6,
+      "event": "中國全球稅務清查與留學生存款",
+      "reason": "報導中國稅務全球清查對大額存款的影響，屬國際稅務合規動態。"
+    },
+    "dc907cef46b9": {
+      "id": "dc907cef46b9",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "中國共同富裕政策",
+      "reason": "與台灣信託業務無直接關聯"
+    },
+    "e07146ea6080": {
+      "id": "e07146ea6080",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "全球房產ETF介紹",
+      "reason": "屬於一般基金與ETF投資介紹，非信託重點"
+    },
+    "96fe8fb24f83": {
+      "id": "96fe8fb24f83",
+      "relevant": true,
+      "section": "policy",
+      "score": 9,
+      "event": "TISA減稅法案公布",
+      "reason": "金管會公布TISA減稅法案細節，對推動個人儲蓄與資產累積具政策影響力"
+    },
+    "1ce97fec28f9": {
+      "id": "1ce97fec28f9",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "無人繼承財產充公議題",
+      "reason": "探討無人繼承與遺產歸屬，與繼承實務相關"
+    },
+    "809c9dc17bdc": {
+      "id": "809c9dc17bdc",
+      "relevant": true,
+      "section": "global",
+      "score": 7,
+      "event": "沙烏地阿拉伯開徵企業最低稅率",
+      "reason": "國際稅制變革，有助掌握全球跨國企業稅務趨勢"
+    },
+    "153ea958c4cc": {
+      "id": "153ea958c4cc",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "東協與印度投資研討會",
+      "reason": "屬一般投資研討會活動，非信託與稅務法規核心"
+    },
+    "1e2f3754baa4": {
+      "id": "1e2f3754baa4",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "所得稅免稅額與扣除額調整",
+      "reason": "所得稅制與基本生活費調整，影響個人稅負規劃"
+    },
+    "abbe65a8e7e5": {
+      "id": "abbe65a8e7e5",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "所得稅免稅額與扣除額調整",
+      "reason": "重複報導所得稅免稅額與扣除額新制"
+    },
+    "66387b114f40": {
+      "id": "66387b114f40",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "台商稅務爭議覆議新規解析",
+      "reason": "資誠解析台商稅務爭議與覆議新規，具實務參考價值"
+    },
+    "c66d2246f7e7": {
+      "id": "c66d2246f7e7",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "存股避稅技巧與個股推薦",
+      "reason": "屬於一般投資理財與存股心得，與信託業務無關"
+    },
+    "62a7016d29da": {
+      "id": "62a7016d29da",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "永豐金月度獲利表現",
+      "reason": "銀行整體營收與獲利數據，非信託產品或政策新聞"
+    },
+    "a202dabc6abe": {
+      "id": "a202dabc6abe",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "台馬攜手布局東協市場",
+      "reason": "企業商情與經貿合作，非信託或稅務專題"
+    },
+    "9b944daf8f31": {
+      "id": "9b944daf8f31",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "智慧機器人企業布局三本帳",
+      "reason": "企業導入機器人的財務與稅務考量，非信託重點"
+    },
+    "e2b5011bfcfe": {
+      "id": "e2b5011bfcfe",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "永豐金獲利成長表現",
+      "reason": "金控財報新聞，非信託業務專文"
+    },
+    "1f9a40d43845": {
+      "id": "1f9a40d43845",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "智慧機器人企業布局三本帳",
+      "reason": "企業營運與成本考量，非信託或傳承法規"
+    },
+    "9a67e2d226cf": {
+      "id": "9a67e2d226cf",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "智慧機器人企業布局三本帳",
+      "reason": "重複報導企業導入機器人考量"
+    },
+    "247effb879d3": {
+      "id": "247effb879d3",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "永豐金財報表現",
+      "reason": "金控財報新聞，非信託專題"
+    },
+    "edeadcd1e8ca": {
+      "id": "edeadcd1e8ca",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "永豐金獲利表現",
+      "reason": "金控財報與股市行情新聞"
+    },
+    "367c7769bbb8": {
+      "id": "367c7769bbb8",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "AI與機器人產業趨勢",
+      "reason": "產業趨勢報導，非信託業務範疇"
+    },
+    "2569194b8bc5": {
+      "id": "2569194b8bc5",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "聯發科晶片業務介紹",
+      "reason": "個股業務介紹與股市行情"
+    },
+    "68e3e7555305": {
+      "id": "68e3e7555305",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "永豐金獲利表現",
+      "reason": "金控財報新聞"
+    },
+    "063d26118a16": {
+      "id": "063d26118a16",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "大陸公司資產處分與資金匯回實務",
+      "reason": "海基會解析大陸資產處分與稅務實務，對高資產客戶跨境規劃有助益"
+    },
+    "7cc2a32e4e41": {
+      "id": "7cc2a32e4e41",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "財政部更新CFC低稅負區名單",
+      "reason": "財政部正式更新受控外國企業（CFC）低稅負區參考名單，直接影響境外架構與稅務合規"
+    },
+    "084b48d91fc0": {
+      "id": "084b48d91fc0",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "財政部更新CFC低稅負區名單",
+      "reason": "重複報導財政部更新CFC低稅負區名單"
+    },
+    "a93fdb04475c": {
+      "id": "a93fdb04475c",
+      "relevant": true,
+      "section": "tax",
+      "score": 9,
+      "event": "財政部更新CFC低稅負區名單",
+      "reason": "重複報導財政部更新CFC低稅負區名單"
+    },
+    "15e6148eb5a4": {
+      "id": "15e6148eb5a4",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "連續繼承房產房地合一稅解析",
+      "reason": "解析連續繼承房屋之房地合一稅申報關鍵，具實務參考價值"
+    },
+    "a9e26293737b": {
+      "id": "a9e26293737b",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "連續繼承房產房地合一稅解析",
+      "reason": "重複報導連續繼承房產適用稅制及補稅案例"
+    },
+    "1ae2b63110b9": {
+      "id": "1ae2b63110b9",
+      "relevant": true,
+      "section": "tax",
+      "score": 5,
+      "event": "無人繼承財產充公議題",
+      "reason": "重複報導無人繼承遺產充公現象"
+    },
+    "7f0b2487d20b": {
+      "id": "7f0b2487d20b",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "繼承改建房屋房地合一稅新制解析",
+      "reason": "解析繼承改建房屋之取得成本與房地合一稅新規"
+    },
+    "6dc491493b89": {
+      "id": "6dc491493b89",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "特殊產權共有房地繼承與稅務實務",
+      "reason": "探討家族共有房地產權繼承與稅務複雜性，對資產傳承規劃有參考價值"
+    },
+    "5a97d0d86a80": {
+      "id": "5a97d0d86a80",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "共有房屋出售與保住房產方法",
+      "reason": "探討共有房地產權處理與保全方法"
+    },
+    "2b7533ace382": {
+      "id": "2b7533ace382",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "房地合一稅虛列裝修費裁罰案例",
+      "reason": "提醒房地合一稅申報不得虛列裝修成本，具稅務警示效果"
+    },
+    "4b6378a8b675": {
+      "id": "4b6378a8b675",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "房地合一稅虛列裝修費裁罰案例",
+      "reason": "重複報導房地合一稅虛列裝修費補稅裁罰"
+    },
+    "ddab82fc36c0": {
+      "id": "ddab82fc36c0",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "持分取得時間不同之房地合一稅計稅實務",
+      "reason": "解析共有房地持分時間不同時的新舊制分開申報規定"
+    },
+    "a32ecc6f8873": {
+      "id": "a32ecc6f8873",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "海外所得對社福津貼影響解析",
+      "reason": "探討海外所得申報對老農津貼等補助資格的影響，對高齡資產規畫具提醒意義"
+    },
+    "4e3f69af920a": {
+      "id": "4e3f69af920a",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "漏報海外ETF裁罰案例",
+      "reason": "報導繼承或漏報海外ETF的稅務裁罰案例，具實務借鏡價值"
+    },
+    "c9b1dc8da6e9": {
+      "id": "c9b1dc8da6e9",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "存股族二代健保補充保費試算",
+      "reason": "屬於一般存股與二代健保門檻討論，非信託核心業務"
+    },
+    "762a91da3c99": {
+      "id": "762a91da3c99",
+      "relevant": true,
+      "section": "tax",
+      "score": 7,
+      "event": "臺商大陸房產交易風險與稅務應對",
+      "reason": "海基會針對臺商大陸房產交易與稅務風險提出應對實務，有助跨境財產規劃"
+    },
+    "bf002b1754ec": {
+      "id": "bf002b1754ec",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "政府長照補助加碼政策",
+      "reason": "政府長照補助發放資訊，非信託或稅務法規專題"
+    },
+    "da323c20f61b": {
+      "id": "da323c20f61b",
+      "relevant": true,
+      "section": "tax",
+      "score": 6,
+      "event": "海外加工出售營業稅營所稅差異",
+      "reason": "解析海外加工出售之營業稅與營所稅收入認列時點差異"
+    },
+    "9391baf4714d": {
+      "id": "9391baf4714d",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "原料國外加工收入認列",
+      "reason": "屬於企業營利事業所得稅之一般營業收入認列問題，與財富傳承或信託稅務無關。"
+    },
+    "ff0b08d37f82": {
+      "id": "ff0b08d37f82",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "海外社會刑事案件",
+      "reason": "純社會刑事案件，與信託及資產傳承業務無關。"
+    },
+    "126ee3e4da63": {
+      "id": "126ee3e4da63",
+      "relevant": false,
+      "section": "tax",
+      "score": 0,
+      "event": "海外電信廣告誤導案",
+      "reason": "屬於海外電信業者之廣告與消費者保護爭議，與信託或財富傳承無關。"
+    }
+  }
+}
