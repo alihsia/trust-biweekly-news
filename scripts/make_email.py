@@ -81,7 +81,7 @@ def render(issue: dict) -> str:
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     <td width="4" bgcolor="{fill}" style="background:{fill};width:4px;font-size:0;line-height:0;">&nbsp;</td>
     <td style="padding:0 0 0 14px;font-family:{FONT};">
-      <div style="font-size:14px;font-weight:bold;color:{text};padding-bottom:2px;">{e(s["title"])}<span style="font-weight:normal;color:#7A8794;">　{len(its)} 則</span></div>
+      <div style="font-size:14px;font-weight:bold;color:{text};padding-bottom:2px;">{e(s["title"])}</div>
       {lines}
     </td></tr></table>
 </td></tr>''')
@@ -97,7 +97,7 @@ def render(issue: dict) -> str:
 <table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:640px;max-width:640px;background:#FFFFFF;">
 <tr><td bgcolor="#33235F" style="background:#33235F;background-image:linear-gradient(115deg,#221641 0%,#33235F 45%,#4B3384 100%);padding:22px 32px;font-family:{FONT};">
   <div style="font-size:21px;font-weight:bold;color:#FFFFFF;">信託與資產傳承雙週報</div>
-  <div style="font-size:13px;color:#CDC4E8;padding-top:4px;">第 {e(issue.get("issue_no"))} 期｜{e(issue.get("period"))}｜{note}</div>
+  <div style="font-size:13px;color:#CDC4E8;padding-top:4px;">第 {e(issue.get("issue_no"))} 期｜{e(issue.get("period"))}{"｜" + note if note else ""}</div>
 </td></tr>
 {body}
 <tr><td align="center" style="padding:22px 32px 8px;">

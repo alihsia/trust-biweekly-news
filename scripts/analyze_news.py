@@ -398,8 +398,7 @@ def build(start: dt.date, end: dt.date) -> None:
         "id": end.isoformat(),
         "issue_no": next_issue_no(end),
         "period": f"{start:%Y/%m/%d} – {end:%Y/%m/%d}",
-        "note": f"本期共 {total} 則（自 {len(pool)} 則候選新聞中篩選）"
-                + ("" if ai_ok else "；本期 AI 分析未完成，為規則排序清單版"),
+        "note": "" if ai_ok else "本期 AI 分析未完成，為規則排序清單版",
         "highlights": [i for _, i in highlight_pool[: S.get("max_highlights", 3)]],
         "sections": sections_out,
     }
