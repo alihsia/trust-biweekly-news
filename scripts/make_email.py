@@ -1,7 +1,7 @@
 """產生 Outlook 可用的一頁概覽（emails/<期別>.html、emails/latest.html）與 RSS（feed.xml）。
 
 Outlook 桌面版（Word 引擎）不支援現代 CSS，所以全部用表格排版、行內樣式；
-刊頭漸層另外用 Outlook 專用的 VML 畫，按鈕的內距放在儲存格上，Outlook 才會顯示成完整的按鈕。
+刊頭漸層另外用 Outlook 專用的 VML 畫，按鈕在 Outlook 用 VML 圓角矩形畫（其他信箱用一般表格按鈕）。
 VML 區塊內 Outlook 不繼承外層字型、也忽略 div 的內距，所以每行文字都要各自寫字型，內距改由 v:textbox 的 inset 提供。
 寬 640px、高度控制在 A4 以內：本期重點附一句簡介，四個主題只列標題。
 
@@ -90,7 +90,7 @@ def render(issue: dict) -> str:
     body = "\n".join(rows)
     note = e(issue.get("note", ""))
     return f'''<!DOCTYPE html>
-<html lang="zh-Hant" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="zh-Hant" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>信託與資產傳承雙週報 第 {e(issue.get("issue_no"))} 期</title></head>
 <body style="margin:0;padding:0;background:#EDF0F3;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EDF0F3" style="background:#EDF0F3;">
@@ -113,9 +113,24 @@ def render(issue: dict) -> str:
 </td></tr>
 {body}
 <tr><td align="center" style="padding:22px 32px 8px;">
+  <!--[if mso]>
+  <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{e(link(iid))}" style="height:44px;v-text-anchor:middle;width:360px;" arcsize="14%" stroke="f" fillcolor="#33235F">
+    <w:anchorlock/>
+    <center style="color:#FFFFFF;font-family:{FONT};font-size:15px;font-weight:bold;">閱讀完整雙週報（事件・創新・影響）</center>
+  </v:roundrect>
+  <![endif]-->
+  <!--[if !mso]><!-- -->
   <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
     <td bgcolor="#33235F" align="center" style="background:#33235F;border-radius:6px;padding:12px 30px;mso-padding-alt:12px 30px;">
       <a href="{e(link(iid))}" style="display:inline-block;font-family:{FONT};font-size:15px;font-weight:bold;line-height:20px;color:#FFFFFF;text-decoration:none;">閱讀完整雙週報（事件・創新・影響）</a>
+    </td></tr></table>
+  <!--<![endif]-->
+</td></tr>
+<tr><td style="padding:14px 32px 0;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+    <td style="border-top:1px solid #E3E7EB;padding:14px 0 0;font-family:{FONT};">
+      <p style="margin:0 0 4px;font-family:{FONT};font-size:12px;line-height:1.6;color:#7A8794;">如對雙週報有任何建議，歡迎聯繫</p>
+      <p style="margin:0;font-family:{FONT};font-size:13px;line-height:1.7;font-weight:bold;color:#1E2A36;">聯絡窗口　信託處 信託業務部　夏柏雅（南京大樓#5350）</p>
     </td></tr></table>
 </td></tr>
 <tr><td style="padding:10px 32px 22px;font-family:{FONT};font-size:11px;line-height:1.6;color:#7A8794;">
