@@ -83,7 +83,7 @@
 
   .disclaimer { font-size: 12px; line-height: 1.7; color: var(--muted); padding: 0 4px; }
   .contact .ask { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
-  .contact .who { font-size: 14px; line-height: 1.7; color: #1F3A6B; }   /* 深藍 */
+  .contact .who { font-size: 14px; line-height: 1.7; font-weight: 700; color: #1F3A6B; }   /* 深藍粗體 */
   .contact .who span { display: inline-block; white-space: nowrap; }
 
   /* ── 主題區塊 ─────────────────────────── */
@@ -209,7 +209,7 @@
     ["policy",   "國內政策與監理"],
     ["global",   "國際財富傳承"]
   ];
-  const DISCLAIMER = "本報由 AI 每兩週自動彙整公開新聞（每期涵蓋兩週，週一至隔週週日），僅供內部研究參考，不構成投資、法律或信託規劃建議；原新聞著作權屬各媒體所有，引用前請點選原文連結覆核；網站僅保留最近 4 期內容。";
+  const DISCLAIMER = "本週報由AI每雙週自動彙整公開新聞（每期涵蓋兩週，週一至隔週週日），僅供內部研究參考，不構成任何投資、法律或信託規劃建議；原新聞著作權屬各媒體所有，引用前請點選原文連結覆核確認；網站僅保留最近 4 期內容。";
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -317,9 +317,9 @@
            <span class="dot"></span>${esc(s.title)}</a>`
       ).join("") + `</div>${issue.note ? `<p class="note" style="margin-top:12px">${esc(issue.note)}</p>` : ""}</nav>` +
       `<section class="panel contact">
-         <p class="ask">如對雙週報有任何建議，歡迎聯繫</p>
+         <p class="ask">如對雙週報內容有任何建議，歡迎聯繫</p>
          <h2>聯絡窗口</h2>
-         <div class="who"><span>信託處&nbsp;&nbsp;&nbsp;信託業務部</span>&nbsp;&nbsp; <span>夏柏雅（南京大樓#5350）</span></div></section>` +
+         <div class="who"><span>信託處&nbsp;&nbsp;信託業務部</span>&nbsp;&nbsp; <span>夏柏雅 (南京大樓#5350)</span></div></section>` +
       `<p class="disclaimer">${esc(DISCLAIMER)}</p>`;
 
     // 四大主題，每個主題兩則並排
