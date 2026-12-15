@@ -1,6 +1,7 @@
 """產生 Outlook 可用的一頁概覽（emails/<期別>.html、emails/latest.html）與 RSS（feed.xml）。
 
-Outlook 桌面版不支援現代 CSS，所以這裡全部用表格排版、行內樣式；漸層在 Outlook 會退回純色。
+Outlook 桌面版（Word 引擎）不支援現代 CSS，所以全部用表格排版、行內樣式；
+刊頭漸層另外用 Outlook 專用的 VML 畫，按鈕的內距放在儲存格上，Outlook 才會顯示成完整的按鈕。
 寬 640px、高度控制在 A4 以內：本期重點附一句簡介，四個主題只列標題。
 
 用法：
@@ -22,6 +23,7 @@ SITE = S.get("site_url", "").rstrip("/") + "/"
 EMAIL_DIR = ROOT / "emails"
 
 # 與網頁相同的主題色：fill 給色條，text 給文字（淺色直接當字色會看不清）
+# 色條用儲存格的 border-left：Outlook 桌面版用 Word 引擎排版，獨立一欄當色條會在段落間斷開
 COLORS = {
     "products": ("#ACCFA3", "#4A7340"),
     "tax": ("#B18EB2", "#85608A"),
@@ -60,8 +62,7 @@ def render(issue: dict) -> str:
             fill, text = COLORS[s["key"]]
             rows.append(f'''<tr><td style="padding:8px 32px;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-    <td width="4" bgcolor="{fill}" style="background:{fill};width:4px;font-size:0;line-height:0;">&nbsp;</td>
-    <td style="padding:2px 0 2px 14px;font-family:{FONT};">
+    <td style="border-left:4px solid {fill};padding:2px 0 2px 14px;font-family:{FONT};">
       <div style="font-size:12px;font-weight:bold;color:{text};">{e(s["title"])}</div>
       <a href="{e(link(iid, it["id"]))}" style="font-size:15px;font-weight:bold;line-height:1.5;color:#1E2A36;text-decoration:none;">{e(it["title"])}</a>
       <div style="font-size:13px;line-height:1.6;color:#4A5866;padding-top:2px;">{e(it.get("summary"))}</div>
@@ -79,8 +80,7 @@ def render(issue: dict) -> str:
         ) or '<div style="padding:3px 0;font-size:14px;color:#7A8794;">本期無重要動態</div>'
         rows.append(f'''<tr><td style="padding:10px 32px 4px;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-    <td width="4" bgcolor="{fill}" style="background:{fill};width:4px;font-size:0;line-height:0;">&nbsp;</td>
-    <td style="padding:0 0 0 14px;font-family:{FONT};">
+    <td style="border-left:4px solid {fill};padding:0 0 0 14px;font-family:{FONT};">
       <div style="font-size:14px;font-weight:bold;color:{text};padding-bottom:2px;">{e(s["title"])}</div>
       {lines}
     </td></tr></table>
@@ -89,21 +89,32 @@ def render(issue: dict) -> str:
     body = "\n".join(rows)
     note = e(issue.get("note", ""))
     return f'''<!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="zh-Hant" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>信託與資產傳承雙週報 第 {e(issue.get("issue_no"))} 期</title></head>
 <body style="margin:0;padding:0;background:#EDF0F3;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EDF0F3" style="background:#EDF0F3;">
 <tr><td align="center" style="padding:24px 12px;">
 <table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:640px;max-width:640px;background:#FFFFFF;">
-<tr><td bgcolor="#33235F" style="background:#33235F;background-image:linear-gradient(115deg,#221641 0%,#33235F 45%,#4B3384 100%);padding:22px 32px;font-family:{FONT};">
+<tr><td bgcolor="#33235F" height="96" valign="middle" style="background:#33235F;background-image:linear-gradient(115deg,#221641 0%,#33235F 45%,#4B3384 100%);height:96px;padding:0;">
+<!--[if gte mso 9]>
+<v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:640px;height:96px;">
+<v:fill type="gradient" color="#4B3384" color2="#221641" angle="90" />
+<v:textbox inset="0,0,0,0">
+<![endif]-->
+<div style="padding:22px 32px;font-family:{FONT};">
   <div style="font-size:21px;font-weight:bold;color:#FFFFFF;">信託與資產傳承雙週報</div>
   <div style="font-size:13px;color:#CDC4E8;padding-top:4px;">第 {e(issue.get("issue_no"))} 期｜{e(issue.get("period"))}{"｜" + note if note else ""}</div>
+</div>
+<!--[if gte mso 9]>
+</v:textbox>
+</v:rect>
+<![endif]-->
 </td></tr>
 {body}
 <tr><td align="center" style="padding:22px 32px 8px;">
   <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-    <td bgcolor="#33235F" style="background:#33235F;border-radius:6px;">
-      <a href="{e(link(iid))}" style="display:inline-block;padding:11px 28px;font-family:{FONT};font-size:15px;font-weight:bold;color:#FFFFFF;text-decoration:none;">閱讀完整雙週報（事件・創新・影響）</a>
+    <td bgcolor="#33235F" align="center" style="background:#33235F;border-radius:6px;padding:12px 30px;mso-padding-alt:12px 30px;">
+      <a href="{e(link(iid))}" style="display:inline-block;font-family:{FONT};font-size:15px;font-weight:bold;line-height:20px;color:#FFFFFF;text-decoration:none;">閱讀完整雙週報（事件・創新・影響）</a>
     </td></tr></table>
 </td></tr>
 <tr><td style="padding:10px 32px 22px;font-family:{FONT};font-size:11px;line-height:1.6;color:#7A8794;">
