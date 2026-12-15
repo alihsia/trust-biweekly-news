@@ -80,6 +80,8 @@ def next_issue_no(end: dt.date) -> int:
 
 # ── Gemini ──────────────────────────────────────────────
 _last_call = [0.0]
+_THINK_VARIANTS = [{"thinkingBudget": 0}, {"thinkingLevel": "minimal"}, {"thinkingLevel": "low"}, None]
+_think_ok: list = []   # 這次執行中試成功的寫法
 
 
 def gemini(model: str, system: str, user: str, schema: dict, temperature: float = 0.2,
@@ -97,10 +99,20 @@ def gemini(model: str, system: str, user: str, schema: dict, temperature: float 
         "generationConfig": {"temperature": temperature, "responseMimeType": "application/json",
                              "responseSchema": schema},
     }
-    if fast:  # 初篩不需要長考，關掉 thinking 會快很多；模型不支援就自動拿掉重試
-        body["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 0}
+    # 初篩不需要長考：依序試「關閉 thinking」的不同寫法，模型不接受（HTTP 400）就換下一種，
+    # 全都不行就不加；試成功的寫法會記住，同一次執行不再重試
+    variants = list(_THINK_VARIANTS) if fast else [None]
+    if fast and _think_ok:
+        variants = [_think_ok[0]]
+
+    def apply(v):
+        if v is None:
+            body["generationConfig"].pop("thinkingConfig", None)
+        else:
+            body["generationConfig"]["thinkingConfig"] = v
+    apply(variants[0])
     err = ""
-    for attempt in range(6):
+    for attempt in range(9):
         _last_call[0] = time.time()
         try:
             r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=240)
@@ -109,6 +121,8 @@ def gemini(model: str, system: str, user: str, schema: dict, temperature: float 
             time.sleep(20 * (attempt + 1))
             continue
         if r.status_code == 200:
+            if fast and not _think_ok:
+                _think_ok.append(body["generationConfig"].get("thinkingConfig"))
             try:
                 parts = r.json()["candidates"][0]["content"]["parts"]
                 text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
@@ -118,8 +132,9 @@ def gemini(model: str, system: str, user: str, schema: dict, temperature: float 
                 time.sleep(10)
                 continue
         err = f"HTTP {r.status_code}: {r.text[:300]}"
-        if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in body["generationConfig"]:
-            body["generationConfig"].pop("thinkingConfig")
+        if r.status_code == 400 and len(variants) > 1:
+            variants.pop(0)
+            apply(variants[0])
             continue
         if r.status_code in (429, 500, 502, 503, 504):
             time.sleep(min(30 * 2 ** attempt, 300))
