@@ -9,6 +9,9 @@ permissions:
   contents: write
   issues: write
 
+env:
+  PYTHONUNBUFFERED: "1"      # 讓執行紀錄即時顯示進度
+
 concurrency:
   group: repo-write          # 和雙週分析共用，避免同時 commit 互相衝突
   cancel-in-progress: false
