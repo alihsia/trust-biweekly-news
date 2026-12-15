@@ -1,4 +1,4 @@
-# 信託與資產傳承雙週報（trust-biweekly-news）
+# 信託暨資產傳承雙週報（trust-biweekly-news）
 
 每天自動收新聞，每兩週自動篩選、撰寫並發布到 GitHub Pages，全程不需人工。
 網址：`https://alihsia.github.io/trust-biweekly-news/`
