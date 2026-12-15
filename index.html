@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>信託與資產傳承雙週報</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F5F6F3;
+    --surface: #FFFFFF;
+    --ink: #1D2622;
+    --muted: #5E6B65;
+    --green: #173B33;
+    --green-soft: #E3E9E4;
+    --brass: #A57F35;
+    --rule: #D5DCD7;
+    --serif: "Noto Serif TC", "PMingLiU", "Songti TC", serif;
+    --sans: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  a { color: var(--green); }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--brass);
+    outline-offset: 3px;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+  /* 刊頭 */
+  .masthead { background: var(--green); color: #fff; padding: 44px 0 0; }
+  .masthead h1 {
+    font-family: var(--serif);
+    font-size: clamp(30px, 6vw, 44px);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.3;
+    margin: 0;
+  }
+  .masthead .rule { width: 72px; height: 3px; background: var(--brass); margin: 18px 0 14px; }
+  .masthead .meta { color: #C9D6D0; font-size: 15px; margin: 0; }
+  .masthead .note { color: #9FB3AA; font-size: 13px; margin: 4px 0 0; }
+
+  /* 期別切換 */
+  .issues { display: flex; gap: 4px; margin-top: 32px; overflow-x: auto; }
+  .issues button {
+    font: inherit;
+    font-size: 14px;
+    background: transparent;
+    color: #C9D6D0;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    padding: 10px 16px 12px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .issues button:hover { color: #fff; }
+  .issues button[aria-selected="true"] { color: #fff; border-bottom-color: var(--brass); font-weight: 700; }
+
+  /* 主題目錄 */
+  .toc { background: var(--surface); border-bottom: 1px solid var(--rule); }
+  .toc .wrap { display: flex; gap: 20px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; font-size: 14px; }
+  .toc a { color: var(--muted); text-decoration: none; }
+  .toc a:hover { color: var(--green); text-decoration: underline; }
+  .toc .count { color: var(--brass); margin-left: 4px; }
+
+  main { padding: 40px 0 24px; }
+  h2 {
+    font-family: var(--serif);
+    font-size: 24px;
+    letter-spacing: 0.04em;
+    margin: 56px 0 8px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--green);
+  }
+  h2:first-child { margin-top: 0; }
+
+  /* 本期重點 */
+  .highlights { list-style: none; margin: 0; padding: 0; }
+  .highlights li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .highlights .sec { display: block; font-size: 13px; color: var(--brass); font-weight: 500; }
+  .highlights a { font-weight: 500; text-decoration: none; }
+  .highlights a:hover { text-decoration: underline; }
+
+  /* 新聞 */
+  article { padding: 28px 0 32px; border-bottom: 1px solid var(--rule); scroll-margin-top: 16px; }
+  article:last-child { border-bottom: 0; }
+  .byline { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+  .tag { background: var(--green-soft); color: var(--green); padding: 1px 8px; border-radius: 2px; font-weight: 500; }
+  article h3 { font-family: var(--serif); font-size: 21px; line-height: 1.5; margin: 10px 0 8px; }
+  .lede { margin: 0 0 18px; padding-left: 14px; border-left: 3px solid var(--brass); color: var(--ink); font-weight: 500; }
+  .triad { margin: 0; }
+  .triad div { display: grid; grid-template-columns: 5.5em 1fr; gap: 12px; padding: 10px 0; }
+  .triad div + div { border-top: 1px dashed var(--rule); }
+  .triad dt { font-weight: 700; color: var(--green); font-size: 15px; }
+  .triad dd { margin: 0; white-space: pre-line; }  /* JSON 內的 \n 顯示為換行 */
+  .src { display: inline-block; margin-top: 12px; font-size: 14px; }
+
+  .empty { color: var(--muted); padding: 20px 0; margin: 0; }
+
+  /* 參考來源 */
+  .refs { font-size: 14px; padding-left: 20px; margin: 12px 0 0; }
+  .refs li { margin-bottom: 6px; }
+  .refs span { color: var(--muted); }
+
+  footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; padding: 20px 0 48px; }
+  .error { background: #fff; border-left: 4px solid #9B2C2C; padding: 16px 20px; }
+  .error .detail { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--muted); word-break: break-all; }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 18px; }
+    .triad div { grid-template-columns: 1fr; gap: 2px; }
+    article h3 { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <h1>信託與資產傳承雙週報</h1>
+    <div class="rule"></div>
+    <p class="meta" id="meta">載入中…</p>
+    <p class="note" id="note"></p>
+    <nav class="issues" id="issues" role="tablist" aria-label="選擇期別"></nav>
+  </div>
+</header>
+
+<nav class="toc" aria-label="本期主題"><div class="wrap" id="toc"></div></nav>
+
+<main><div class="wrap" id="content"></div></main>
+
+<footer>
+  <div class="wrap">
+    本報由 AI 每兩週自動彙整公開新聞（每期涵蓋兩週，週一至隔週週日），僅供內部研究參考，不構成投資、法律或信託規劃建議；原新聞著作權屬各媒體所有，引用前請點選原文連結覆核；網站僅保留最近 4 期內容。
+  </div>
+</footer>
+
+<script>
+  const MAX_ISSUES = 4;
+  const MAX_HIGHLIGHTS = 3;   // 本期重點上限，超出的自動不顯示
+  const CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"];
+  const cn = n => CN_NUM[n] || (n + 1);
+  const TRIAD = [["① 事件", "event"], ["② 創新", "innovation"], ["③ 影響", "impact"]];
+  // 主題固定顯示順序；期別檔案沒寫到的主題會自動補上並顯示「本期無重要動態」
+  const SECTION_ORDER = [
+    ["products", "信託產品與服務動態"],
+    ["tax",      "稅務相關法規"],
+    ["policy",   "國內政策與監理"],
+    ["global",   "國際財富傳承"]
+  ];
+
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // 分隔符號接受 – — - ~ ～，前後空白可有可無；缺 period 時回傳空字串
+  const short = p => !p ? "" : String(p).split(/\s*[–—\-~～]\s*/)
+    .map(x => x.trim().split("/").slice(1).map(Number).filter(n => !isNaN(n)).join("/"))
+    .filter(Boolean).join("–");
+
+  let ids = [];          // 期別 id，新到舊
+  const cache = {};      // id -> 已載入的期別內容
+
+  const fail = msg => {
+    document.getElementById("meta").textContent = "";
+    document.getElementById("content").innerHTML =
+      `<div class="error"><strong>週報內容沒有載入。</strong><br>${msg}</div>`;
+  };
+
+  const errors = {};   // id -> 實際失敗原因（路徑 + HTTP 狀態或 JSON 錯誤）
+
+  const grab = p => fetch(p, { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error(`${p} → HTTP ${r.status}`); return r.json(); });
+
+  // 先找 issues/ 子資料夾，找不到再退回根目錄，兩種 repo 結構都支援
+  const loadIssue = id =>
+    cache[id] ? Promise.resolve(cache[id])
+      : grab(`issues/${id}.json`)
+          .catch(e1 => grab(`${id}.json`).catch(e2 => {
+            errors[id] = `${e1.message}｜${e2.message}`;
+            throw new Error(id);
+          }))
+          .then(j => (cache[id] = j));
+
+  fetch("issue-list.json", { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error("manifest"); return r.json(); })
+    .then(m => {
+      ids = (m.issues || []).slice().sort().reverse().slice(0, MAX_ISSUES);
+      if (!ids.length) throw new Error("empty");
+      const want = new URLSearchParams(location.search).get("issue");
+      const first = ids.includes(want) ? want : ids[0];
+      return Promise.all(ids.map(id => loadIssue(id).catch(() => null)))
+        .then(() => cache[first]
+          ? render(cache[first], first)
+          : Promise.reject(new Error(first)));
+    })
+    .catch(e => e.message === "empty"
+      ? (document.getElementById("meta").textContent = "",
+         document.getElementById("content").innerHTML =
+           `<p class="empty">第一期尚未產出，系統會在週一自動發布。</p>`)
+      : fail(e.message === "manifest"
+      ? `找不到 issue-list.json，或本頁不是透過 GitHub Pages 網址開啟。直接雙擊 index.html 時瀏覽器會阻擋讀取檔案。`
+      : `期別檔案讀取失敗（${esc(e.message)}）。請確認 issue-list.json 裡的期別 id 與檔名一致，且 JSON 格式完整。${detail(e.message)}`));
+
+  function detail(id) {
+    return errors[id] ? `<br><br><span class="detail">${esc(errors[id])}</span>` : "";
+  }
+
+  const short2 = id => { const [, m, d] = id.split("-"); return `${+m}/${+d}`; };
+
+  function render(issue, listId) {
+    if (listId) issue.id = listId;            // 一律以 issue-list.json 的 id 為準
+    const given = (issue.sections || []).filter(s => s && s.key);
+    const tidy = s => ({ key: s.key, title: s.title, items: (s.items || []).filter(Boolean) });
+    issue.sections = SECTION_ORDER
+      .map(([key, title]) => {
+        const s = given.find(x => x.key === key);
+        return s ? tidy({ ...s, title }) : { key, title, items: [] };
+      })
+      .concat(given.filter(s => !SECTION_ORDER.some(([k]) => k === s.key)).map(tidy));
+    // 刊頭與期別
+    document.getElementById("meta").textContent =
+      `第 ${issue.issue_no ?? "?"} 期｜收錄 ${issue.period || issue.id}`;
+    document.getElementById("note").textContent = issue.note || "";
+    document.getElementById("issues").innerHTML = ids.map(id => {
+      const c = cache[id];
+      const label = c ? `第 ${c.issue_no ?? "?"} 期 · ${short(c.period) || short2(id)}` : short2(id);
+      return `<button role="tab" aria-selected="${id === issue.id}" data-id="${esc(id)}">${label}</button>`;
+    }).join("");
+    document.querySelectorAll("#issues button").forEach(b =>
+      b.addEventListener("click", () => {
+        const id = b.dataset.id;
+        loadIssue(id).then(next => {
+          history.replaceState(null, "", `?issue=${id}`);
+          render(next, id);
+          window.scrollTo(0, 0);
+        }).catch(() => fail(`第 ${esc(id)} 期的檔案讀取失敗。${detail(id)}`));
+      }));
+
+    const aid = id => `${issue.id}-${id}`;
+    const all = issue.sections.flatMap(s => s.items.map(it => ({ ...it, section: s.title })));
+
+    // 主題目錄
+    document.getElementById("toc").innerHTML = issue.sections.map((s, n) =>
+      `<a href="#${issue.id}-${s.key}">${cn(n)}、${esc(s.title)}<span class="count">${s.items.length}</span></a>`).join("");
+
+    // 本期重點
+    // 本期重點不依 highlights 陣列的先後，一律照主題順序、同主題內照該主題的排列
+    const hl = (issue.highlights || []).map(k => all.find(it => it.id === k))
+      .filter(Boolean).sort((a, b) => all.indexOf(a) - all.indexOf(b))
+      .slice(0, MAX_HIGHLIGHTS);
+    let html = hl.length
+      ? `<h2>本期重點</h2><ul class="highlights">` + hl.map(it =>
+          `<li><span class="sec">${esc(it.section)}</span>
+             <a href="#${aid(it.id)}">${esc(it.title)}</a></li>`).join("") + `</ul>`
+      : "";
+
+    // 四大主題
+    issue.sections.forEach((s, n) => {
+      html += `<h2 id="${issue.id}-${s.key}">${cn(n)}、${esc(s.title)}</h2>`;
+      if (!s.items.length) { html += `<p class="empty">本期無重要動態。</p>`; return; }
+      s.items.forEach(it => {
+        html += `<article id="${aid(it.id)}">
+          <div class="byline">${(it.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}
+            ${it.date ? `<span>${esc(String(it.date).replace(/-/g, "/"))}</span>` : ""}
+            ${it.source ? `<span>${esc(it.source)}</span>` : ""}</div>
+          <h3>${esc(it.title)}</h3>
+          ${it.summary ? `<p class="lede">${esc(it.summary)}</p>` : ""}
+          <dl class="triad">${TRIAD.filter(([, key]) => it[key]).map(([label, key]) =>
+            `<div><dt>${label}</dt><dd>${esc(it[key])}</dd></div>`).join("")}</dl>
+          ${it.url ? `<a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">閱讀原文${it.source ? `（${esc(it.source)}）` : ""}</a>` : ""}
+        </article>`;
+      });
+    });
+
+    // 參考來源
+    const refs = all.filter(it => it.url);
+    if (refs.length) html += `<h2>參考來源</h2><ol class="refs">` + refs.map(it =>
+      `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+         <span>（${esc(it.source || "")}${it.date ? "，" + esc(it.date) : ""}）</span></li>`).join("") + `</ol>`;
+
+    document.getElementById("content").innerHTML = html;
+  }
+</script>
+</body>
+</html>
