@@ -92,6 +92,19 @@
 
   /* 同一排的卡片用 subgrid 共用列高：標題、簡介、分頁籤、內容、原文連結各自對齊 */
   .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; row-gap: 0; }
+  /* 只有一則時：卡片撐滿整列，左邊放標題與簡介、右邊放事件／創新／影響，避免單行太長難讀 */
+  .grid.single { grid-template-columns: minmax(0, 1fr); }
+  .grid.single .card {
+    grid-row: auto; grid-template-rows: auto auto 1fr auto;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 36px;
+    grid-template-areas: "byline tabs" "title panes" "lede panes" "src panes";
+  }
+  .grid.single .byline { grid-area: byline; align-self: end; }
+  .grid.single h3 { grid-area: title; }
+  .grid.single .lede { grid-area: lede; }
+  .grid.single .src { grid-area: src; margin-top: 16px; }
+  .grid.single .tabs { grid-area: tabs; }
+  .grid.single .panes { grid-area: panes; margin-bottom: 0; }
   .empty {
     background: var(--surface); border-radius: var(--radius-card); padding: 22px 24px;
     color: var(--muted); margin: 0;
@@ -150,7 +163,8 @@
   /* ── 窄螢幕 ───────────────────────────── */
   @media (max-width: 1100px) {
     .grid { grid-template-columns: minmax(0, 1fr); row-gap: 20px; }
-    .card { display: flex; flex-direction: column; }
+    .card, .grid.single .card { display: flex; flex-direction: column; }
+    .grid.single .src { margin-top: auto; }
   }
   @media (max-width: 860px) {
     .wrap { padding: 0 16px; }
@@ -308,7 +322,7 @@
         <div class="section-head"><span class="bar"></span><h2>${esc(s.title)}</h2>
           <span class="count">${s.items.length} 則</span></div>`;
       if (!s.items.length) { html += `<p class="empty">本期無重要動態。</p></section>`; return; }
-      html += `<div class="grid">` + s.items.map(it => {
+      html += `<div class="grid${s.items.length === 1 ? " single" : ""}">` + s.items.map(it => {
         const panes = TRIAD.filter(([, k]) => it[k]);
         return `<article class="card" id="${aid(it.id)}">
           <div class="byline">${(it.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}
