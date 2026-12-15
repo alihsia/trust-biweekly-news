@@ -37,20 +37,24 @@
   :focus-visible { outline: 3px solid #4C8DD6; outline-offset: 2px; border-radius: 3px; }
 
   /* ── 刊頭 ─────────────────────────────── */
-  .masthead { background: var(--ink); color: #fff; position: sticky; top: 0; z-index: 10; }
+  /* 刊頭：深紫漸層，偏藍紫，跟「國際財富傳承」的梅紅紫區隔開 */
+  .masthead {
+    background: linear-gradient(115deg, #221641 0%, #33235F 45%, #4B3384 100%);
+    color: #fff; position: sticky; top: 0; z-index: 10;
+  }
   .masthead .wrap {
     display: flex; align-items: center; gap: 28px; min-height: 68px; flex-wrap: wrap;
   }
   .brand { display: flex; align-items: baseline; gap: 16px; }
   .brand h1 { margin: 0; font-size: 21px; line-height: 1.5; font-weight: 700; }   /* 與新聞標題同字型、同字重 */
-  .brand .meta { font-size: 14px; color: #B9C4CF; }
+  .brand .meta { font-size: 14px; color: #CDC4E8; }
   .issues { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
   .issues button {
-    font: inherit; font-size: 13px; color: #CBD4DD; background: transparent;
-    border: 1px solid #3A4A5A; border-radius: 999px; padding: 4px 14px; cursor: pointer;
+    font: inherit; font-size: 13px; color: #DCD5F0; background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .22); border-radius: 999px; padding: 4px 14px; cursor: pointer;
   }
-  .issues button:hover { border-color: #8A9AAA; color: #fff; }
-  .issues button[aria-selected="true"] { background: #fff; color: var(--ink); border-color: #fff; font-weight: 700; }
+  .issues button:hover { border-color: rgba(255, 255, 255, .55); color: #fff; }
+  .issues button[aria-selected="true"] { background: #fff; color: #33235F; border-color: #fff; font-weight: 700; }
 
   .wrap { max-width: 1360px; margin: 0 auto; padding: 0 32px; }
 
