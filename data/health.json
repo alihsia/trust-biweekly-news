@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-19T12:43:05+08:00",
-  "last_added": 108,
-  "last_fetched": 804,
+  "last_run": "2026-12-20T00:50:34+08:00",
+  "last_added": 107,
+  "last_fetched": 701,
   "zero_runs": {
     "gnews:zh:安養信託": 0,
     "gnews:zh:家族信託": 0,
@@ -12,7 +12,7 @@
     "gnews:zh:股票信託": 0,
     "gnews:zh:遺囑信託": 0,
     "gnews:zh:不動產信託": 0,
-    "gnews:zh:子女保障信託": 10,
+    "gnews:zh:子女保障信託": 11,
     "gnews:zh:退休 信託 銀行": 0,
     "gnews:zh:失智 信託": 0,
     "gnews:zh:信託 新商品": 0,
@@ -51,7 +51,7 @@
     "gnews:en:inheritance tax": 0,
     "gnews:en:great wealth transfer": 0,
     "gnews:en:family office trust": 0,
-    "gnews:en:dementia trust financial planning": 0,
+    "gnews:en:dementia trust financial planning": 1,
     "gnews:en:trust company launches": 0
   },
   "low_runs": 0
